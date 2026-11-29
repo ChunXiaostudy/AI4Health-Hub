@@ -65,7 +65,8 @@
 "rank": 11.81,
 "abstract_days": [
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -102,7 +103,8 @@
 "rank": 11.0,
 "abstract_days": [
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -292,7 +294,8 @@
 "rank": 9.06,
 "abstract_days": [
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },
@@ -328,7 +331,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -365,7 +369,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1168,6 +1173,10 @@
 {
 "source": "中华网财经",
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoMVBnRklaNFFLTzN3TjFMS3UyeXJONmJ5QUI4bGF6YlNZLVdPZzdnc2Z4eHFTdm1FSm9zZEhxV2d4eDhEOExUdHVlTTItYUxBSFRKN2dwQWpmdWRLc2RseVlUdXBIeHkyNzZEbXFycWI?oc=5"
+},
+{
+"source": "ThePaper.cn",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EeWVxWmw0N0ltaGR1aDNIY1F0OU1EX212X0xOSHo3VXJrRjZudFBPZ1lvR1lFUEZhZGZ5Vm5GM015UVpoOXREX3VpM3hwaDlEaW1ucjZMM1l5V2s1dGVyUw?oc=5"
 }
 ]
 },
