@@ -1,0 +1,109 @@
+{
+ "week": "2026-W48",
+ "range": "2026-11-23 ~ 2026-11-29",
+ "partial": false,
+ "generated": "2026-11-30T09:31:08.559493+00:00",
+ "summary": "本周临床预测与决策类研究集中在风险分层的时序建模与可解释性。针对颞叶内侧癫痫，研究者基于1278例患者的多模态特征构建术后复发与停药风险的序贯预测模型，并在三个外部队列中验证[2]；VitaFlux方法通过预测患者的下一次就诊来学习潜在健康状态，在约17.9万人的纵向队列中关联1年与3年死亡[7]。在急诊脓毒症识别方面，有研究给出分诊时即可计算的可解释整数评分，并完成外部医疗系统验证[8]；对于胰腺囊性病变的癌变风险，也有模型在8707例患者的多站点回顾队列中评估[19]。此外，BrainGate的20年数据回顾了Utah阵列的长期记录性能，平均可记录35.6%电极的神经脉冲，多数阵列仍维持运动解码[1]。\n\n影像与病理方向延续多中心验证的思路。一项系统综述纳入38项研究、逾420万例数据，以贝叶斯网状Meta分析比较AI整合与标准乳腺X线筛查路径的诊断准确性[14]。CT与全切片图像的多模态模型在1078例患者中预测I期肺腺癌无病生存，性能优于单模态[6]；DeSURVAE脑膜瘤分割在增强MRI上完成多中心验证，并分析稳健性、域偏移与性能混杂因素[9]。GAUGE模型仅用超声图像估算孕龄，不依赖胎儿大小，在前瞻性队列中改善晚孕期FGR与小于胎龄儿检出[10]。此外，融合咽部图像与临床元数据的上呼吸道感染鉴别模型在44家机构、6666次就诊中报告内部验证AUC 0.917[11]。\n\n大模型与智能体方向的重点正由能力展示转向部署条件与安全边界。SaFE-Scale在200题影像基准上评测34个本地大模型在6种部署条件下的安全性与准确性，二者表现随条件分化[4]；在肿瘤多学科会诊场景中，研究者基于四家机构数据，用专家评估检验多款模型在摘要生成、方案生成与结局预测上的表现[5]。治理层面提出一种外挂于模型的架构，用于多轮风险治理，结合情境风险检测与协议化回应生成[12]；在学习型健康系统内，则以集群随机交叉设计在100名医生中比较Abridge与Nabla两款环境AI记录应用[15]。\n\n生命科学与药物方向，ProDiT统一序列与结构建模，在1.28亿蛋白上训练，可大规模生成计算预测保留活性与结合位点基序、并能条件化于多种分子功能与状态的蛋白[3]；另一项工作报告了联合学习蛋白序列、结构与功能语境以定向设计蛋白的生成模型[13]。胰腺导管腺癌方面，FeNetDP整合转录组、蛋白组、单细胞、空间与生存数据，优先筛选铁死亡相关可再利用药物组合，并报告候选化合物的实验验证[17]。上述条目均来自同行评审文献，具体结论仍应结合原文研究设计与适用人群解读。",
+ "items": [
+  {
+   "title": "植入式皮层微电极阵列20年性能评估",
+   "link": "https://www.nature.com/articles/s41591-026-04530-3",
+   "source": "Nature Medicine"
+  },
+  {
+   "title": "mTLE术后复发与停药风险序贯预测",
+   "link": "https://www.nature.com/articles/s41746-026-03502-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多模态扩散模型ProDiT生成具预测功能与多状态蛋白质",
+   "link": "https://www.nature.com/articles/s42256-026-01329-2",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "临床大模型安全性与准确性随部署条件分化",
+   "link": "https://www.nature.com/articles/s41746-026-03455-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "肿瘤多学科会诊病例摘要与建议生成的AI挑战",
+   "link": "https://www.nature.com/articles/s41746-026-03442-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "CT-病理多模态深度学习预测I期肺腺癌复发风险",
+   "link": "https://www.nature.com/articles/s41746-026-03467-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "纵向病历中的健康状态不稳定与异质衰老轨迹",
+   "link": "https://www.nature.com/articles/s41746-026-03482-9",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "急诊早期脓毒症识别的可解释机器学习评分：多中心外部验证",
+   "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00599-7/fulltext?rss=yes",
+   "source": "eClinicalMedicine"
+  },
+  {
+   "title": "DeSURVAE脑膜瘤分割多中心验证",
+   "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004779?dgcid=rss_sd_all",
+   "source": "Medical Image Analysis"
+  },
+  {
+   "title": "深度学习超声估算孕龄并提升FGR检出",
+   "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00607-3/fulltext?rss=yes",
+   "source": "eClinicalMedicine"
+  },
+  {
+   "title": "多模态 AI 鉴别细菌性与病毒性上呼吸道感染",
+   "link": "https://www.nature.com/articles/s41746-026-03492-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "生成式AI心理健康支持的风险治理架构",
+   "link": "https://www.nature.com/articles/s41746-026-03510-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "生成具备复杂功能的蛋白质",
+   "link": "https://www.nature.com/articles/s42256-026-01330-9",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "AI整合与标准乳腺X线筛查路径诊断准确性：系统综述与网状Meta分析",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+   "source": "PubMed · Radiology. Imaging cancer"
+  },
+  {
+   "title": "学习型健康系统中两款环境AI记录应用的快速比较评估",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43077293/",
+   "source": "PubMed · Journal of the American Medical Informatics Association : JAMIA"
+  },
+  {
+   "title": "AI分析ICU入院胸部CT体成分与6个月死亡率",
+   "link": "https://www.nature.com/articles/s41746-026-03509-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多模态AI筛选胰腺癌铁死亡联合用药",
+   "link": "https://www.nature.com/articles/s41746-026-03476-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "扩散模型从手持眼底彩照生成荧光血管造影",
+   "link": "https://www.nature.com/articles/s41746-026-03462-z",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "AI模型预测胰腺囊性病变患者胰腺癌风险",
+   "link": "https://www.nature.com/articles/s41746-026-03441-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "自监督预训练网络用于骨科X线分类",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43069377/",
+   "source": "PubMed · Skeletal radiology"
+  }
+ ]
+}
