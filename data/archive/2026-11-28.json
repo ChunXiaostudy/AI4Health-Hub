@@ -133,9 +133,10 @@
 "rank": 11.31,
 "abstract_days": [
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
-"abstract_err": "springer-api: empty; springer: empty; page: no abstract in meta (226420 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
+"abstract_err": "springer-api: empty; springer: empty; page: no abstract in meta (227609 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
 },
 {
 "title": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy.",
@@ -301,7 +302,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -473,7 +475,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
