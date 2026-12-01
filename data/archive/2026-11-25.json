@@ -539,7 +539,8 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1034,9 +1035,10 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: HTTP Error 404: Not Found"
+"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: The read operation timed out; openalex: HTTP Error 404: Not Found"
 },
 {
 "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
@@ -1975,9 +1977,10 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
+"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: The read operation timed out; openalex: empty"
 },
 {
 "title": "Automation Bias and the Erosion of Physicians’ Cognitive Sovereignty",

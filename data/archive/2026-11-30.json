@@ -65,7 +65,13 @@
 "abstract": "Publication date: February 2027 Source: Medical Image Analysis, Volume 116 Author(s): Deepak Alapatt, Jennifer Eckhoff, Zhiliang Lyu, Yutong Ban, Jean-Paul Mazellier, Sarah Choksi, Kunyi Yang, Po-Hsing Chiang, Noemi Zorzetti, Samuele Cannas, Daniel Neimark, Omri Bar, Amine Yamlahi, Jakob Hennighausen, Xiaohan Wang, Rui Li, Long Liang, Yuxian Wang, Saurabh Koju, Binod Bhattarai",
 "day": "2026-11-30",
 "rank": 11.0,
-"zh_abstract": "出版日期：2027年2月 来源：Medical Image Analysis，第116卷 作者：Deepak Alapatt, Jennifer Eckhoff, Zhiliang Lyu, Yutong Ban, Jean-Paul Mazellier, Sarah Choksi, Kunyi Yang, Po-Hsing Chiang, Noemi Zorzetti, Samuele Cannas, Daniel Neimark, Omri Bar, Amine Yamlahi, Jakob Hennighausen, Xiaohan Wang, Rui Li, Long Liang, Yuxian Wang, Saurabh Koju, Binod Bhattarai"
+"zh_abstract": "出版日期：2027年2月 来源：Medical Image Analysis，第116卷 作者：Deepak Alapatt, Jennifer Eckhoff, Zhiliang Lyu, Yutong Ban, Jean-Paul Mazellier, Sarah Choksi, Kunyi Yang, Po-Hsing Chiang, Noemi Zorzetti, Samuele Cannas, Daniel Neimark, Omri Bar, Amine Yamlahi, Jakob Hennighausen, Xiaohan Wang, Rui Li, Long Liang, Yuxian Wang, Saurabh Koju, Binod Bhattarai",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43111142/"
+}
+]
 },
 {
 "title": "Automated Sacroiliac Joint Localization and Multilabel Classification of MRI Structural Lesions in Axial Spondyloarthritis: Multicenter External Validation and Radiologist Comparison.",
@@ -224,7 +230,8 @@
 "day": "2026-11-30",
 "rank": 9.0,
 "abstract_days": [
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
