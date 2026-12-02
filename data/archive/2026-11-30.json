@@ -231,7 +231,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-11-30",
-"2026-12-01"
+"2026-12-01",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -627,7 +628,13 @@
 "abstract": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
 "day": "2026-11-30",
 "rank": 8.35,
-"zh_abstract": "在 3D 医学图像中分割解剖结构和病理病变，是诊断、治疗计划和疾病监测的基础。然而，密集 3D 标签是医学中最稀缺的数据之一，基于这些标签训练的分割模型在训练分布之外泛化能力很差。通用多模态大语言模型（MLLMs）并未接受过分割体数据的训练，但它们已经掌握临床医生用语言描述的许多解剖学和影像学知识。我们提出 RadContour，一种无需训练的流程，将冻结的 MLLM 转变为可由文本提示的 CT、MRI 和 PET 体数据 3D 分割器，在切片上绘制轮廓，很像放射科医生勾画病灶。MLLM 是唯一的视觉组件。它根据自由文本提示规划目标，由粗到细地在 3D 中定位目标，并在少数关键帧上描绘闭合轮廓。随后，确定性几何方法将这些轮廓组装成 3D 掩膜。我们在涵盖 923 个体数据的 17 个公开 CT、MRI 和 PET 基准上对 RadContour 进行零样本评估。在九个肿瘤和病变基准上，RadContour 在相同病例上的平均 Dice 与训练后的最先进方法相当（58.7 对 58.4），并且是其他所有经训练的文本可提示模型的两倍以上。在软组织肉瘤上，它几乎达到最佳训练模型 Dice 的两倍（76.5 对 39.3）。在 25 个骨干 MLLM 上，准确率随骨干模型能力变化，而流程保持不变。"
+"zh_abstract": "在 3D 医学图像中分割解剖结构和病理病变，是诊断、治疗计划和疾病监测的基础。然而，密集 3D 标签是医学中最稀缺的数据之一，基于这些标签训练的分割模型在训练分布之外泛化能力很差。通用多模态大语言模型（MLLMs）并未接受过分割体数据的训练，但它们已经掌握临床医生用语言描述的许多解剖学和影像学知识。我们提出 RadContour，一种无需训练的流程，将冻结的 MLLM 转变为可由文本提示的 CT、MRI 和 PET 体数据 3D 分割器，在切片上绘制轮廓，很像放射科医生勾画病灶。MLLM 是唯一的视觉组件。它根据自由文本提示规划目标，由粗到细地在 3D 中定位目标，并在少数关键帧上描绘闭合轮廓。随后，确定性几何方法将这些轮廓组装成 3D 掩膜。我们在涵盖 923 个体数据的 17 个公开 CT、MRI 和 PET 基准上对 RadContour 进行零样本评估。在九个肿瘤和病变基准上，RadContour 在相同病例上的平均 Dice 与训练后的最先进方法相当（58.7 对 58.4），并且是其他所有经训练的文本可提示模型的两倍以上。在软组织肉瘤上，它几乎达到最佳训练模型 Dice 的两倍（76.5 对 39.3）。在 25 个骨干 MLLM 上，准确率随骨干模型能力变化，而流程保持不变。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2611.36109"
+}
+]
 },
 {
 "title": "An agentic system for automated evidence-grounded echocardiography interpretation",

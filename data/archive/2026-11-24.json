@@ -309,7 +309,13 @@
 "abstract": "[La Radiologia medica] Artificial intelligence (AI) detects findings in medical images at a level that, for specific tasks, matches or exceeds that of an expert radiologist. Detecting a finding, however, is not the same as understanding a disease. AI radiology literature rarely distinguishes between these two processes. This article proposes a four-level cognitive hierarchy, inspired by Ackoff's [1] model of data, information, knowledge, and wisdom, to analyze at which level current AI operates and its epistemic and ethical consequences. The four levels, detection, classification, diagnosis, and clinical comprehension, form a gradient of increasing cognitive demand. The last of these corresponds to the tacit knowledge described by Polanyi [2] and is consistent with classic studies of radiological perception. Recent literature on epistemic authority in medicine suggests that the gap between this level and AI reflects, at least in part, a difference in the type of justification underpinning clinical judgment. AI reliably automates the first two levels, makes partial progress on the third when structured clinical data are available, and currently lacks an operational counterpart for the fourth. This distinction has implications for the training of specialists and for clinical responsibility, which remains with the radiologist in AI-assisted diagnosis.",
 "day": "2026-11-24",
 "rank": 9.31,
-"zh_abstract": "[La Radiologia medica] 人工智能（AI）在医学图像中检测发现的能力，在特定任务上达到或超过专家放射科医师的水平。然而，检测到某一发现并不等同于理解一种疾病。AI放射学文献很少区分这两个过程。本文受Ackoff[1]的数据、信息、知识和智慧模型启发，提出一个四级认知层级，以分析当前AI在哪个层级运行及其认识论和伦理后果。这四个层级——检测、分类、诊断和临床理解——构成认知需求递增的梯度。最后一级对应于Polanyi[2]所描述的默会知识，并与放射学感知的经典研究一致。近期关于医学中认识论权威的文献表明，这一层级与AI之间的差距至少部分反映了支撑临床判断的证成类型差异。AI可靠地自动化前两个层级，在可获得结构化临床数据时在第三层级取得部分进展，目前尚缺乏第四层级的可操作对应物。这一区分对专科医师培训和临床责任具有意义；在AI辅助诊断中，临床责任仍由放射科医师承担。"
+"zh_abstract": "[La Radiologia medica] 人工智能（AI）在医学图像中检测发现的能力，在特定任务上达到或超过专家放射科医师的水平。然而，检测到某一发现并不等同于理解一种疾病。AI放射学文献很少区分这两个过程。本文受Ackoff[1]的数据、信息、知识和智慧模型启发，提出一个四级认知层级，以分析当前AI在哪个层级运行及其认识论和伦理后果。这四个层级——检测、分类、诊断和临床理解——构成认知需求递增的梯度。最后一级对应于Polanyi[2]所描述的默会知识，并与放射学感知的经典研究一致。近期关于医学中认识论权威的文献表明，这一层级与AI之间的差距至少部分反映了支撑临床判断的证成类型差异。AI可靠地自动化前两个层级，在可获得结构化临床数据时在第三层级取得部分进展，目前尚缺乏第四层级的可操作对应物。这一区分对专科医师培训和临床责任具有意义；在AI辅助诊断中，临床责任仍由放射科医师承担。",
+"also": [
+{
+"source": "PubMed · Frontiers in artificial intelligence",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43121611/"
+}
+]
 },
 {
 "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets.",

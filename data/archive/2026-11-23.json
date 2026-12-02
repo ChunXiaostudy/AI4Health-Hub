@@ -1077,7 +1077,13 @@
 "reason": "有新意的预印本方法与多组对照实验，但生物医学相关性间接、无外部临床验证，属值得一看档。",
 "abstract": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in training sets and find that more monofacts consistently yield more discoveries across two open-weight model families, sampling strategies, and reasoning budgets. Further experiments show the relationship weakens under miscalibration, cannot be explained by training-set diversity, and can transfer across scientific domains when paired with in-domain data. Together, our results identify monofact rate in ",
 "day": "2026-11-23",
-"rank": 7.49
+"rank": 7.49,
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2611.03617"
+}
+]
 },
 {
 "title": "One state, many questions: Opsis gives a frontier model typed eyes for pathology",

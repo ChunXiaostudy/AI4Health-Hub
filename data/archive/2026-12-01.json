@@ -493,7 +493,13 @@
 "score": 6,
 "reason": "FDA器械许可属监管实质进展，但仅标题无细节，受标题限制封顶6分",
 "day": "2026-12-01",
-"rank": 10.0
+"rank": 10.0,
+"also": [
+{
+"source": "Medical Device Network",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGtkdTBHaXpOOEx2d3p2cTl3MzZnMjZoTnY3WDIwS2loVVJYVU0wNm1obFFZbW0tWktyMnF4ME80RHRheEhHSjdfWlBKT0tmYXplNDBfdFBaNk03WW1DOW9aRXJUTHlmcXZUTWJKYzFwMFBwVWxUODNpUTVaZHVNMUVoSk9yaUl1UkxmTHdpZ1oxOGpLVUU5V0tYd3pYZUpIb09Ra0FvUGNJNVNmQTctSHlB?oc=5"
+}
+]
 },
 {
 "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
@@ -1203,7 +1209,8 @@
 "day": "2026-12-01",
 "rank": 9.0,
 "abstract_days": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1944,7 +1951,8 @@
 "day": "2026-12-01",
 "rank": 8.0,
 "abstract_days": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2014,7 +2022,8 @@
 "day": "2026-12-01",
 "rank": 8.0,
 "abstract_days": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
