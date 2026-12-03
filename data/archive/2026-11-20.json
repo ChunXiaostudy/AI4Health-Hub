@@ -1349,7 +1349,13 @@
 "abstract": "Reliable evaluation of vision-language models (VLMs) and medical vision-language models (Medical-VLMs) requires calibrated confidence, particularly under realistic clinical conditions. However, existing efforts mainly focused on improving accuracy, leaving calibration in the medical domain underexplored. To this end, we propose MVC-Bench, a calibration-centric benchmark for medical image classification with VLMs and Medical-VLMs. MVC-Bench assesses the calibration across three axes: (i) robustness to modality, backbone, and domain shift (ii) effectiveness of calibration strategies and prompt-tuning methods (iii) stability under prompt-template and random-seed variations. The benchmark covers eight different backbones, three medical modalities, including fundus imaging, histopathology, and chest X-ray under in-domain and domain shift settings. It compares post-hoc calibration, train-time ",
 "day": "2026-11-20",
 "rank": 8.64,
-"zh_abstract": "视觉语言模型（VLMs）和医学视觉语言模型（Medical-VLMs）的可靠评估需要经过校准的置信度，尤其是在真实临床条件下。然而，现有工作主要集中于提高准确率，使医学领域的校准问题尚未得到充分探索。为此，我们提出 MVC-Bench，一个以校准为中心的基准，用于使用 VLMs 和 Medical-VLMs 进行医学图像分类。MVC-Bench 从三个维度评估校准：（i）对模态、骨干网络和域偏移的稳健性；（ii）校准策略和提示调优方法的有效性；（iii）在提示模板和随机种子变化下的稳定性。该基准涵盖八种不同骨干网络、三种医学模态，包括眼底成像、组织病理学和胸部 X 射线，在域内和域偏移设置下进行评估。它比较事后校准、训练时"
+"zh_abstract": "视觉语言模型（VLMs）和医学视觉语言模型（Medical-VLMs）的可靠评估需要经过校准的置信度，尤其是在真实临床条件下。然而，现有工作主要集中于提高准确率，使医学领域的校准问题尚未得到充分探索。为此，我们提出 MVC-Bench，一个以校准为中心的基准，用于使用 VLMs 和 Medical-VLMs 进行医学图像分类。MVC-Bench 从三个维度评估校准：（i）对模态、骨干网络和域偏移的稳健性；（ii）校准策略和提示调优方法的有效性；（iii）在提示模板和随机种子变化下的稳定性。该基准涵盖八种不同骨干网络、三种医学模态，包括眼底成像、组织病理学和胸部 X 射线，在域内和域偏移设置下进行评估。它比较事后校准、训练时",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2509.21979"
+}
+]
 },
 {
 "title": "Are We Grading Properly? Understanding Failure Modes in Medical Benchmarks",

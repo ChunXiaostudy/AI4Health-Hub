@@ -779,7 +779,8 @@
 "day": "2026-12-03",
 "rank": 9.0,
 "abstract_days": [
-"2026-12-03"
+"2026-12-03",
+"2026-12-04"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1309,7 +1310,13 @@
 "score": 6,
 "reason": "大额融资属重要档，但仅标题、缺企业与管线细节，且受标题上限约束",
 "day": "2026-12-03",
-"rank": 8.31
+"rank": 8.31,
+"also": [
+{
+"source": "中华网财经",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Q1gwUjZxd0p0SzJBc3BDX3pKWDFCRUNWSEd1NG1hMlRKcDNXLWI2NTJXVE5GbkZ2MG80SERLbWlpckRyV0lJVUcyUmNadnF1bFgySFhrZ3NkcVQyX2ZTMTU5eGtZeWhhTEk3NzRmTmM?oc=5"
+}
+]
 },
 {
 "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
