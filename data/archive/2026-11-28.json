@@ -137,9 +137,10 @@
 "2026-11-30",
 "2026-12-01",
 "2026-12-03",
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
-"abstract_err": "springer-api: empty; springer: empty; page: no abstract in meta (227926 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
+"abstract_err": "springer-api: empty; springer: empty; page: no abstract in meta (227924 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
 },
 {
 "title": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy.",
@@ -309,7 +310,8 @@
 "2026-11-30",
 "2026-12-01",
 "2026-12-03",
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -485,7 +487,8 @@
 "2026-11-30",
 "2026-12-01",
 "2026-12-03",
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1151,7 +1154,13 @@
 "abstract": "We developed a large language model-based tool that captures expert reasoning in bile acid structure elucidation, drawing on hand written notebooks, scientific literature, and recorded voice-to-text analytical sessions. It generates human-readable reports detailing evidence for and against candidate structures, tracing each inference to its source and identifying ambiguities. When applied to data, the tool proposes bile acid conjugates lacking reference spectra.",
 "day": "2026-11-28",
 "rank": 7.81,
-"zh_abstract": "我们开发了一种基于大语言模型的工具，用于在胆汁酸结构解析中捕捉专家推理，其依据包括手写笔记本、科学文献以及录制的语音转文字分析会话。该工具生成人类可读的报告，详细说明支持或反对候选结构的证据，将每一项推断追溯至其来源，并识别歧义。应用于数据时，该工具可提出缺乏参考谱图的胆汁酸结合物。"
+"zh_abstract": "我们开发了一种基于大语言模型的工具，用于在胆汁酸结构解析中捕捉专家推理，其依据包括手写笔记本、科学文献以及录制的语音转文字分析会话。该工具生成人类可读的报告，详细说明支持或反对候选结构的证据，将每一项推断追溯至其来源，并识别歧义。应用于数据时，该工具可提出缺乏参考谱图的胆汁酸结合物。",
+"also": [
+{
+"source": "PubMed · bioRxiv : the preprint server for biology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43134780/"
+}
+]
 },
 {
 "title": "rnaModScan: context-aware deep learning-based filtering of nanopore m6A and inosine calls",

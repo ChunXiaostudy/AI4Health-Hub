@@ -426,6 +426,10 @@
 {
 "source": "Yahoo Finance",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGM3WGhuUlVRZi1HY2NORS1oeDluNTRjSnVnNUZvTWtHOG1kVlR3Q1ppQng5ckNjY1R3eGJhNTBsTXMtUXVTOWN0OUhYdWtnLUdjcGN6MnJjanlZQ3R5X0NGc1lEMF9wcWJsdmJNSFFYMUJHU1FvQU5Mb1lfRFFhSkN0TGU0NUtTVkRPTUJUOGlYUklhNXRBcnJPcWZMMjg?oc=5"
+},
+{
+"source": "KarloBag.eu",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzZQN0R5enhMSHRVZmsxS2NuQ1FHNHNlSEI3UkFQNkw0UnpMMWVKb1lUN0JmMHlRSnlFdEgxS3JudGhCSzQ3M2hXSktzWVFxeHR3QlpzM2lLdU5wZDQwMG55V0Jib0tvc0lROEF3ZjBZUVVtRXNGV1pHQnRmeThhOUlKM3hWY0t6YUgySlBVYWgtLTZIaUNqLWxOY19NM0ZQQ0ZGMmQ5RzJmQVd1TEQtS0VnbVZRa016MzhXQXhB?oc=5"
 }
 ],
 "keep": true,
@@ -780,7 +784,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-03",
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

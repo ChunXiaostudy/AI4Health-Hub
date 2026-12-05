@@ -868,6 +868,10 @@
 {
 "source": "SmartHey",
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mUDRDR0hLd0RWemI3QUZZX3M5clY3bnFiQnd2d1JRQzd1ZGxRV0JyeU5GeFNsSDE2SVp6YkJDSlFSdW5sa3F3anozTk43UmZRVEo4NUZfdkpTeUZJb2c?oc=5"
+},
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wS0VZRExyQ2lmdnB0NzNHcjJ2Sk9DbWhHc1FaN0lMTGszaXFkMlpRc2pfbHc4N3VZd2R6THNKMGw2N01nRm5wN1ZCZmM2WkpTZ0NjTXJObHZKSUNVRFhCWFdmXy1XeExDTzRPR2d5Mkp6Z1FDaWduZk85bFBwdw?oc=5"
 }
 ]
 },
@@ -902,7 +906,8 @@
 "day": "2026-12-04",
 "rank": 9.0,
 "abstract_days": [
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2141,6 +2146,14 @@
 {
 "source": "DoNews",
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vRmVyWTY0aTJxUGJzQ012N05fNUcwZzhTNGhKcGdPRmM3QmtFN01CVy1MR2daR0FaX1JCdzc0STJtUUlpempnSTRyYnhWUlhmQjB3Z05yYlF4ZGJ0OUE?oc=5"
+},
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IdDJLT0xiY21tbzRHMVpNNWgzak44N1A1SG9xQmpxdDVYYTh6eFJPeFhndjhTWkszOUVzcFFlN2hVZkZYNzdaZWVfdw?oc=5"
+},
+{
+"source": "凤凰网科技",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ianFNT0RxNG56QWxoZFF4UkFleXJYSkY3NHZsZnVrRk9Ma2Z2SHo2MDMxd1RqUmVhaVZDNm14a2Q4Nlc0bmlBbHM1cno?oc=5"
 }
 ],
 "keep": true,
@@ -2802,7 +2815,8 @@
 "day": "2026-12-04",
 "rank": 8.14,
 "abstract_days": [
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },
@@ -4039,7 +4053,13 @@
 "abstract": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpretability methods offer partial insight into model behavior, but their outputs still require expert reinterpretation and do not provide a direct basis for auditing individual predictions. We present SleepVLM, a vision-language model that casts sleep staging as visual reasoning over rendered polysomnography waveform images. For each epoch, SleepVLM outputs a stage together with the applicable American Academy of Sleep Medicine rules and an auditable rationale. The model is trained using a two-stage framework: waveform-perceptual pre-training followed by rule-grounded supervised fine-tuning over a mixture of fine-gra",
 "day": "2026-12-04",
 "rank": 7.64,
-"zh_abstract": "睡眠分期对于睡眠评估和睡眠障碍诊断至关重要。近年来，自动睡眠分期系统已达到接近人类专家的准确率，但其预测的黑箱性质阻碍了临床信任和采用。现有的可解释性方法提供了对模型行为的部分洞察，但其输出仍需要专家重新解释，并且不能为审核个体预测提供直接依据。我们提出SleepVLM，一种视觉语言模型（vision-language model），将睡眠分期视为对渲染的多导睡眠图波形图像的视觉推理。对于每个epoch，SleepVLM输出一个分期，以及适用的美国睡眠医学会（American Academy of Sleep Medicine, AASM）规则和可审核的理由。该模型使用两阶段框架训练：波形感知预训练，随后在混合的细粒度……上进行规则接地的监督微调。"
+"zh_abstract": "睡眠分期对于睡眠评估和睡眠障碍诊断至关重要。近年来，自动睡眠分期系统已达到接近人类专家的准确率，但其预测的黑箱性质阻碍了临床信任和采用。现有的可解释性方法提供了对模型行为的部分洞察，但其输出仍需要专家重新解释，并且不能为审核个体预测提供直接依据。我们提出SleepVLM，一种视觉语言模型（vision-language model），将睡眠分期视为对渲染的多导睡眠图波形图像的视觉推理。对于每个epoch，SleepVLM输出一个分期，以及适用的美国睡眠医学会（American Academy of Sleep Medicine, AASM）规则和可审核的理由。该模型使用两阶段框架训练：波形感知预训练，随后在混合的细粒度……上进行规则接地的监督微调。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2603.26738"
+}
+]
 },
 {
 "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
@@ -4463,7 +4483,13 @@
 "score": 5,
 "reason": "仅标题的产品发布，无性能或验证信息，属一般行业动态档",
 "day": "2026-12-04",
-"rank": 7.5
+"rank": 7.5,
+"also": [
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSnJfWW1WbzVzWVBtSEdWVDR4YlpKWVFXVEI2Y2RRWmd5ZW1SZV95SEwxS0wzUExWZGlUVTZoWHEzMjkwaC1nbC1MYw?oc=5"
+}
+]
 },
 {
 "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
@@ -5370,7 +5396,13 @@
 "score": 5,
 "reason": "监管相关实质进展，但仅标题信息，限5分",
 "day": "2026-12-04",
-"rank": 7.31
+"rank": 7.31,
+"also": [
+{
+"source": "AI Weekly",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk1lR215TnI5MUs1ODE4elU4eGFBUGE3SkZlcWpUSDFfVmxhcmJxbHQwLS1SREZCTHpLRkl1RHl5b2hsU09kWUd4RTIxcHVtZUw3US04cFVyb3Y2RzJxNHBQaFpCQmJGakUwZjNBQXpXdlhnZzdVU1N3dWxkU21pSzBCT2Fjc1J2Zmcxcw?oc=5"
+}
+]
 },
 {
 "title": "AI制药迎重大时刻！谷歌开源细胞大模型，有望攻克癌细胞耐药问题 | 药财局",

@@ -3904,7 +3904,13 @@
 "score": 3,
 "reason": "仅标题、无正文的评论类内容，仅复述观点，属增量档",
 "day": "2026-11-24",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "Technology Org",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5"
+}
+]
 },
 {
 "title": "微信医疗AI Agent：重构就医流程的数字协作者",
