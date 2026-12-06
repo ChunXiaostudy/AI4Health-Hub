@@ -982,7 +982,13 @@
 "score": 5,
 "reason": "头部厂商医疗大模型新版本发布，但仅标题信息，取值得一看档",
 "day": "2026-12-05",
-"rank": 7.5
+"rank": 7.5,
+"also": [
+{
+"source": "CryptoRank",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNi1vdkt5YUxKUlNtclZ5S25QUTl2U0ZNUGlGNGdIMnJRZ0hQT0l4NEJyekdGZU9pWGd3RmF1SGFlTVl5X29ETFZPOHZIUnpWNEFWZU1ZVkRfV2pS?oc=5"
+}
+]
 },
 {
 "title": "A Data- and AI-Driven Multimodal Model for Precision Medicine in Cervical Cancer",

@@ -907,9 +907,16 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43131603/"
+}
+]
 },
 {
 "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
@@ -2816,7 +2823,8 @@
 "rank": 8.14,
 "abstract_days": [
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },
@@ -4488,6 +4496,14 @@
 {
 "source": "新浪网",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSnJfWW1WbzVzWVBtSEdWVDR4YlpKWVFXVEI2Y2RRWmd5ZW1SZV95SEwxS0wzUExWZGlUVTZoWHEzMjkwaC1nbC1MYw?oc=5"
+},
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTk40N0ZTd1kzNm4yc2VROFVYYWxuQ3JMdVczb0lYRXpWZ25DQmVmVFpyeG5wNzhKR1BlcmwybDBzUWU0akFfVmhodk14bTQ1RGVkRHNZZTJybzU1MGJ2bkp6Y3FiUTNLVWxzVEplazRFd2lPVmozYURvcmNCMk0?oc=5"
+},
+{
+"source": "观点网",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1obG9kakRDVFRvU2txdDl6a1hjZnNITjBuZHBRR1RNMzZSMWpwcmNTTGxPNVVwSERuYWNuLUQ5ampyV01RQi1DaDRBRQ?oc=5"
 }
 ]
 },
