@@ -665,6 +665,14 @@
 {
 "source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43136769/"
+},
+{
+"source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43137115/"
+},
+{
+"source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43136282/"
 }
 ],
 "keep": true,
@@ -1019,7 +1027,13 @@
 "score": 3,
 "reason": "仅标题的行业动态，无具体金额或交易细节，属增量档",
 "day": "2026-12-06",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "中华网财经",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xT0tCTzFXanBwOFlRZi1EU1dWbWEyejJTU3FOc0NoUmtTM0FzTURhMHdVMFBKNTc2U0RWYV9seFBIQk5VdDhjQU9pTUhGSUoxZm0ycDRueVRFbzhjTi12anRzcVpMUUlFSWRfLU53?oc=5"
+}
+]
 },
 {
 "title": "钟南山：医疗AI要回到临床并经得住验证 并不能替代医生",
