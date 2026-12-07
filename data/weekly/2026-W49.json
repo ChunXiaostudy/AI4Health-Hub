@@ -1,0 +1,109 @@
+{
+ "week": "2026-W49",
+ "range": "2026-11-30 ~ 2026-12-06",
+ "partial": false,
+ "generated": "2026-12-07T09:30:57.543900+00:00",
+ "summary": "本周医学AI研究继续向基础模型、可解释框架与真实世界验证推进。影像与病理方面，VersaMammo基于679,911张多机构钼靶图像构建乳腺钼靶基础模型，在5类临床任务92项实验中表现领先[5]；BUS-CoTD以显式诊断推理工作流在多个乳腺超声数据集上优于通用模型，外部BUSI集平衡准确率0.832，并开展9名放射科医生参与的回顾性阅片研究[2]。真实世界评估中，一项研究在城市公立医疗体系评估204个放射AI模型、覆盖72项诊断任务并持续监测错误[10]；瑞典ScreenTrustMRI随机试验检验AI风险分层后补充MRI能否减少钼靶阴性高危女性的早期检出失败[4]。\n\n临床预测与决策方面，ORacle基于17万余台手术、2900万分钟术中数据训练生理基础模型，外部医院验证其预测误差优于麻醉医师[1]；前列腺数字器官模型基于逾20万例多中心数据开发并外部验证，覆盖诊断、分期与长期预后预测[7]。可解释性方面，PSS在睡眠分期模型潜空间构建可重建至EEG/EOG/EMG的原型字典，并在11个数据集12317名受试者上评估[3]；RAVEN在逾百万人EHR序列上做生成式预训练，并指出重复事件会虚高基础模型评估指标[15]。\n\n大模型与智能体的落地评估更关注失败模式与流程匹配。NHS初级保健真实数据评估显示，LLM用药安全系统问题识别表现强，但完整正确的“问题-干预”配对仅占46.9%，失败主因是情境推理而非药物知识缺口[9]。单中心盲法随机非劣效评估显示，多智能体大模型生成的门诊回复在临床医生评分上与护士回复相当[11]；一项单中心前瞻性RCT的评论介绍，专用LLM智能体采集病史效果不劣于眼科住院医师[16]。JAMIA范围综述纳入90项研究，梳理混合专家架构在医学基础模型中的应用与验证[13]。\n\n数字健康方面，10家公立基层诊所开展RCT，161名亚洲成人急性哮喘发作救治后使用可穿戴听诊器记录呼吸音与呼吸频率，评估哮喘控制与生活质量[14]；COPD远程医疗伞状综述汇总10项系统综述，提示远程康复在中等确定性证据下改善运动能力与症状评分[17]。基于Transformer的模型分析单夜睡眠数据推断抗抑郁药摄入，用于远程每日依从性监测[8]。总体看，本周证据以同行评审研究为主，但结论多受限于特定数据与场景，仍需持续外部验证。",
+ "items": [
+  {
+   "title": "ORacle：术中个性化生理基础模型",
+   "link": "https://www.nature.com/articles/s41551-026-01847-9",
+   "source": "Nature Biomedical Engineering"
+  },
+  {
+   "title": "乳腺超声视觉语言模型：显式诊断推理工作流",
+   "link": "https://www.nature.com/articles/s41746-026-03514-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "基于原型的可解释睡眠分期与亚期模式发现",
+   "link": "https://www.nature.com/articles/s41746-026-03497-2",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "瑞典ScreenTrustMRI：AI高危分层后补充MRI筛查随机试验",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112877/",
+   "source": "PubMed · Lancet (London, England)"
+  },
+  {
+   "title": "VersaMammo乳腺钼靶基础模型",
+   "link": "https://www.nature.com/articles/s41551-026-01799-0",
+   "source": "Nature Biomedical Engineering"
+  },
+  {
+   "title": "可解释多模态神经影像框架用于阿尔茨海默病诊断",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138099/",
+   "source": "PubMed · IEEE transactions on medical imaging"
+  },
+  {
+   "title": "经验证的前列腺数字器官模型用于临床决策支持",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120043/",
+   "source": "PubMed · Nature biomedical engineering"
+  },
+  {
+   "title": "单夜睡眠数据AI标志物检测抗抑郁药暴露",
+   "link": "https://www.nature.com/articles/s41551-026-01830-4",
+   "source": "Nature Biomedical Engineering"
+  },
+  {
+   "title": "NHS初级保健真实数据评估LLM用药安全审查",
+   "link": "https://www.nature.com/articles/s41746-026-03457-w",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "放射AI五年真实世界评估：204个模型",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131184/",
+   "source": "PubMed · PLOS digital health"
+  },
+  {
+   "title": "AI 生成患者门户回复的盲法随机非劣效评估",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109142/",
+   "source": "PubMed · Journal of the American Medical Informatics Association : JAMIA"
+  },
+  {
+   "title": "知识图谱驱动的大模型个性化备考练习系统",
+   "link": "https://www.nature.com/articles/s41746-026-03522-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "医学基础模型中的混合专家架构综述",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108600/",
+   "source": "PubMed · Journal of the American Medical Informatics Association : JAMIA"
+  },
+  {
+   "title": "可穿戴听诊器用于急性哮喘发作后成人健康结局的随机对照试验",
+   "link": "https://www.nature.com/articles/s41746-026-03310-0",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "RAVEN：面向结构化电子病历的复发感知基础模型",
+   "link": "https://www.nature.com/articles/s41746-026-03386-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "述评：大模型用于病史采集的单中心RCT",
+   "link": "https://www.nature.com/articles/s41746-026-03626-x",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "COPD远程医疗的伞状综述：有效性、安全性与证据确定性",
+   "link": "https://www.nature.com/articles/s41746-026-03481-w",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "RD-Embed：从临床记录构建罕见病知识统一表征",
+   "link": "https://www.nature.com/articles/s41746-026-03496-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "剂量梯度引导网络由5%钆剂量合成标准剂量CE-MRI",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138101/",
+   "source": "PubMed · IEEE transactions on medical imaging"
+  },
+  {
+   "title": "多模态大模型胃放大内镜自动报告与诊断系统",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137787/",
+   "source": "PubMed · Surgical endoscopy"
+  }
+ ]
+}
