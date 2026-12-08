@@ -9,7 +9,7 @@
 "year": 2025,
 "date": "2025-02-16",
 "link": "https://doi.org/10.48550/arXiv.2502.11211",
-"cites": 169,
+"cites": 171,
 "zh_title": "LLM医疗智能体综述：离Baymax还有多远？",
 "summary": "ACL 2025综述梳理LLM医疗智能体的架构、应用与挑战，涵盖规划、推理与外部能力增强。",
 "key_points": [
@@ -110,7 +110,7 @@
 "year": 2025,
 "date": "2025-01-02",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.636",
-"cites": 76,
+"cites": 78,
 "zh_title": "异常感知反馈改进医学大型视觉语言模型",
 "summary": "研究提出UMed-LVLM，并构建MAU数据集与两阶段方法，以提升医学图像异常定位与解读。",
 "key_points": [
@@ -161,7 +161,7 @@
 "year": 2025,
 "date": "2025-05-15",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.950",
-"cites": 43,
+"cites": 44,
 "zh_title": "临床小语言模型的模块化合成数据适配方法",
 "summary": "提出模块化框架，用合成数据、预指令微调、模型合并与临床任务对齐适配临床小语言模型。",
 "key_points": [
@@ -187,7 +187,7 @@
 "year": 2025,
 "date": "2025-02-26",
 "link": "https://doi.org/10.48550/arXiv.2502.19175",
-"cites": 44,
+"cites": 45,
 "zh_title": "MEDDxAgent：可解释自动鉴别诊断框架",
 "summary": "提出模块化统一Agent框架MEDDxAgent，支持可解释的自动鉴别诊断，解决现有LLM评估与优化局限。",
 "key_points": [
@@ -445,7 +445,7 @@
 "year": 2025,
 "date": "2025-05-28",
 "link": "https://doi.org/10.48550/arXiv.2505.22240",
-"cites": 21,
+"cites": 22,
 "zh_title": "BioHopR：生物医学多跳多答案推理基准",
 "summary": "ACL 2025 发布 BioHopR 基准，用于评估大模型在生物医学多跳、一对多与多对多关系上的推理能力。",
 "key_points": [
@@ -639,7 +639,7 @@
 "year": 2025,
 "date": "2025-05-31",
 "link": "https://doi.org/10.48550/arXiv.2506.00386",
-"cites": 19,
+"cites": 20,
 "zh_title": "Adaptive-VP：自适应学员对话的LLM虚拟病人框架",
 "summary": "提出LLM虚拟病人框架Adaptive-VP，能根据学员沟通能力调整互动，用于护士沟通培训。",
 "key_points": [
@@ -1253,7 +1253,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.345",
-"cites": 8,
+"cites": 9,
 "zh_title": "挖掘社交媒体生活事件用于心理健康分析",
 "summary": "发布精细标注的社交媒体事件数据集PsyEvent，用于从帖子中挖掘影响心理健康的生活事件。",
 "key_points": [
@@ -1827,7 +1827,7 @@
 "year": 2026,
 "date": "2026-01-20",
 "link": "https://doi.org/10.48550/arXiv.2602.00065",
-"cites": 9,
+"cites": 10,
 "zh_title": "面向心理健康的AI负责任评估",
 "summary": "主张重新思考心理健康AI评估，提出整合临床可靠性、社会背景与公平性的跨学科框架。",
 "key_points": [
@@ -2800,7 +2800,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.2123",
-"cites": 3,
+"cites": 4,
 "zh_title": "AI医院：临床工作流的LLM多智能体系统综述",
 "summary": "ACL 2026 综述 LLM 多智能体系统在诊断、分诊、问诊等临床工作流中的应用，并提出 AI 医院概念。",
 "key_points": [
@@ -2849,7 +2849,7 @@
 "year": 2026,
 "date": "2026-02-03",
 "link": "https://doi.org/10.48550/arXiv.2602.03340",
-"cites": 3,
+"cites": 4,
 "zh_title": "MentalSeek-Dx：精神病学诊断推理",
 "summary": "ACL 2026提出MentalDx Bench基准与MentalSeek-Dx，面向真实临床场景的逐级精神病学诊断推理。",
 "key_points": [
@@ -3555,7 +3555,7 @@
 "year": 2026,
 "date": "2026-01-27",
 "link": "https://doi.org/10.48550/arXiv.2601.19773",
-"cites": 7,
+"cites": 8,
 "zh_title": "强推理还不够：交互式诊断中的证据获取评估",
 "summary": "ACL 2026提出交互式评估框架，以模拟患者和信息覆盖率指标考察诊断中的证据获取过程。",
 "key_points": [
@@ -4227,7 +4227,7 @@
 "year": 2026,
 "date": "2026-04-27",
 "link": "https://doi.org/10.48550/arXiv.2604.24001",
-"cites": 5,
+"cites": 6,
 "zh_title": "CT-FineBench：CT报告生成的细粒度诊断保真度基准",
 "summary": "提出CT报告生成诊断保真度基准，细粒度评估疾病相关属性的诊断准确性。",
 "key_points": [
@@ -4329,7 +4329,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.121",
-"cites": 4,
+"cites": 5,
 "zh_title": "PUPPET：心理健康神经符号标准化病人",
 "summary": "提出首个面向心理健康的神经符号虚拟标准化病人PUPPET，可对临床错误作出忠实反应并提供可解释反馈。",
 "key_points": [
@@ -5399,7 +5399,7 @@
 "year": 2026,
 "date": "2026-05-16",
 "link": "https://doi.org/10.18653/v1/2026.findings-acl.917",
-"cites": 2,
+"cites": 3,
 "zh_title": "SEMA-RAG：面向医疗推理的自演化多智能体检索增强生成框架",
 "summary": "针对医疗问答中单轮静态检索与临床多阶段推理不匹配的问题，提出自演化多智能体检索增强生成框架。",
 "key_points": [
@@ -6345,7 +6345,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-demo.67",
-"cites": 2,
+"cites": 3,
 "zh_title": "AnnoHID：低资源医学文本的LLM辅助标注框架",
 "summary": "提出面向低资源医学文本的LLM辅助标注框架AnnoHID，用于缓解医学文本标注困难。",
 "key_points": [
@@ -6699,7 +6699,7 @@
 "year": 2025,
 "date": "2025-02-20",
 "link": "https://doi.org/10.48550/arXiv.2502.14302",
-"cites": 81,
+"cites": 82,
 "zh_title": "MedHallu：医学幻觉检测综合基准",
 "summary": "提出首个面向医学幻觉检测的基准MedHallu，用于评估大模型医学问答的可靠性。",
 "key_points": [
@@ -6751,7 +6751,7 @@
 "year": 2025,
 "date": "2025-02-21",
 "link": "https://doi.org/10.48550/arXiv.2502.15871",
-"cites": 50,
+"cites": 51,
 "zh_title": "医疗健康大模型可信性综述",
 "summary": "综述系统梳理医疗大模型在真实性、隐私、安全、鲁棒性、公平性与可解释性等可信维度的研究现状。",
 "key_points": [
@@ -6829,7 +6829,7 @@
 "year": 2025,
 "date": "2025-06-11",
 "link": "https://doi.org/10.48550/arXiv.2506.09513",
-"cites": 46,
+"cites": 47,
 "zh_title": "ReasonMed：37万条多智能体生成医学推理数据集",
 "summary": "EMNLP 2025发布迄今最大医学推理数据集ReasonMed，含37万条高质量样本。",
 "key_points": [
@@ -6981,7 +6981,7 @@
 "year": 2025,
 "date": "2025-05-26",
 "link": "https://doi.org/10.48550/arXiv.2505.19933",
-"cites": 34,
+"cites": 35,
 "skip": true
 },
 "0e7ccedbbb8492732ecf08901db44a81c7885c25": {
@@ -7626,7 +7626,7 @@
 "year": 2025,
 "date": "2025-05-26",
 "link": "https://doi.org/10.48550/arXiv.2505.20354",
-"cites": 11,
+"cites": 12,
 "zh_title": "重新思考基于文本的蛋白质理解：检索还是LLM？",
 "summary": "EMNLP 2025论文，分析基于文本的蛋白质理解现有模型与基准，探讨检索与LLM路径。",
 "key_points": [
@@ -10164,7 +10164,7 @@
 "year": 2025,
 "date": "2025-05-16",
 "link": "https://doi.org/10.48550/arXiv.2505.11404",
-"cites": 63,
+"cites": 64,
 "zh_title": "Patho-R1：多模态强化学习的病理专家推理器",
 "summary": "针对病理视觉语言模型诊断准确性与推理合理性不足，提出基于多模态强化学习的病理专家推理器。",
 "key_points": [
@@ -10190,7 +10190,7 @@
 "year": 2025,
 "date": "2025-11-27",
 "link": "https://doi.org/10.48550/arXiv.2511.22018",
-"cites": 50,
+"cites": 51,
 "zh_title": "MedEyes：面向医学渐进式诊断的动态视觉聚焦",
 "summary": "提出强化学习框架MedEyes，学习动态视觉聚焦与迭代推理，以支持医学渐进式诊断。",
 "key_points": [
@@ -10228,7 +10228,7 @@
 "year": 2025,
 "date": "2025-02-22",
 "link": "https://doi.org/10.48550/arXiv.2502.17506",
-"cites": 33,
+"cites": 34,
 "zh_title": "面向药物发现的 RAG 增强协作式 LLM 智能体",
 "summary": "AAAI 2025 提出检索增强的协作式 LLM 智能体方法，以缓解药物发现中领域微调成本高的问题。",
 "key_points": [
@@ -10747,7 +10747,7 @@
 "year": 2025,
 "date": "2025-08-12",
 "link": "https://doi.org/10.1609/aaai.v40i8.37593",
-"cites": 12,
+"cites": 13,
 "zh_title": "SurgPub-Video：面向手术智能的视频视觉语言框架",
 "summary": "发布含3000余个手术视频、2500万标注帧的数据集，并构建专用手术视觉语言模型。",
 "key_points": [
@@ -11584,7 +11584,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i45.41243",
-"cites": 8,
+"cites": 9,
 "zh_title": "MHB：复杂临床任务中的大模型医学幻觉基准",
 "summary": "提出医学幻觉基准 MHB，评估大模型在复杂高风险临床任务中生成似是而非错误信息的问题。",
 "key_points": [
@@ -13636,7 +13636,7 @@
 "year": 2025,
 "date": "2025-11-17",
 "link": "https://doi.org/10.48550/arXiv.2511.12969",
-"cites": 2,
+"cites": 3,
 "zh_title": "HiFusion：从病理图像预测空间基因表达",
 "summary": "提出HiFusion，通过位点内层次对齐与区域上下文融合，从H&E全切片图像预测空间基因表达。",
 "key_points": [
@@ -14491,7 +14491,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i34.40141",
-"cites": 1,
+"cites": 2,
 "skip": true
 },
 "cc939b49b51e9ffc379f62f13d39fc312a5d2b00": {
@@ -17485,7 +17485,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i12.37927",
-"cites": 0,
+"cites": 1,
 "zh_title": "DPPD：扩散式个体化病理解耦的步态分析",
 "summary": "提出扩散式个体化病理解耦模型 DPPD，在统一框架中兼顾视触觉步态分析的准确性与可解释性，用于神经退行性疾病辅助诊断。",
 "key_points": [
@@ -18179,7 +18179,7 @@
 "year": 2025,
 "date": "2025-04-30",
 "link": "https://doi.org/10.24963/ijcai.2025/853",
-"cites": 36,
+"cites": 37,
 "zh_title": "先定位后回答：医学视觉问答的循证基准",
 "summary": "该工作揭示医学多模态大模型定位推理不足导致幻觉，并提出面向循证定位的医学视觉问答基准。",
 "key_points": [
@@ -18333,7 +18333,7 @@
 "year": 2025,
 "date": "2025-05-16",
 "link": "https://doi.org/10.48550/arXiv.2505.10856",
-"cites": 8,
+"cites": 9,
 "zh_title": "ImputeINR：隐式神经表示时间序列插补辅助疾病诊断",
 "summary": "IJCAI 2025 提出 ImputeINR，用隐式神经表示做时间序列插补，服务缺失数据下的疾病诊断。",
 "key_points": [
@@ -18383,7 +18383,7 @@
 "year": 2025,
 "date": "2025-06-21",
 "link": "https://doi.org/10.48550/arXiv.2506.17903",
-"cites": 7,
+"cites": 8,
 "zh_title": "CEDO：鲁棒医学VQA因果优化",
 "summary": "提出因果效应驱动优化框架，缓解医学视觉问答中的语言偏差，提升模型鲁棒性。",
 "key_points": [
@@ -18849,7 +18849,7 @@
 "year": 2025,
 "date": "2025-09-01",
 "link": "https://doi.org/10.24963/ijcai.2025/802",
-"cites": 2,
+"cites": 3,
 "skip": true
 },
 "6007a50bbab2c85706f8b5dd88e9337a8c23dbaf": {
@@ -19027,7 +19027,7 @@
 "year": 2025,
 "date": "2025-10-24",
 "link": "https://doi.org/10.48550/arXiv.2510.21585",
-"cites": 176,
+"cites": 177,
 "zh_title": "REVE：可适配任意设置的EEG基础模型",
 "summary": "NeurIPS 2025提出REVE，在2.5万名受试者上大规模预训练，旨在适应不同EEG采集设置。",
 "key_points": [
@@ -19156,7 +19156,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.17818",
-"cites": 51,
+"cites": 52,
 "zh_title": "PatientSim：角色驱动的医患交互模拟器",
 "summary": "提出PatientSim患者模拟器，基于医学知识生成多样化的患者人设，用于训练或评估医生LLM。",
 "key_points": [
@@ -19233,7 +19233,7 @@
 "year": 2025,
 "date": "2025-06-09",
 "link": "https://doi.org/10.48550/arXiv.2506.07584",
-"cites": 41,
+"cites": 42,
 "zh_title": "MIRA：面向真实世界健康数据的医学时间序列基础模型",
 "summary": "提出医学时间序列基础模型MIRA，在合规医学语料预训练，提升跨机构跨任务迁移能力。",
 "key_points": [
@@ -19284,7 +19284,7 @@
 "year": 2025,
 "date": "2025-06-05",
 "link": "https://doi.org/10.48550/arXiv.2506.04614",
-"cites": 28,
+"cites": 29,
 "skip": true
 },
 "b17d087a5e4c535ece5d4f299a559129d7fd00fd": {
@@ -19671,7 +19671,7 @@
 "year": 2025,
 "date": "2025-10-05",
 "link": "https://doi.org/10.48550/arXiv.2510.04312",
-"cites": 17,
+"cites": 19,
 "zh_title": "CARE-PD：帕金森病步态评估多中心匿名临床数据集",
 "summary": "发布迄今最大的帕金森病3D网格步态公开数据集，覆盖8家临床中心9个队列，支持临床评分等基准。",
 "key_points": [
@@ -22973,7 +22973,7 @@
 "year": 2025,
 "date": "2025-02-14",
 "link": "https://doi.org/10.48550/arXiv.2502.09838",
-"cites": 165,
+"cites": 166,
 "zh_title": "HealthGPT：统一医学视觉理解与生成的LVLM",
 "summary": "提出医学大视觉语言模型HealthGPT，以异构低秩适配H-LoRA在统一自回归范式中整合医学视觉理解与生成。",
 "key_points": [
@@ -22998,7 +22998,7 @@
 "year": 2025,
 "date": "2025-03-05",
 "link": "https://doi.org/10.48550/arXiv.2503.03965",
-"cites": 132,
+"cites": 133,
 "zh_title": "全原子扩散Transformer：分子与材料的统一生成建模",
 "summary": "提出统一的潜在扩散框架ADiT，用同一模型联合生成周期性材料与非周期性分子体系，涵盖全原子建模。",
 "key_points": [
@@ -23024,7 +23024,7 @@
 "year": 2025,
 "date": "2025-02-04",
 "link": "https://doi.org/10.48550/arXiv.2502.02673",
-"cites": 103,
+"cites": 104,
 "zh_title": "MedRAX：胸部X光医学推理智能体",
 "summary": "MedRAX将先进胸片分析工具与多模态大语言模型整合为统一框架，动态调用工具完成胸片解读。",
 "key_points": [
@@ -23075,7 +23075,7 @@
 "year": 2025,
 "date": "2025-03-12",
 "link": "https://doi.org/10.48550/arXiv.2503.10694",
-"cites": 65,
+"cites": 66,
 "zh_title": "医学大模型基准应优先考虑构念效度",
 "summary": "ICML 2025论文指出医学LLM基准多基于执照考试题构建，主张优先考虑构念效度以衡量真实进展。",
 "key_points": [
@@ -23256,7 +23256,7 @@
 "year": 2025,
 "date": "2025-02-28",
 "link": "https://doi.org/10.48550/arXiv.2503.00089",
-"cites": 22,
+"cites": 23,
 "zh_title": "蛋白质结构Token化：基准评测与新方案",
 "summary": "系统评测现有蛋白质结构Token化方法的能力与局限，并提出新的结构Token化方案。",
 "key_points": [
@@ -23709,7 +23709,7 @@
 "year": 2025,
 "date": "2025-05-12",
 "link": "https://doi.org/10.48550/arXiv.2505.07286",
-"cites": 9,
+"cites": 10,
 "zh_title": "模态特定最优调度推进基于结构的药物设计",
 "summary": "ICML 2025 提出 VLB 最优调度方法，改进基于结构的药物设计中连续3D与离散2D的联合几何建模。",
 "key_points": [
@@ -24549,7 +24549,7 @@
 "year": 2025,
 "date": "2025-01-24",
 "link": "https://doi.org/10.48550/arXiv.2501.14548",
-"cites": 89,
+"cites": 91,
 "zh_title": "大规模细粒度视觉-语言预训练提升CT图像理解",
 "summary": "提出利用放射报告监督的大规模细粒度视觉-语言预训练方法，增强CT图像理解。",
 "key_points": [
@@ -24803,7 +24803,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://www.semanticscholar.org/paper/5226db152c2623596f552c31e956085000b54b21",
-"cites": 9,
+"cites": 10,
 "zh_title": "条件扩散与序数回归：神经退行性疾病纵向数据生成",
 "summary": "该研究提出结合条件扩散模型与序数回归的方法，用于神经退行性疾病研究中的纵向数据生成。",
 "key_points": [
@@ -25068,7 +25068,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://www.semanticscholar.org/paper/1b36608c0aa203341bb0289c0cdd5c2e11391d15",
-"cites": 5,
+"cites": 6,
 "zh_title": "重新审视基于结构的药物设计模型评估",
 "summary": "基于标题，论文主张用与实用需求相关的指标重新评估基于结构的药物设计模型。",
 "key_points": [
@@ -25165,7 +25165,7 @@
 "year": 2025,
 "date": "2025-02-11",
 "link": "https://arxiv.org/abs/2502.07671",
-"cites": 2,
+"cites": 3,
 "zh_title": "ProfileBFN：以轮廓贝叶斯流网络引导蛋白质家族设计",
 "summary": "提出Profile贝叶斯流网络ProfileBFN，从MSA轮廓视角生成式建模蛋白质家族，可用单序列训练。",
 "key_points": [
@@ -25489,7 +25489,7 @@
 "year": 2025,
 "date": "2025-03-04",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01805",
-"cites": 49,
+"cites": 50,
 "zh_title": "MM-OR：大型多模态手术室数据集",
 "summary": "研究提出MM-OR，一个真实大规模多模态时空手术室数据集，用于手术环境语义理解。",
 "key_points": [
@@ -25796,7 +25796,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02865",
-"cites": 19,
+"cites": 20,
 "zh_title": "大小模型协作的多模态医学诊断框架",
 "summary": "提出AdaCoMed自适应协同学习框架，整合现成医学模型以缓解多模态医学诊断中模态完整数据不足的问题。",
 "key_points": [
@@ -26727,7 +26727,7 @@
 "year": 2025,
 "date": "2025-08-01",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02139",
-"cites": 24,
+"cites": 25,
 "zh_title": "引入解剖正常性建模的医学视觉语言预训练",
 "summary": "ICCV 2025提出提升视觉语义密度，缓解医学图像与报告间的语义密度差。",
 "key_points": [
@@ -26804,7 +26804,7 @@
 "year": 2025,
 "date": "2025-10-19",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02234",
-"cites": 10,
+"cites": 11,
 "zh_title": "VLM驱动的主动域自适应跨域医学图像分割",
 "summary": "ICCV 2025 提出视觉语言模型驱动的主动域自适应范式，面向公平且准确的跨域医学图像分割。",
 "key_points": [
@@ -28748,7 +28748,7 @@
 "year": 2025,
 "date": "2025-02-06",
 "link": "https://doi.org/10.1145/3696410.3714514",
-"cites": 31,
+"cites": 32,
 "zh_title": "面向医学时间序列的多分辨率时空图学习",
 "summary": "提出多分辨率时空图学习方法用于医学时间序列分类，以刻画不同分辨率下的复杂空间动态。",
 "key_points": [
@@ -28825,7 +28825,7 @@
 "year": 2025,
 "date": "2025-01-21",
 "link": "https://doi.org/10.1145/3774904.3792076",
-"cites": 9,
+"cites": 10,
 "zh_title": "Med-R2：基于循证检索与推理的可信LLM医生",
 "summary": "提出Med-R2，通过检索与推理循证医学证据，提升LLM在临床场景的可信度。",
 "key_points": [
@@ -32540,7 +32540,7 @@
 "year": 2025,
 "date": "2025-01-27",
 "link": "https://doi.org/10.48550/arXiv.2501.16239",
-"cites": 69,
+"cites": 70,
 "zh_title": "面向数字病理的鲁棒高效基础模型蒸馏",
 "summary": "探索将大型数字病理基础模型蒸馏为小模型，参数量降低数个数量级，以缓解计算成本与推理耗时。",
 "key_points": [
@@ -32565,7 +32565,7 @@
 "year": 2025,
 "date": "2025-03-28",
 "link": "https://doi.org/10.48550/arXiv.2503.22678",
-"cites": 63,
+"cites": 64,
 "zh_title": "自我演化多智能体模拟实现真实临床交互",
 "summary": "开源构建含医生、患者与检查智能体的模拟临床环境MedAgentSim，用于评估和提升LLM在多轮动态诊断中的表现。",
 "key_points": [
@@ -34103,7 +34103,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04947-6_64",
-"cites": 12,
+"cites": 13,
 "zh_title": "Unisyn：跨MRI、CT与PET的通用医学图像生成基础模型",
 "summary": "MICCAI 2025 提出跨 MRI、CT 与 PET 的通用医学图像生成基础模型 Unisyn；来源未提供摘要，仅依据标题。",
 "key_points": [
@@ -36255,7 +36255,7 @@
 "year": 2025,
 "date": "2025-06-23",
 "link": "https://doi.org/10.1007/978-3-032-04965-0_46",
-"cites": 4,
+"cites": 5,
 "zh_title": "SafeClick：基于层级专家共识的容错交互式医学体积分割",
 "summary": "提出SafeClick，通过层级专家共识提升医学体积交互式分割对欠佳提示的容错能力。",
 "key_points": [
@@ -36303,7 +36303,7 @@
 "year": 2025,
 "date": "2025-03-19",
 "link": "https://doi.org/10.1007/978-3-031-72390-2_26",
-"cites": 4,
+"cites": 5,
 "zh_title": "利用图像知识减少标注的少样本医学视频目标分割",
 "summary": "提出两阶段框架，用少量视频帧标注并借助已有标注图像，减少医学视频分割标注负担。",
 "key_points": [
@@ -36780,7 +36780,7 @@
 "year": 2025,
 "date": "2025-08-26",
 "link": "https://doi.org/10.48550/arXiv.2508.18687",
-"cites": 4,
+"cites": 5,
 "zh_title": "医学视觉问答鲁棒性：联合一致性与对比学习",
 "summary": "揭示医学视觉语言模型在语义等价改写下答案波动，提出联合一致性与对比学习提升问答鲁棒性。",
 "key_points": [
@@ -36855,7 +36855,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05182-0_32",
-"cites": 4,
+"cites": 5,
 "zh_title": "纵向 MRI-临床多模态融合预测乳腺癌 pCR",
 "summary": "提出融合纵向 MRI 与临床信息的多模态方法，用于乳腺癌新辅助治疗后 pCR 预测，发表于 MICCAI 2025。",
 "key_points": [
@@ -37832,7 +37832,7 @@
 "year": 2025,
 "date": "2025-07-16",
 "link": "https://doi.org/10.1007/978-3-032-04927-8_1",
-"cites": 4,
+"cites": 5,
 "zh_title": "多序列CMR心肌病灶分割的复合对齐感知框架",
 "summary": "提出CAA-Seg两阶段框架，用于多序列心脏磁共振心肌病灶分割。",
 "key_points": [
@@ -39130,7 +39130,7 @@
 "year": 2025,
 "date": "2025-02-28",
 "link": "https://doi.org/10.48550/arXiv.2502.20869",
-"cites": 5,
+"cites": 6,
 "zh_title": "PathVG：病理视觉定位基准与数据集",
 "summary": "提出病理视觉定位基准PathVG及数据集，用于检测病理区域。",
 "key_points": [
@@ -39206,7 +39206,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05185-1_6",
-"cites": 3,
+"cites": 4,
 "zh_title": "保守-激进互补学习用于医学图像类增量分析",
 "summary": "结合预训练基础模型，提出保守-激进互补学习应对医学图像类增量分析。",
 "key_points": [
@@ -39737,7 +39737,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05182-0_18",
-"cites": 2,
+"cites": 3,
 "zh_title": "DISCLOSE：面向阿尔茨海默病精准医疗的个体化ODE发现",
 "summary": "提出DISCLOSE方法，通过个体化ODE发现刻画神经退行动态，服务于阿尔茨海默病精准医疗。",
 "key_points": [
@@ -41269,7 +41269,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04927-8_3",
-"cites": 3,
+"cites": 4,
 "zh_title": "面向多模态纵向患者数据的整体时间感知分类模型",
 "summary": "提出面向多模态纵向患者数据的整体时间感知分类模型（来源仅提供标题）。",
 "key_points": [
@@ -44786,7 +44786,7 @@
 "year": 2025,
 "date": "2025-06-30",
 "link": "https://doi.org/10.48550/arXiv.2506.23827",
-"cites": 11,
+"cites": 12,
 "zh_title": "双尺度对比学习预测空间基因表达",
 "summary": "提出NH2ST框架，结合查询与邻居分支融合病理与基因模态，从全切片图像预测空间基因表达。",
 "key_points": [
@@ -45817,7 +45817,7 @@
 "year": 2025,
 "date": "2025-09-10",
 "link": "https://doi.org/10.1007/978-3-032-04971-1_53",
-"cites": 5,
+"cites": 6,
 "zh_title": "SimCroP：相似度驱动跨粒度预训练",
 "summary": "MICCAI 2025 提出面向胸部CT的相似度驱动跨粒度预训练框架，融合多模态掩码建模与跨粒度对齐以提升影像解读。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 17,
+"cites": 18,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -48205,7 +48205,7 @@
 "year": 2025,
 "date": "2025-01-27",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980770",
-"cites": 8,
+"cites": 9,
 "zh_title": "Brain-Adapter：适配器微调多模态大模型分析神经系统疾病",
 "summary": "提出 Brain-Adapter，用轻量瓶颈层适配预训练多模态大模型，结合 CLIP 策略处理 3D 脑影像与多模态临床信息。",
 "key_points": [
@@ -49215,7 +49215,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980939",
-"cites": 4,
+"cites": 5,
 "zh_title": "频率分离扩散模型的MR到CT转换",
 "summary": "ISBI 2025 提出频率分离扩散模型，在傅里叶域分离频率成分以保留骨骼结构细节。",
 "key_points": [
@@ -85877,7 +85877,7 @@
 "year": 2026,
 "date": "2026-05-21",
 "link": "https://doi.org/10.1145/3770855.3819017",
-"cites": 4,
+"cites": 5,
 "zh_title": "TRACE：基于智能体工具规划的分子先导优化",
 "summary": "提出TRACE——面向分子先导优化的轨迹感知LLM推理智能体，把工具选择建模为序列决策问题。",
 "key_points": [
@@ -87718,7 +87718,7 @@
 "year": 2026,
 "date": "2026-07-06",
 "link": "https://doi.org/10.1145/3770855.3818913",
-"cites": 0,
+"cites": 1,
 "zh_title": "基于昼夜节律评分的抑郁筛查与干预方法",
 "summary": "提出昼夜节律评分 CRS，将多域日常行为压缩为统一表征，用于可解释的抑郁筛查与干预分析。",
 "key_points": [
@@ -88540,7 +88540,7 @@
 "year": 2026,
 "date": "2026-03-02",
 "link": "https://doi.org/10.48550/arXiv.2603.02026",
-"cites": 6,
+"cites": 7,
 "zh_title": "3D CT疾病感知视觉语言预训练",
 "summary": "在单院9.8万报告-体积对上训练3D CT视觉语言模型，并在公开数据集上取得领先的检索与分类表现。",
 "key_points": [
@@ -97865,7 +97865,7 @@
 "year": 2025,
 "date": "2025-07-13",
 "link": "https://doi.org/10.48550/arXiv.2507.09466",
-"cites": 71,
+"cites": 72,
 "zh_title": "La-Proteina：部分隐空间流匹配的全原子蛋白生成",
 "summary": "提出部分隐式蛋白表示，将骨架显式建模、序列与侧链细节放入固定维隐变量，用流匹配联合生成序列与全原子结构。",
 "key_points": [
@@ -97920,7 +97920,7 @@
 "year": 2026,
 "date": "2026-03-30",
 "link": "https://doi.org/10.48550/arXiv.2603.27950",
-"cites": 45,
+"cites": 46,
 "zh_title": "Proteina-Complexa：生成式预训练与测试时算力扩展蛋白结合剂设计",
 "summary": "统一条件生成与序列优化两种范式，构建大规模合成结合剂-靶点数据集 Teddymer 用于预训练，并在推理阶段优化。",
 "key_points": [
@@ -98458,7 +98458,7 @@
 "year": 2026,
 "date": "2026-01-31",
 "link": "https://doi.org/10.48550/arXiv.2602.00782",
-"cites": 6,
+"cites": 7,
 "zh_title": "控制蛋白质语言模型生成中的重复",
 "summary": "系统研究蛋白质语言模型的生成重复问题，提出量化指标与UCCS对比引导方法以减少重复。",
 "key_points": [
@@ -99387,7 +99387,7 @@
 "year": 2026,
 "date": "2026-02-26",
 "link": "https://doi.org/10.48550/arXiv.2602.23363",
-"cites": 12,
+"cites": 13,
 "zh_title": "MediX-R1：开放式医学强化学习",
 "summary": "提出面向医学多模态大模型的开放式强化学习框架，用复合奖励支持自由形式回答，并提出统一评测框架。",
 "key_points": [
@@ -100483,7 +100483,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/2026.findings-emnlp.2280",
-"cites": 0,
+"cites": 1,
 "zh_title": "MediSketch：多模态患者教育的测试时扩展",
 "summary": "提出MediSketch，面向多模态患者教育的测试时扩展方法（条目仅提供标题信息）。",
 "key_points": [],
@@ -102895,7 +102895,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://arxiv.org/abs/2506.08584",
-"cites": 37,
+"cites": 38,
 "zh_title": "CounselBench：心理健康问答专家评测基准",
 "summary": "联合100名心理健康专业人员构建的基准，对多个LLM与真人治疗师在真实求助问题上的回答做专家评估与对抗测试。",
 "key_points": [
@@ -102923,7 +102923,7 @@
 "year": 2025,
 "date": "2025-06-16",
 "link": "https://doi.org/10.48550/arXiv.2506.13474",
-"cites": 19,
+"cites": 20,
 "zh_title": "强化学习训练的语言智能体做假设驱动临床决策",
 "summary": "提出假设驱动、不确定性感知的语言智能体 LA-CDM，用强化学习训练其迭代获取信息并收敛到诊断。",
 "key_points": [
@@ -103060,7 +103060,7 @@
 "year": 2025,
 "date": "2025-11-20",
 "link": "https://doi.org/10.48550/arXiv.2511.15943",
-"cites": 10,
+"cites": 11,
 "zh_title": "多粒度语言学习提升医学视觉理解",
 "summary": "提出MGLL对比学习框架，利用结构化多标签与跨粒度文本描述改进医学图像的多标签与跨粒度对齐。",
 "key_points": [
@@ -103170,7 +103170,7 @@
 "year": 2026,
 "date": "2026-04-09",
 "link": "https://doi.org/10.48550/arXiv.2604.08203",
-"cites": 11,
+"cites": 12,
 "zh_title": "MedVR：无标注医学视觉推理的智能体强化学习",
 "summary": "提出MedVR强化学习框架，用熵引导视觉再定位与一致性信用分配，无需中间步骤标注即可提升医学VLM视觉推理。",
 "key_points": [
@@ -103525,7 +103525,7 @@
 "year": 2025,
 "date": "2025-05-29",
 "link": "https://arxiv.org/abs/2505.23354",
-"cites": 3,
+"cites": 4,
 "zh_title": "用机器学习力场表征局部蛋白质环境",
 "summary": "从原子级基础模型中间特征提取局部蛋白质环境表示，可编码局部结构与化学特征。",
 "key_points": [
@@ -103825,7 +103825,7 @@
 "year": 2026,
 "date": "2026-03-06",
 "link": "https://doi.org/10.48550/arXiv.2603.05867",
-"cites": 3,
+"cites": 4,
 "zh_title": "TumorChain：面向可追溯临床肿瘤分析的交错多模态思维链推理",
 "summary": "构建含150万条思维链标注VQA指令与3D CT的TumorCoT数据集，并建立覆盖影像所见、印象到病理预测的多模态推理基准。",
 "key_points": [
@@ -104370,7 +104370,7 @@
 "year": 2026,
 "date": "2026-02-06",
 "link": "https://doi.org/10.48550/arXiv.2602.06965",
-"cites": 21,
+"cites": 22,
 "zh_title": "MedMO：面向医学图像的多模态基础模型",
 "summary": "基于通用MLLM架构、仅用大规模医学数据多阶段训练的医学多模态基础模型，强化空间定位与分步推理。",
 "key_points": [
@@ -104426,7 +104426,7 @@
 "year": 2025,
 "date": "2025-11-21",
 "link": "https://doi.org/10.48550/arXiv.2511.17209",
-"cites": 17,
+"cites": 19,
 "zh_title": "SPECTRE：容积 CT 自监督与跨模态预训练扩展",
 "summary": "提出全 Transformer 的容积 CT 基础模型 SPECTRE，结合局部与全局 Transformer 做自监督与视觉语言预训练，仅用公开 CT 数据训练。",
 "key_points": [
@@ -105430,7 +105430,7 @@
 "year": 2026,
 "date": "2026-05-25",
 "link": "https://doi.org/10.48550/arXiv.2605.25402",
-"cites": 4,
+"cites": 5,
 "zh_title": "超声解剖锚定自监督表征学习",
 "summary": "提出ANAUS框架，把超声自监督学习从图像区域转向解剖结构，实现无标注解剖 delineation 与跨视角对齐。",
 "key_points": [
@@ -105456,7 +105456,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.1007/978-3-032-38062-3_56",
-"cites": 6,
+"cites": 7,
 "zh_title": "TotalFM：按器官拆分的 3D-CT 影像基础模型",
 "summary": "基于 14 万序列常规临床 CT，按器官分离构建 3D-CT 基础模型，兼顾计算效率与表征能力。",
 "key_points": [
@@ -105509,7 +105509,7 @@
 "year": 2026,
 "date": "2026-06-16",
 "link": "https://doi.org/10.48550/arXiv.2606.17412",
-"cites": 4,
+"cites": 5,
 "zh_title": "跨尺度推理增强病理视觉语言模型",
 "summary": "提出首个跨尺度训练与评估范式，将病理判读建模为多倍镜推理，并探讨多图VQA的纯文本捷径问题。",
 "key_points": [
@@ -105703,7 +105703,7 @@
 "year": 2026,
 "date": "2026-05-09",
 "link": "https://doi.org/10.48550/arXiv.2605.09132",
-"cites": 3,
+"cites": 4,
 "zh_title": "KEPIL：知识增强的提示-图像学习",
 "summary": "提出KEPIL框架，用医学知识增强提升视觉语言模型提示鲁棒的零样本疾病检测。",
 "key_points": [
@@ -105868,7 +105868,7 @@
 "year": 2026,
 "date": "2026-05-19",
 "link": "https://doi.org/10.48550/arXiv.2605.19374",
-"cites": 2,
+"cites": 3,
 "zh_title": "概念引导的噪声负样本抑制用于胸片所见零样本分类与定位",
 "summary": "提出CoNNS框架，用大模型构建的层级概念本体抑制跨患者相似所见造成的噪声负样本，改善胸片零样本分类与定位。",
 "key_points": [
@@ -110692,5 +110692,677 @@
 "section": "影像与病理",
 "score": 5,
 "zh_abstract": "持续分割在动态临床环境中至关重要，因为模型必须适应不断变化的成像方案和解剖目标，同时不遗忘先前学到的知识。在持续设置中，将专家混合（Mixture-of-Experts, MoE）模块嵌入分割一切模型（Segment Anything Model, SAM）解码器，能够在不微调主干网络的情况下实现可扩展的容量扩展。然而，现有的 MoE 门控机制常常受到专家分配不平衡的挑战，即路由权重会迅速坍缩到一小部分专家上。这导致容量利用不足、专家可复用性下降，并在长任务序列上加剧灾难性遗忘。为解决专家分配不平衡和灾难性遗忘的挑战，我们提出 ROTE，一种用于基于 MoE 增强 SAM 的持续分割的 ROuting-TimEscale 框架。ROTE 集成了：（1）Locally-Regularized So"
+},
+"7fab5371e15166903fa11109b3f44e2ac96ff988": {
+"pid": "7fab5371e15166903fa11109b3f44e2ac96ff988",
+"title": "GSEM: Graph-based Self-Evolving Memory for Experience Augmented Clinical Reasoning",
+"abstract": "Clinical decision-making agents can benefit from reusing prior decision experience. However, many memory-augmented methods store experiences as independent records without explicit relational structure, which may introduce noisy retrieval, unreliable reuse, and in some cases even hurt performance compared to direct LLM inference. We propose GSEM (Graph-based Self-Evolving Memory), a clinical memory framework that organizes clinical experiences into a dual-layer memory graph, capturing both the decision structure within each experience and the relational dependencies across experiences, and supporting applicability-aware retrieval and online feedback-driven calibration of node quality and edge weights. Across MedR-Bench and MedAgentsBench with two LLM backbones, GSEM achieves the highest average accuracy among all baselines, reaching 70.90\\% and 69.24\\% with DeepSeek-V3.2 and Qwen3.5-35B,",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-03-23",
+"link": "https://doi.org/10.48550/arXiv.2603.22096",
+"cites": 6,
+"zh_title": "GSEM：图结构自演化记忆增强临床推理",
+"summary": "提出图结构双层临床记忆框架GSEM，支持适用性感知检索与在线反馈校准，在两个基准上平均准确率最高。",
+"key_points": [
+"双层记忆图，建模经验内决策结构与跨经验依赖",
+"适用性感知检索＋在线反馈校准节点与边权重",
+"MedR-Bench与MedAgentsBench两基座平均准确率最高"
+],
+"tags": [
+"智能体",
+"医学大模型",
+"临床决策支持"
+],
+"reason": "新方法＋双基准多基座对比，但无外部临床验证，属值得一看档",
+"section": "大模型与智能体",
+"score": 6,
+"zh_abstract": "临床决策智能体可以从复用既往决策经验中受益。然而，许多记忆增强方法将经验存储为独立记录，缺乏显式的关系结构，这可能引入噪声检索、不可靠的复用，并在某些情况下甚至相较直接 LLM 推理损害性能。我们提出 GSEM（基于图的自我演化记忆），一个临床记忆框架，将临床经验组织为双层记忆图，既捕获每个经验内部的决策结构，也捕获经验之间的关系依赖，并支持适用性感知检索以及由在线反馈驱动的节点质量和边权重校准。在 MedR-Bench 和 MedAgentsBench 上、使用两个 LLM 主干模型时，GSEM 在所有基线中取得最高平均准确率，使用 DeepSeek-V3.2 和 Qwen3.5-35B 时分别达到 70.90% 和 69.24%，"
+},
+"4ebb4840c127060646630e1db32307c62a333114": {
+"pid": "4ebb4840c127060646630e1db32307c62a333114",
+"title": "FDARxBench: Benchmarking Regulatory and Clinical Reasoning on FDA Generic Drug Assessment",
+"abstract": "We introduce an expert-guided, real-world benchmark for evaluating document-grounded question-answering (QA) motivated by generic drug assessment, using the U.S. Food and Drug Administration (FDA) drug label documents. Drug labels contain rich but heterogeneous clinical and regulatory information, making accurate question answering difficult for current language models. In collaboration with FDA regulatory assessors, we introduce FDARXBENCH 1, and construct a multi-stage pipeline for generating high-quality, expert-guided, LLM-assisted, QA examples spanning factual, multi-hop, and refusal tasks, and design evaluation protocols to assess both open-book and closed-book reasoning. Experiments across proprietary and open-weight models reveal substantial gaps in factual grounding, long-context retrieval, and safe refusal behavior. While motivated by FDA generic drug assessment needs, this ben",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-03-20",
+"link": "https://doi.org/10.48550/arXiv.2603.19539",
+"cites": 3,
+"zh_title": "FDARxBench：FDA仿制药审评监管与临床推理基准",
+"summary": "与FDA评审员合作构建基于药品说明书的真实问答基准，覆盖事实、多跳与拒答任务。",
+"key_points": [
+"基于FDA药品标签文档构建专家引导问答基准",
+"任务含事实、多跳与安全拒答三类",
+"跨模型评测显示事实落地、长文检索与拒答存在明显差距"
+],
+"tags": [
+"基准",
+"监管政策",
+"医学大模型"
+],
+"reason": "专家与FDA评审员共建真实文档基准，但规模与公开性未述，重要档下沿",
+"section": "落地与监管",
+"score": 6,
+"zh_abstract": "我们提出一个由专家引导、面向真实世界的基准，用于评估基于文档的问答（QA），其动机来自仿制药评估，使用美国食品药品监督管理局（FDA）药品标签文档。药品标签包含丰富但异构的临床和监管信息，使当前语言模型难以准确问答。我们与 FDA 监管评估人员合作，提出 FDARXBENCH 1，并构建了一个多阶段流水线，用于生成高质量、专家引导、LLM 辅助的 QA 示例，涵盖事实性、多跳和拒答任务，并设计了评估协议以评估开卷和闭卷推理。在专有模型和开放权重模型上的实验揭示了在事实依据、长上下文检索和安全拒答行为方面存在显著差距。尽管其动机是 FDA 仿制药评估需求，但该基准"
+},
+"ed9c0703aed831a65f6cf78ce8ace8ce8196bc19": {
+"pid": "ed9c0703aed831a65f6cf78ce8ace8ce8196bc19",
+"title": "ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning",
+"abstract": "Building trustworthy medical multimodal large language models (MLLMs) is critical for reliable clinical decision support. Existing medical hallucination benchmarks mainly focus on data collection, but often ignore where hallucinations originate within the reasoning process. We find that hallucination sources vary across samples: errors may arise from visual misrecognition, incorrect medical knowledge recall, or flawed reasoning integration. To enable source-level hallucination diagnosis, we introduce ClinHallu, a benchmark for stage-wise hallucination diagnosis in medical MLLM reasoning. ClinHallu contains 7,031 validated instances, where each instance is augmented with a structured reasoning trace decomposed into Visual Recognition, Knowledge Recall, and Reasoning Integration. We also use stage-replacement interventions to measure how correcting specific stages affects the final answer.",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-06-12",
+"link": "https://doi.org/10.48550/arXiv.2606.14697",
+"cites": 2,
+"zh_title": "ClinHallu：医学多模态模型分阶段幻觉诊断基准",
+"summary": "发布ClinHallu基准，7031条实例带分阶段推理轨迹，可定位医学多模态模型幻觉来源。",
+"key_points": [
+"推理拆为视觉识别、知识回忆、推理整合三阶段",
+"7031条经验证实例，均标注阶段化推理轨迹",
+"用阶段替换干预衡量纠正各阶段对答案的影响"
+],
+"tags": [
+"基准",
+"多模态",
+"可解释性"
+],
+"reason": "7031条带阶段推理轨迹的幻觉诊断基准，规模大可公开，属重要档",
+"section": "大模型与智能体",
+"score": 7,
+"zh_abstract": "构建可信的医学多模态大语言模型（MLLMs）对于可靠的临床决策支持至关重要。现有的医学幻觉基准主要关注数据收集，但往往忽略幻觉在推理过程中源自何处。我们发现幻觉来源因样本而异：错误可能源于视觉误识别、医学知识召回错误或推理整合缺陷。为实现来源层面的幻觉诊断，我们提出 ClinHallu，一个用于医学 MLLM 推理中分阶段幻觉诊断的基准。ClinHallu 包含 7,031 个经过验证的实例，其中每个实例都增补了一条结构化推理轨迹，分解为视觉识别（Visual Recognition）、知识召回（Knowledge Recall）和推理整合（Reasoning Integration）。我们还使用阶段替换干预来衡量纠正特定阶段如何影响最终答案。"
+},
+"9eb8e49f0a50a4b7b05af5f88e6f76eabd160c92": {
+"pid": "9eb8e49f0a50a4b7b05af5f88e6f76eabd160c92",
+"title": "GPAgentBench-2K: Benchmarking Large Language Model Agents in Complex Clinical Action Space",
+"abstract": "Large Language Models (LLMs) show great potential as clinical agents, yet existing benchmarks reduce clinical workflows to static predictions or unconstrained Markov Decision Processes (MDPs) with coarse action sets. To address this, we introduce GPAgentBench-2K, the first Constrained MDP (CMDP) LLM-agent benchmark for primary-care clinical decision-making, constructed from expert-validated records of real-world GP encounters. Our environment models a full spectrum of six foundational clinical actions, imposes a topological workflow prior over the action space, and operationalizes safety-informed abstention as a first-class outcome. Evaluating 16 state-of-the-art LLMs reveals a significant performance degradation as the action space scales. Crucially, we uncover a clinical quality-safety gap: even frontier models with the highest diagnosis accuracy violate safety constraints in over half",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-08-31",
+"link": "https://doi.org/10.48550/arXiv.2608.30188",
+"cites": 2,
+"zh_title": "GPAgentBench-2K：复杂临床动作空间智能体基准",
+"summary": "构建首个受限马尔可夫决策过程的全科临床智能体基准GPAgentBench-2K，评测16个模型。",
+"key_points": [
+"依据专家验证的真实全科接诊记录构建评测环境",
+"覆盖六类基础临床动作并加入工作流拓扑先验",
+"高诊断准确率前沿模型仍过半违反安全约束"
+],
+"tags": [
+"智能体",
+"基准",
+"临床决策支持"
+],
+"reason": "真实全科记录构建的CMDP基准，含安全约束与16模型评测，属重要档",
+"section": "大模型与智能体",
+"score": 7,
+"zh_abstract": "大语言模型（LLMs）作为临床智能体展现出巨大潜力，但现有基准将临床工作流简化为静态预测或动作集粗糙的无约束马尔可夫决策过程（MDPs）。为解决这一问题，我们提出 GPAgentBench-2K，这是首个用于初级保健临床决策的约束马尔可夫决策过程（CMDP）LLM 智能体基准，构建自经专家验证的真实全科医生（GP）接诊记录。我们的环境建模了六种基础临床动作的完整谱系，在动作空间上施加拓扑工作流先验，并将融入安全信息的弃权（abstention）作为一等结局进行可操作化。评估 16 个最先进的 LLM 显示，随着动作空间扩大，性能显著下降。关键的是，我们揭示了一个临床质量-安全差距：即使是诊断准确率最高的前沿模型，也会在超过一半的情况下违反安全约束。"
+},
+"cbb19baf6ae38fbb0383a8495f90d2fa05ca3c35": {
+"pid": "cbb19baf6ae38fbb0383a8495f90d2fa05ca3c35",
+"title": "Auditing Evidence Use in Medical LLM Diagnosis",
+"abstract": "Medical LLMs are often evaluated by whether they select the correct diagnosis, but diagnostic accuracy alone does not show whether the model used the case evidence appropriately. We present a behavioral audit of evidence use in medical diagnosis. For each case, we decompose patient information into evidence units, score candidate diagnoses under controlled evidence subsets, and mine low-order interactions in diagnostic margins. Because medical evidence is diagnosis-relative, the audit separates interaction discovery from failure assignment: large or negative interactions can reflect plausible differential diagnosis, while suspicious interactions require robustness checks and clinical review. We evaluate five open-weight LLMs on DDXPlus, CupCase, and MedCase. Across datasets, faithful support and differential conflict or cancellation account for most interaction strength, showing that man",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-07-23",
+"link": "https://doi.org/10.48550/arXiv.2607.20848",
+"cites": 1,
+"zh_title": "审计医学大模型诊断中的证据使用",
+"summary": "对五个开源权重医学大模型做行为审计，用证据单元分解检验其是否真正依据病例证据诊断。",
+"key_points": [
+"将病例信息拆为证据单元，按证据子集给候选诊断打分",
+"挖掘诊断边际中的低阶交互，区分合理鉴别与可疑交互",
+"在DDXPlus、CupCase、MedCase上评测五个模型"
+],
+"tags": [
+"医学大模型",
+"可解释性",
+"临床决策支持"
+],
+"reason": "行为审计方法有新意，但仅五个开源模型、无临床结局，属值得一看档",
+"section": "大模型与智能体",
+"score": 5,
+"zh_abstract": "医学 LLM 通常通过其是否选择正确诊断来评估，但仅凭诊断准确性并不能表明模型是否恰当地使用了病例证据。我们提出一项医学诊断中证据使用的行为审计。对于每个病例，我们将患者信息分解为证据单元，在受控证据子集下对候选诊断评分，并挖掘诊断边际中的低阶交互。由于医学证据是相对于诊断而言的，该审计将交互发现与失败判定分开：大的或负向交互可以反映合理的鉴别诊断，而可疑交互需要稳健性检查和临床审查。我们在 DDXPlus、CupCase 和 MedCase 上评估五个开放权重 LLM。在各数据集中，忠实支持以及鉴别性冲突或抵消占交互强度的大部分，表明 man"
+},
+"b2e5e7b40ba3a77efd28ab6f5b62436f05f7db13": {
+"pid": "b2e5e7b40ba3a77efd28ab6f5b62436f05f7db13",
+"title": "AgentFold: Closed-Loop Agentic Search for Protein Folding Model Design",
+"abstract": "Scientific LLM agents have shown promise in literature reasoning, tool use, and experiment planning, but it remains unclear whether they can autonomously improve large, tightly coupled scientific machine-learning systems through executable code changes and computationally expensive validation. We study this question in protein folding, where progress requires coordinated architectural modifications, multi-objective evaluation, and domain-aware interpretation. We present AgentFold, a multi-agent framework that formulates folding-model development as a closed-loop search over executable code variants. Starting from ESMFold, AgentFold proposes hypotheses, implements and debugs code-level modifications, evaluates model variants, analyzes experimental outcomes, and stores both successful and failed interventions in structured memory. An MCTS-style policy allocates computational resources acro",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-08-27",
+"link": "https://doi.org/10.48550/arXiv.2608.26747",
+"cites": 1,
+"zh_title": "AgentFold：蛋白质折叠模型设计的闭环智能体搜索",
+"summary": "提出多智能体框架AgentFold，以闭环代码搜索自动改进蛋白质折叠模型设计。",
+"key_points": [
+"从ESMFold出发提出假设、实现修改、调试并评测",
+"结构化记忆保存成功与失败的干预",
+"MCTS式策略在变体间分配计算资源"
+],
+"tags": [
+"蛋白质",
+"智能体",
+"生成模型"
+],
+"reason": "智能体闭环改进科学模型的新方向，证据限于单一任务，属值得一看档",
+"section": "生命科学与药物",
+"score": 6,
+"zh_abstract": "科学大语言模型（LLM）智能体（Scientific LLM agents）已在文献推理、工具使用和实验规划中展现出前景，但它们能否通过可执行代码修改和计算代价高昂的验证来自主改进大型、紧耦合的科学机器学习系统，仍不清楚。我们在蛋白质折叠中研究这一问题；在该领域，进展需要协同的架构修改、多目标评估和领域感知的解释。我们提出 AgentFold，一个多智能体框架，它将折叠模型开发表述为对可执行代码变体的闭环搜索。AgentFold 从 ESMFold 出发，提出假设、实现并调试代码级修改、评估模型变体、分析实验结果，并将成功和失败的干预都存储在结构化记忆中。一种 MCTS 风格的策略将计算资源分配至……"
+},
+"ac2d073d5704b4a512065a0129862960b5d102f0": {
+"pid": "ac2d073d5704b4a512065a0129862960b5d102f0",
+"title": "Investigating Linear Probe Robustness to Linguistic Register, Medical Specialty, and Corpus Shifts in Medical QA",
+"abstract": "Linear classifiers trained on hidden states of a large language model (LLM), linear probes, can flag factual errors from a single forward pass. Geometrically, that implies that true and false statements separate along a stable direction in hidden state space, i.e., the truth direction. Prior work disagrees on whether this generalises across input shifts, but the disagreement is hard to interpret because cross-dataset probe transfer experiments confound several kinds of input change at once. We isolate three such variables in medical question-answering (QA): writing style (register), domain (medical specialty), and corpus (dataset). We build a benchmark using 500 MedQA entries, each rewritten into four styles (textbook, patient, clinical note, colloquial), annotated with clinical specialty, and grouped with two other exam corpora, MedMCQA and MMLU-medical, for cross-dataset evaluation. Pr",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-09-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.587",
+"cites": 1,
+"zh_title": "医学问答中线性探针的跨语域与语料稳健性",
+"summary": "在医学问答中分离文体、专科与语料三类输入变化，检验线性探针识别错误的稳健性。",
+"key_points": [
+"500条MedQA改写为四种文体并标注临床专科",
+"与MedMCQA、MMLU-medical组成跨数据集评测",
+"旨在理清探针跨数据集迁移失败的具体来源"
+],
+"tags": [
+"医学大模型",
+"可解释性",
+"基准"
+],
+"reason": "500条改写数据的稳健性分析，规模较小且为诊断性研究，增量偏上",
+"section": "大模型与智能体",
+"score": 5,
+"zh_abstract": "在大语言模型（LLM）的隐藏状态上训练的线性分类器——线性探针——能够在单次前向传播中标记事实错误。从几何上看，这意味着真陈述与假陈述沿隐藏状态空间中的一个稳定方向分离，即真实性方向。先前工作对于这是否能在输入偏移下泛化存在分歧，但这种分歧难以解释，因为跨数据集探针迁移实验同时混淆了多种输入变化。我们在医学问答（QA）中分离出三个此类变量：写作风格（语域）、领域（医学专科）和语料库（数据集）。我们构建了一个基准，使用 500 条 MedQA 条目，每条改写为四种风格（教科书、患者、临床记录、口语），标注临床专科，并与另外两个考试语料库 MedMCQA 和 MMLU-medical 分组，用于跨数据集评估。Pr"
+},
+"7ff547aff5c1b7a4d54929fee60c1357aafe2eb3": {
+"pid": "7ff547aff5c1b7a4d54929fee60c1357aafe2eb3",
+"title": "Right Diagnoses, Decorative Reasoning:A Perturbation Audit of Medical Chain-of-Thought",
+"abstract": "Clinicians read chain-of-thought (CoT) rationales as evidence of medical reasoning, but whether the visible chain plays that role is rarely tested. General-domain CoT-faithfulness probes ignore clinical cost, and medical LLM evaluations treat the chain as a black box. We close this gap with a medical perturbation audit: a 30-operator battery edits both the chain and the question with clinically motivated operators (severity reversal, negation flip, demographic swap, evidence ablation), paired with a chain-update times answer-flip joint analysis that classifies each model by its failure mode. Applied to 14 LLMs on four medical QA benchmarks, three independent tests converge: the Chain-Decoupling Rate (CDR; chain does not register the edit and the answer does not flip) is 72.9% panel-wide on clinically meaningful destructive edits, chain corruption leaves accuracy unchanged, and removing C",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-08-25",
+"link": "https://doi.org/10.48550/arXiv.2608.24790",
+"cites": 1,
+"zh_title": "诊断正确但推理是装饰：医学思维链扰动审计",
+"summary": "以30种临床扰动算子审计14个模型的思维链，发现多数情况下链条并未反映真实推理。",
+"key_points": [
+"30个临床动机算子同时扰动思维链与问题",
+"联合分析链更新与答案翻转，归类失效模式",
+"破坏性编辑下链解耦率面板整体达72.9%"
+],
+"tags": [
+"可解释性",
+"医学大模型",
+"公平与安全"
+],
+"reason": "14模型4基准大规模扰动审计，揭示链解耦，重要档下沿",
+"section": "大模型与智能体",
+"score": 6,
+"zh_abstract": "临床医生将思维链（chain-of-thought, CoT）理由视为医学推理的证据，但可见的链是否真的发挥这一作用却很少被检验。通用领域的 CoT 忠实性（CoT-faithfulness）探针忽略了临床代价，而医学 LLM 评估则将链视为黑箱。我们通过一项医学扰动审计来填补这一空白：一个包含 30 个操作符的测试组（30-operator battery）使用具有临床动机的操作符同时编辑链和问题（严重程度反转、否定翻转、人口统计学替换、证据消融），并结合链更新 × 答案翻转的联合分析，按失败模式对每个模型进行分类。将该方法应用于四个医学问答基准上的 14 个 LLM，三项独立检验得出一致结果：在具有临床意义的破坏性编辑上，链解耦率（Chain-Decoupling Rate, CDR；链未记录该编辑且答案未翻转）在全面板范围内为 72.9%；链损坏后准确率保持不变；而去除 C……"
+},
+"4863d3904a248df416f1f250fcee95bed5239195": {
+"pid": "4863d3904a248df416f1f250fcee95bed5239195",
+"title": "MMedAgentBench: A Multi-Stage Benchmark for Evaluating LLM-based Medical Agents",
+"abstract": ",",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.469",
+"cites": 1,
+"zh_title": "MMedAgentBench：评估LLM医疗智能体的多阶段基准",
+"summary": "提出面向医疗智能体的多阶段评测基准MMedAgentBench，用于检验大模型在医疗任务中的智能体能力。",
+"key_points": [
+"提出多阶段医疗智能体评测基准",
+"针对基于LLM的医疗智能体",
+"以评测框架而非单一模型为贡献"
+],
+"tags": [
+"基准",
+"智能体",
+"医学大模型"
+],
+"reason": "同行评审的新基准发布，有一定关注度，但条目信息有限，未提及规模或外部验证",
+"section": "大模型与智能体",
+"score": 5
+},
+"24ebcb3f6cef107d03dd5aff5e2ba631a770a38f": {
+"pid": "24ebcb3f6cef107d03dd5aff5e2ba631a770a38f",
+"title": "MedQA-MM: Shortcuts Behind Medical Visual Reasoning",
+"abstract": "A benchmark score credits final answers, but not the route by which an item can be answered. In medical multimodal multiple-choice questions (MCQs), this distinction matters because a correct answer can be supported by the intended image finding or by benchmark-preserved cues in the wording of answers, non-visual clinical text, visible image text, artificial annotations, or device/context artifacts. We call the resulting score-level overinterpretation reasoning inflation. Here, a route is an observable input path that can support answer selection, not a claim about the model's hidden cognition. Across six medical multimodal MCQ datasets, we separate candidate cues from behavioral evidence through prompt- and image-side audits, modality ablations, and matched repairs that preserve the medical target and answer key. In a 13-configuration open-model panel, full-input accuracy is 62.63%, whi",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-09-03",
+"link": "https://doi.org/10.18653/2026.emnlp-main.467",
+"cites": 1,
+"zh_title": "MedQA-MM：医学视觉推理背后的捷径",
+"summary": "审计六个医学多模态选择题数据集，发现答案线索可来自文本、图像文字等非影像路径，造成“推理膨胀”。",
+"key_points": [
+"六个医学多模态选择题数据集审计",
+"提示词与图像侧审计及模态消融",
+"13种配置开源模型全输入准确率62.63%"
+],
+"tags": [
+"基准",
+"多模态",
+"可解释性"
+],
+"reason": "跨六数据集的基准效度研究，方法较系统，但属评测审计而非临床结局验证",
+"section": "影像与病理",
+"score": 6,
+"zh_abstract": "基准分数只归功于最终答案，而不归功于一个题目可被作答的路径。在医学多模态多项选择题（MCQ）中，这一区分很重要，因为正确答案可能由预期的图像发现支持，也可能由答案措辞中基准保留的线索、非视觉临床文本、可见图像文本、人工标注或设备/上下文伪影支持。我们将由此产生的分数层面过度解释称为推理膨胀（reasoning inflation）。在这里，路径是可观察的输入通路，能够支持答案选择，而不是关于模型隐藏认知的主张。在六个医学多模态 MCQ 数据集上，我们通过提示侧和图像侧审计、模态消融以及保持医学目标和答案键不变的匹配修复，将候选线索与行为证据区分开来。在一个 13 种配置的开放模型面板中，全输入准确率为 62.63%，而……"
+},
+"24dddc0bbe14efc44bccd2d8ec51c1ee7556dce0": {
+"pid": "24dddc0bbe14efc44bccd2d8ec51c1ee7556dce0",
+"title": "Dementia-R1: Reinforced Pretraining and Reasoning from Unstructured Clinical Notes for Real-World Dementia Prognosis",
+"abstract": "While Large Language Models (LLMs) have shown strong performance on clinical text understanding, they struggle with longitudinal prediction tasks such as dementia prognosis, which require reasoning over complex, non-monotonic symptom trajectories across multiple visits. Standard supervised training lacks explicit annotations for symptom evolution, while direct Reinforcement Learning (RL) is hindered by sparse binary rewards. To address this challenge, we introduce Dementia-R1, an RL-based framework for longitudinal dementia prognosis from unstructured clinical notes. Our approach adopts a Cold-Start RL strategy that pre-trains the model to predict verifiable clinical indices extracted from patient histories, enhancing the capability to reason about disease progression before determining the final clinical status. Extensive experiments show that Dementia-R1 achieves the best overall perfo",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-06",
+"link": "https://doi.org/10.48550/arXiv.2601.03018",
+"cites": 1,
+"zh_title": "Dementia-R1：基于非结构化病历的强化预训练与推理",
+"summary": "提出基于强化学习的框架，从非结构化临床笔记做纵向痴呆预后预测，先预训练预测可验证临床指标。",
+"key_points": [
+"冷启动强化学习策略",
+"预训练预测病历中的可验证临床指标",
+"面向多次就诊的非单调症状轨迹"
+],
+"tags": [
+"医学大模型",
+"电子病历",
+"临床预测"
+],
+"reason": "方法有新意，但条目仅称总体表现最佳，未提及外部验证或前瞻设计",
+"section": "临床预测与决策",
+"score": 5,
+"zh_abstract": "尽管大语言模型（LLM）在临床文本理解上表现出强大性能，但它们在痴呆预后等纵向预测任务上表现不佳，这些任务需要对多次就诊中的复杂、非单调症状轨迹进行推理。标准监督训练缺乏对症状演变的显式标注，而直接强化学习（RL）受到稀疏二值奖励的阻碍。为应对这一挑战，我们提出 Dementia-R1，一个基于 RL、从非结构化临床记录进行纵向痴呆预后的框架。我们的方法采用冷启动 RL 策略，预训练模型预测从患者病史中提取的可验证临床指标，从而在确定最终临床状态之前增强对疾病进展进行推理的能力。大量实验表明，Dementia-R1 取得了最佳整体 perfo"
+},
+"f7f52df5a57dffd30c6775bff40e68fca92e52be": {
+"pid": "f7f52df5a57dffd30c6775bff40e68fca92e52be",
+"title": "TIDC: Test-Time Intervention-based Diagnosis and Calibration for Harmful Meme Detection",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.536",
+"cites": 0,
+"skip": true
+},
+"e08d4f7eb55fc41d307808ab00e50eea874cebf1": {
+"pid": "e08d4f7eb55fc41d307808ab00e50eea874cebf1",
+"title": "Making Clinical Language Models Auditable: Concept-Guided Fine-Tuning for Robust Prediction",
+"abstract": "Clinical language models can achieve strong in-hospital accuracy yet fail under deployment shifts because they exploit note-specific artifacts (e.g., templates, separators, boilerplate) that do not reflect patient state. We propose CAST (Concept-guided Artifact Suppression Tuning), an SAE-based framework for auditable clinical text classification. CAST uses Sparse Autoencoders to expose sparse, human-auditable features from intermediate Transformer activations, labels SAE latents with an LLM-assisted interpretation pipeline and ICD-10 retrieval constraints, suppresses verified artifact latents via residual subtraction during fine-tuning, and provides post-hoc per-concept attributions for auditing model decisions. On MIMIC-IV discharge-note mortality prediction, CAST improves over its corresponding fine-tuned encoder baselines and remains competitive with strong LLM baselines, while produ",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-08-27",
+"link": "https://doi.org/10.48550/arXiv.2608.27397",
+"cites": 0,
+"zh_title": "用概念引导微调让临床语言模型可审计",
+"summary": "提出CAST框架，用稀疏自编码器识别并抑制病历模板等伪影特征，提升临床文本分类的可审计性与稳健性。",
+"key_points": [
+"稀疏自编码器暴露可审计特征",
+"抑制经验证的伪影潜变量",
+"MIMIC-IV出院记录死亡预测验证"
+],
+"tags": [
+"临床NLP",
+"电子病历",
+"可解释性"
+],
+"reason": "方法有清晰新意，但为单数据集内部验证，未见外部验证",
+"section": "大模型与智能体",
+"score": 5,
+"zh_abstract": "临床语言模型可以在院内取得很高的准确率，但在部署场景变化时会失败，因为它们利用了不反映患者状态的病历记录特异性伪影（例如模板、分隔符、样板文字）。我们提出 CAST（Concept-guided Artifact Suppression Tuning，概念引导的伪影抑制微调），一个基于 SAE（稀疏自编码器，Sparse Autoencoders）的可审计临床文本分类框架。CAST 使用稀疏自编码器从 Transformer 中间激活中暴露稀疏、可供人工审计的特征，通过大语言模型（LLM）辅助的解释流水线和 ICD-10 检索约束为 SAE 潜在变量打标签，在微调期间通过残差相减抑制已验证的伪影潜在变量，并提供事后逐概念归因以审计模型决策。在 MIMIC-IV 出院记录死亡率预测上，CAST 优于其对应的微调编码器基线，并与强大的 LLM 基线保持竞争力，同时 produ"
+},
+"dfa92af6711c0c172ade734a7441394f49484a49": {
+"pid": "dfa92af6711c0c172ade734a7441394f49484a49",
+"title": "OmniV-Med: A Scalable Training Recipe for Unified Medical Vision-Language Understanding",
+"abstract": ",",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.275",
+"cites": 0,
+"zh_title": "OmniV-Med：统一医学视觉语言理解的可扩展训练方案",
+"summary": "提出面向统一医学视觉语言理解的可扩展训练方案，条目未提供具体方法与结果信息。",
+"key_points": [
+"面向医学视觉语言统一理解",
+"以可扩展训练方案为主题",
+"摘要信息有限"
+],
+"tags": [
+"多模态",
+"医学大模型"
+],
+"reason": "仅标题与极简描述，无方法细节、规模或验证信息，按增量档处理",
+"section": "影像与病理",
+"score": 4
+},
+"d00145e02fb4e8bf91d7c29c23a6bc2cc0d9a6d8": {
+"pid": "d00145e02fb4e8bf91d7c29c23a6bc2cc0d9a6d8",
+"title": "CRU-Reason: Knowledge Graph-Grounded and Interpretable Clinical Prediction with Clinical Rationale Units",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.26",
+"cites": 0,
+"zh_title": "CRU-Reason：知识图谱支撑的可解释临床预测",
+"summary": "提出以临床推理单元和知识图谱为基础的可解释临床预测方法，仅标题信息。",
+"key_points": [],
+"tags": [
+"临床预测",
+"可解释性"
+],
+"reason": "仅标题，无法判断验证与规模，按标题信息上限内偏低调分",
+"section": "临床预测与决策",
+"score": 4
+},
+"ce9ce85c037a6119f482579e7c2fd0b95a146dbc": {
+"pid": "ce9ce85c037a6119f482579e7c2fd0b95a146dbc",
+"title": "Cognitive-Level Prefix-MoE Reward Modeling for Curriculum Alignment of Medical Language Models",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.611",
+"cites": 0,
+"zh_title": "面向医学语言模型课程对齐的认知级Prefix-MoE奖励建模",
+"summary": "提出认知级前缀混合专家奖励建模方法，用于医学语言模型的课程对齐，仅标题信息。",
+"key_points": [],
+"tags": [
+"医学大模型"
+],
+"reason": "仅标题，缺方法与评测信息，按标题信息上限内偏低调分",
+"section": "大模型与智能体",
+"score": 4
+},
+"abf9b6bf2a342efaa72c5d1b4d319f97433675cf": {
+"pid": "abf9b6bf2a342efaa72c5d1b4d319f97433675cf",
+"title": "Client Simulation via Conversational Trajectory Modeling for Both Trainee Practice and Model Evaluation in Mental Health Counseling",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.45",
+"cites": 0,
+"zh_title": "面向心理咨询的对话轨迹建模来访者模拟",
+"summary": "该研究提出用对话轨迹建模来构建模拟来访者，用于受训者练习与模型评估，仅见标题。",
+"key_points": [],
+"tags": [
+"智能体",
+"心理健康",
+"基准"
+],
+"reason": "标题仅显示研究主题，无方法与结果，属增量档",
+"section": "大模型与智能体",
+"score": 4
+},
+"8a98afd8c59487ad20ead77e417ac6feb92ffd4b": {
+"pid": "8a98afd8c59487ad20ead77e417ac6feb92ffd4b",
+"title": "MedSNIP: Building and Benchmarking Snippet-Level Granularity for Medical Fact Verification",
+"abstract": "A medical claim's correctness often depends not on the claim alone, but on the clinical structure around it. A claim may require a lab reference range, a causal or conditional link, or patient-specific details to be judged correctly, and atom-level decomposition can fragment these dependencies, leaving the verifier with clinically incomplete claims. We reformulate medical fact-checking around snippet-level verification, where clause-grouped units preserve local clinical structure. We introduce MedSNIP-Bench, a human-annotated benchmark for snippet-level medical fact verification, and MedSNIP, an automatic snippet-generation pipeline. MedSNIP-Bench covers 276 consumer-health and clinical-vignette responses, segmented into 2,524 snippets with dual in-general and in-patient-context labels and six structural pattern codes. MedSNIP is evaluated against human snippet boundaries on MedSNIP-Benc",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-09-11",
+"link": "https://doi.org/10.18653/2026.emnlp-main.483",
+"cites": 0,
+"zh_title": "MedSNIP：医学事实核查的片段级基准",
+"summary": "提出片段级医学事实核查范式，发布人工标注基准MedSNIP-Bench（276条回答、2,524个片段）及自动片段生成流程。",
+"key_points": [
+"片段级单元保留局部临床结构",
+"276条回答切分为2,524个片段",
+"含患者语境标签与六类结构模式"
+],
+"tags": [
+"基准",
+"数据集",
+"临床NLP"
+],
+"reason": "人工标注新基准，规模中等，属值得一看档",
+"section": "大模型与智能体",
+"score": 5,
+"zh_abstract": "医学主张的正确性往往不仅取决于该主张本身，还取决于其周围的临床结构。一个主张可能需要实验室参考范围、因果或条件联系，或患者特异性细节才能被正确判断，而原子级分解可能将这些依赖关系割裂，使验证器面对临床上不完整的主张。我们围绕片段级验证重新表述医学事实核查，其中按子句分组的单元保留局部临床结构。我们引入 MedSNIP-Bench，一个用于片段级医学事实验证的人工标注基准，以及 MedSNIP，一个自动片段生成流水线。MedSNIP-Bench 涵盖 276 条消费者健康与临床情境（clinical-vignette）回答，分割为 2,524 个片段，具有一般语境与患者语境双重标签以及六种结构模式编码。MedSNIP 在 MedSNIP-Benc 上针对人类片段边界进行评估"
+},
+"83a8c5fdc1a71608ca79af29b509016ebf03c639": {
+"pid": "83a8c5fdc1a71608ca79af29b509016ebf03c639",
+"title": "LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision-Language Models",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.88",
+"cites": 0,
+"zh_title": "LENS：利用跨视图稳定性差距抑制幻觉",
+"summary": "针对医学视觉语言模型幻觉，提出利用跨视图稳定性差距的缓解方法；仅见标题。",
+"key_points": [],
+"tags": [
+"医学影像",
+"多模态",
+"公平与安全"
+],
+"reason": "仅标题，缺少方法与结果细节，属增量档",
+"section": "影像与病理",
+"score": 4
+},
+"7acbbdd68e7bd35b6073eb5a16b14fb60907f686": {
+"pid": "7acbbdd68e7bd35b6073eb5a16b14fb60907f686",
+"title": "Beyond Input Understanding: Diagnosing Multilingual Mathematical Reasoning with Directed Acyclic Trace Graphs",
+"abstract": "Large reasoning models (LRMs) achieve strong mathematical reasoning performance in English, but remain much less reliable in many low- and medium-resource languages. This gap is often explained as a failure to understand non-English problem statements. We show that this view is incomplete: even when the problem is given in English, controlling the model's reasoning language can substantially reduce accuracy, suggesting that language also affects reasoning execution itself. To study this effect, we introduce DATG, a Directed Acyclic Trace Graph framework that maps reasoning traces to language-independent mathematical anchors and dependencies. This allows us to align target-language traces with reference DAGs and measure whether they cover required mathematical nodes, respect dependency edges, and avoid harmful mathematical actions. Experiments on the Qwen3 series across 12 languages show ",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-05-26",
+"link": "https://doi.org/10.48550/arXiv.2605.27715",
+"cites": 0,
+"skip": true
+},
+"67f4c308ebb83c947ef63f947b95dde546d23272": {
+"pid": "67f4c308ebb83c947ef63f947b95dde546d23272",
+"title": "SAGE: Semantic Anchor-Guided Evolution for Grounded Medical QA Data Synthesis",
+"abstract": "Developing reliable models for clinical tasks, such as Medical Question Answering (QA), is severely constrained by the limited availability of high-quality, expert-annotated training data. This challenge is exacerbated by stringent privacy requirements and the impracticality of utilizing large open-source corpora or proprietary cloud APIs within resource-limited clinical settings. To address these obstacles, we introduce SAGE (\\textit{Semantic Anchor-Guided Evolution}), a novel data synthesis framework that enables small, locally deployed models to generate high-quality medical training data. SAGE leverages lightweight, publicly available taxonomies such as MeSH as semantic anchors, imposing a structured prior to effectively guide and ground the data generation process. At its core, SAGE iteratively interleaves atomic (individual concept-based) and associative (relation-based) synthesis,",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-10-06",
+"link": "https://doi.org/10.18653/2026.emnlp-main.176",
+"cites": 0,
+"zh_title": "SAGE：语义锚引导的医学问答数据合成",
+"summary": "提出SAGE框架，以MeSH等轻量语义锚引导本地小模型迭代合成高质量医学问答训练数据。",
+"key_points": [
+"用公开词表作语义锚约束生成",
+"交替进行原子与关联式合成",
+"面向资源受限、隐私敏感的临床环境"
+],
+"tags": [
+"医学大模型",
+"数据集",
+"生成模型"
+],
+"reason": "有新意的数据合成方法，证据限于预印本式摘要，属值得一看档",
+"section": "大模型与智能体",
+"score": 5,
+"zh_abstract": "为临床任务（如医学问答（QA））开发可靠模型，受到高质量、专家标注训练数据有限这一严重制约。严格隐私要求以及在资源有限的临床环境中使用大型开源语料库或专有云 API 的不切实际性，加剧了这一挑战。为应对这些障碍，我们引入 SAGE（Semantic Anchor-Guided Evolution，语义锚引导演化），一种新颖的数据合成框架，使小型、本地部署的模型能够生成高质量医学训练数据。SAGE 利用轻量级、公开可用的分类体系（如 MeSH）作为语义锚，施加结构化先验以有效引导数据生成过程并为其提供依据。SAGE 的核心是迭代地交替进行原子式（基于单个概念）和关联式（基于关系）合成，"
+},
+"5a75471e4b8c23a87c2340bd1d141761f8b4dcfd": {
+"pid": "5a75471e4b8c23a87c2340bd1d141761f8b4dcfd",
+"title": "VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs",
+"abstract": "Latent reasoning enables reasoning over continuous hidden states rather than explicit tokens, avoiding the language bottleneck and inference overhead of chain-of-thought for medical VQA. However, existing methods suffer from modality collapse, insufficient visual supervision, and train-inference mismatch. Moreover, their opaque latent states offer no interpretability, which is critical in clinical applications. We propose VITAL, a latent-space reasoning framework for medical MLLMs with visual-semantic dual supervision: an auxiliary text decoder reconstructs reasoning chains from latent states, while a visual projector regresses ROI features from a frozen, independent medical vision encoder. Both modules are discarded at inference with zero overhead, yet can be re-attached post-hoc for dual interpretability, providing textual and visual explanations of the reasoning process without sacrif",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-05-27",
+"link": "https://doi.org/10.48550/arXiv.2605.28422",
+"cites": 0,
+"zh_title": "VITAL：医学多模态大模型可解释隐式推理",
+"summary": "提出视觉-语义双重监督的隐式推理框架，推理时零额外开销，并可事后提供文本与视觉解释。",
+"key_points": [
+"缓解模态塌缩与视觉监督不足",
+"文本解码器与视觉投影器辅助训练",
+"推理时可拆除以保持零开销"
+],
+"tags": [
+"多模态",
+"可解释性",
+"医学影像"
+],
+"reason": "方法有新意且强调可解释性，但信息有限，属值得一看档",
+"section": "影像与病理",
+"score": 5,
+"zh_abstract": "潜在推理使得能够基于连续隐藏状态而非显式 token 进行推理，从而避免医学 VQA（视觉问答）中思维链的语言瓶颈和推理开销。然而，现有方法存在模态坍缩、视觉监督不足以及训练-推理不匹配的问题。此外，其不透明的潜在状态不提供可解释性，而可解释性在临床应用中至关重要。我们提出 VITAL，一个用于医学 MLLMs（多模态大语言模型）的潜在空间推理框架，具有视觉-语义双重监督：辅助文本解码器从潜在状态重建推理链，而视觉投影器从冻结的、独立的医学视觉编码器回归 ROI 特征。两个模块在推理时被丢弃，零额外开销，但可以在事后重新附加以实现双重可解释性，提供推理过程的文本和视觉解释，而无需 sacrif"
+},
+"5937bdecd6cc0ff80736e3533b20be2610237f5c": {
+"pid": "5937bdecd6cc0ff80736e3533b20be2610237f5c",
+"title": "Paint It, Black: Evaluating LLMs for De-Identification of Multimodal Clinical Documents",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.561",
+"cites": 0,
+"zh_title": "多模态临床文档去标识化评测",
+"summary": "评估大语言模型对多模态临床文档的去标识化效果；仅见标题。",
+"key_points": [],
+"tags": [
+"隐私与联邦学习",
+"多模态",
+"临床NLP"
+],
+"reason": "仅标题，隐私方向有一定相关性但信息不足，属增量档",
+"section": "落地与监管",
+"score": 4
+},
+"525b40c389a056bd24d8f5a4ebc91ec067b63694": {
+"pid": "525b40c389a056bd24d8f5a4ebc91ec067b63694",
+"title": "MedRoundsQA: A Persona and Difficulty Aware Evaluation for Multi-Turn Medical Consultations",
+"abstract": "Medical benchmarks are dominated by single-turn, multiple-choice clinical cases that poorly reflect real consultations. Practically, clinicians elicit evidence interactively and patient communication varies widely. We introduce MedRoundsQA, a multi-turn diagnostic benchmark derived from 1,387 board-exam cases across 17 specialties. Each case is converted into a structured 24-slot clinical record, and then instantiated as controlled doctor-patient dual-agent dialogues under varying patient personas, with the underlying clinical content held fixed. We further classify cases by difficulty using model-based uncertainty to enable easy-to-hard analysis. Evaluations of fifteen LLM doctor agents show that (i) moving from a single-turn diagnosis on the standardized records to multi-turn consultations causes large degradations of roughly 13-39 points; (ii) more turns reliably improves question rel",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-09-11",
+"link": "https://doi.org/10.18653/2026.emnlp-main.103",
+"cites": 0,
+"zh_title": "MedRoundsQA：多轮问诊评估基准",
+"summary": "基于1,387例17专科考试病例构建多轮问诊基准，按患者人设与难度实例化，评测15个LLM医生智能体。",
+"key_points": [
+"1,387例病例转为24槽临床记录",
+"单轮转多轮后诊断下降约13-39分",
+"按模型不确定性划分难度层级"
+],
+"tags": [
+"基准",
+"智能体",
+"医学大模型"
+],
+"reason": "规模较大的多轮问诊基准并评测15个模型，属值得一看档上限",
+"section": "大模型与智能体",
+"score": 6,
+"zh_abstract": "医学基准主要由单轮、多项选择的临床病例主导，这些病例难以反映真实问诊。在实际中，临床医生以交互方式引出证据，且患者沟通差异很大。我们推出 MedRoundsQA，一个多轮诊断基准，源自 17 个专科的 1,387 例委员会考试（board-exam）病例。每个病例被转换为结构化的 24 槽位临床记录，然后在不同患者人设下实例化为受控的医患双智能体对话，同时保持 underlying clinical content 固定。我们进一步使用基于模型的不确定性按难度对病例分类，以便进行从易到难的分析。对 15 个 LLM 医生智能体的评估表明：(i) 从对标准化记录的单轮诊断转向多轮问诊会导致大约 13–39 分的大幅下降；(ii) 更多轮次可靠地改善问题 rel……"
+},
+"4cfe16e4b75bcc0ea92b056dae206c52b143a6d0": {
+"pid": "4cfe16e4b75bcc0ea92b056dae206c52b143a6d0",
+"title": "Graph Evidence Is Not Enough: Diagnosing Native Decoder Use in Graph-Augmented LLMs",
+"abstract": "Graph-augmented large language models often assume that graph evidence produced by external computation and placed in the input can be used by the native decoder. We test this assumption with HopQA, a deliberately bounded diagnostic that asks for the shortest-hop distance between two query nodes. Because the answer is a small integer and the target is purely topological, failure cannot be dismissed as open-ended generation or ambiguous evaluation. Yet existing graph-augmented baselines still fail on this setting, showing that providing graph evidence is not the same as making it usable. We introduce an intervention triangle with three matched conditions: readable graph evidence, shuffled graph evidence, and no-graph input. This separates evidence inclusion, structural readability, and decoder-usable topology. Guided by this diagnosis, we present S$^2$GE as an instance showing that diagno",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-08-31",
+"link": "https://doi.org/10.48550/arXiv.2608.30437",
+"cites": 0,
+"skip": true
+},
+"2d6c055ec0aca422f08ad0db0c95392590aadc0f": {
+"pid": "2d6c055ec0aca422f08ad0db0c95392590aadc0f",
+"title": "Medical Bilingualism: Cross-Ontology Graph Retrieval for Incommensurable Knowledge Bases",
+"abstract": "",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/2026.emnlp-main.201",
+"cites": 0,
+"zh_title": "医学双语：面向不可通约知识库的跨本体图检索",
+"summary": "仅标题：提出跨本体图检索，用于处理彼此不可通约的医学知识库。",
+"key_points": [],
+"tags": [
+"医学大模型"
+],
+"reason": "仅标题无正文，信息量有限，最高按标题档计分；主题属生物医学知识检索",
+"section": "生命科学与药物",
+"score": 4
+},
+"1a2f185b8dc6fc634d02effac33863fe191753b8": {
+"pid": "1a2f185b8dc6fc634d02effac33863fe191753b8",
+"title": "OntologyBench: Can Dense Retrieval Satisfy Structured Biomedical Constraints?",
+"abstract": "We introduce OntologyBench, a tiered biomedical retrieval benchmark comprising 471,854 training and 125,744 evaluation query-document relevance pairs across concept grounding, relational retrieval, and compositional phenotype-based retrieval. Although these tasks can be tractable using ontology-aware reference methods, across task tiers, embedding performance is generally lower on relational and compositional tasks than on concept-grounding tasks. Fine-tuning on ontology-derived supervision improves performance on several relational and compositional tasks, whereas the evaluated reranking and LLM-based candidate-scoring methods provide little or no end-to-end improvement. Errors frequently reflect diseases matching only subsets of the phenotype evidence. These findings indicate that the evaluated embedding and reranking configurations do not reliably recover the compatibility encoded by ",
+"conf": "EMNLP",
+"rank": "CCF-B",
+"conf_label": "EMNLP 2026",
+"year": 2026,
+"date": "2026-09-08",
+"link": "https://doi.org/10.18653/2026.emnlp-main.595",
+"cites": 0,
+"zh_title": "OntologyBench：稠密检索能否满足生物医学结构化约束",
+"summary": "发布分层生物医学检索基准，含约47万训练与12.6万评估对，发现嵌入与重排在关系型、组合型任务上表现偏低。",
+"key_points": [
+"基准含概念锚定、关系检索、表型组合三类任务层级",
+"训练约47.2万、评估约12.6万查询-文档相关对",
+"本体监督微调有效，重排与LLM打分端到端提升有限"
+],
+"tags": [
+"基准",
+"数据集"
+],
+"reason": "同行评审大规模生物医学检索基准，但未明确说明公开获取，未达外部验证/公开数据档",
+"section": "生命科学与药物",
+"score": 6,
+"zh_abstract": "我们提出 OntologyBench，一个分层生物医学检索基准，包含 471,854 个训练和 125,744 个评估查询-文档相关性对，涵盖概念落地、关系检索和基于表型的组合式检索。尽管使用本体感知的参考方法这些任务可以处理，但跨任务层级，嵌入性能在关系任务和组合任务上通常低于概念落地任务。基于本体派生监督的微调提高了若干关系任务和组合任务的性能，而所评估的重排序和基于 LLM 的候选评分方法几乎没有或没有提供端到端改进。错误常反映疾病仅匹配表型证据的子集。这些发现表明，所评估的嵌入和重排序配置不能可靠地恢复由……编码的兼容性"
 }
 }

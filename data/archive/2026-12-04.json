@@ -909,7 +909,8 @@
 "2026-12-04",
 "2026-12-05",
 "2026-12-06",
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -2500,7 +2501,13 @@
 "score": 6,
 "reason": "上市后监管实质进展属重要档，但仅标题无细节，封顶 6 分",
 "day": "2026-12-04",
-"rank": 8.31
+"rank": 8.31,
+"also": [
+{
+"source": "Today's Medical Developments",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkY1cEpxR3dYZlhFU2MxNTRsZGFUaXdHSU9iOFZoWDlBV0N1ZTFiM1FzS3phVF9HVWlzV1haS0lBbWFnWnJSa2pGQzhwMXBDN2xHLWRCeGZxdlRJNUlnT3VIay05bnZoVjVhYmw5YWpQTzZrUkd1QnRkYlk5SExPNms3UTZkY1RBWGZudEQwdjdaenNINUVkREo1LUg4MUN4dlZybmRhLXBEY2FlaHhCZ1N0WmViSVcteElZ?oc=5"
+}
+]
 },
 {
 "title": "AI-Assisted Reporting for Detection of Brain Aneurysms on MRI",
@@ -2826,9 +2833,10 @@
 "2026-12-04",
 "2026-12-05",
 "2026-12-06",
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
-"abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
+"abstract_err": "page: skipped; pubmed: empty; europepmc: The read operation timed out; openalex: empty"
 },
 {
 "title": "The Application of Artificial Intelligence in Preoperative Evaluation for Cochlear Implantation: A Scoping Review.",
