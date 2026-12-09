@@ -910,7 +910,8 @@
 "2026-12-05",
 "2026-12-06",
 "2026-12-07",
-"2026-12-08"
+"2026-12-08",
+"2026-12-09"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -2701,7 +2702,13 @@
 "abstract": "[Indian journal of pharmacology] Precision dosing aims to customize medication therapy by considering interindividual differences in pharmacokinetics, pharmacodynamics, pharmacogenomics, organ function, coexisting health conditions, and concomitant medications. Machine learning (ML) has emerged as a valuable approach for individualized dosing by integrating diverse clinical, laboratory, and genetic data. The heterogeneous Indian population may exhibit variations in drug response, potentially limiting the applicability of dosing protocols developed in other populations. This systematic review evaluated the current evidence on ML-based precision dosing, with particular emphasis on its relevance to Indian clinical practice, and summarized the therapeutic domains, algorithms, predictors, outcomes, limitations, and future research priorities. The review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement. PubMed/MEDLINE, Scopus, Embase, Web of Science, and Google Scholar were systematically searched for studies involving ML-based dose prediction, personalized pharmacotherapy, therapeutic drug monitoring, and precision dosing. The search identified 244 records, of which 15 studies were included in the qualitative synthesis after duplicate removal and screening. Tacrolimus, warfarin, and vancomycin were the most frequently evaluated drugs, while commonly employed approaches included random forest, support vector machines, artificial neural networks, Bayesian models, and deep learning. Although ML-guided precision dosing shows potential for individualized pharmacotherapy, routine clinical implementation in India will require large multicentric datasets, integration of pharmacogenomic data, external validation, and the development of clinically interpretable ML models.International Prospective Register of Systematic Reviews Registration Number: CRD420261401876.",
 "day": "2026-12-04",
 "rank": 8.24,
-"zh_abstract": "[Indian journal of pharmacology] 精准给药旨在通过考虑药代动力学、药效学、药物基因组学、器官功能、共存健康状况和合并用药的个体间差异，定制药物治疗。机器学习（ML）通过整合多样的临床、实验室和遗传数据，已成为个体化给药的有价值方法。异质性的印度人群可能表现出药物反应差异，这可能限制在其他人群中开发的给药方案的适用性。本系统评价评估了基于 ML 的精准给药的当前证据，特别强调其与印度临床实践的相关性，并总结了治疗领域、算法、预测因子、结局、局限性和未来研究重点。本评价按照系统评价和荟萃分析首选报告项目（PRISMA）2020 声明进行。我们系统检索了 PubMed/MEDLINE、Scopus、Embase、Web of Science 和 Google Scholar，以查找涉及基于 ML 的剂量预测、个体化药物治疗、治疗药物监测和精准给药的研究。检索共识别 244 条记录，在去除重复和筛选后，15 项研究被纳入定性综合。他克莫司、华法林和万古霉素是评估最频繁的药物，而常用方法包括随机森林、支持向量机、人工神经网络、贝叶斯模型和深度学习。尽管 ML 指导的精准给药显示出个体化药物治疗的潜力，但在印度常规临床实施将需要大型多中心数据集、药物基因组学数据的整合、外部验证以及开发临床可解释的 ML 模型。国际前瞻性系统评价注册号：CRD420261401876。"
+"zh_abstract": "[Indian journal of pharmacology] 精准给药旨在通过考虑药代动力学、药效学、药物基因组学、器官功能、共存健康状况和合并用药的个体间差异，定制药物治疗。机器学习（ML）通过整合多样的临床、实验室和遗传数据，已成为个体化给药的有价值方法。异质性的印度人群可能表现出药物反应差异，这可能限制在其他人群中开发的给药方案的适用性。本系统评价评估了基于 ML 的精准给药的当前证据，特别强调其与印度临床实践的相关性，并总结了治疗领域、算法、预测因子、结局、局限性和未来研究重点。本评价按照系统评价和荟萃分析首选报告项目（PRISMA）2020 声明进行。我们系统检索了 PubMed/MEDLINE、Scopus、Embase、Web of Science 和 Google Scholar，以查找涉及基于 ML 的剂量预测、个体化药物治疗、治疗药物监测和精准给药的研究。检索共识别 244 条记录，在去除重复和筛选后，15 项研究被纳入定性综合。他克莫司、华法林和万古霉素是评估最频繁的药物，而常用方法包括随机森林、支持向量机、人工神经网络、贝叶斯模型和深度学习。尽管 ML 指导的精准给药显示出个体化药物治疗的潜力，但在印度常规临床实施将需要大型多中心数据集、药物基因组学数据的整合、外部验证以及开发临床可解释的 ML 模型。国际前瞻性系统评价注册号：CRD420261401876。",
+"also": [
+{
+"source": "PubMed · Journal of robotic surgery",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43145265/"
+}
+]
 },
 {
 "title": "litert-community/medgemma-2-e4b-it-litert-lm",
@@ -2834,9 +2841,10 @@
 "2026-12-05",
 "2026-12-06",
 "2026-12-07",
-"2026-12-08"
+"2026-12-08",
+"2026-12-09"
 ],
-"abstract_err": "page: skipped; pubmed: empty; europepmc: The read operation timed out; openalex: empty"
+"abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },
 {
 "title": "The Application of Artificial Intelligence in Preoperative Evaluation for Cochlear Implantation: A Scoping Review.",

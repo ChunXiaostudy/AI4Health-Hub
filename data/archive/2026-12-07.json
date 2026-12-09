@@ -201,7 +201,13 @@
 "abstract": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale overcomes this trade-off. We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution. Across 30 tasks, BIG-FOMO outperforms 15 existing methods in overall rank and achieves state-of-the-art performance on both classification and segmentation. Controlled experiments show that transformers benefit substantially more from increased model size and pretraining duration than convolutional encoders, particularly for segmentation. Even with a frozen encoder, BIG-FOMO achieves state-of-the-art classification and retains 94-98% of fine-tuned segmentation performance at a fraction of the compute. Its advantage over existing methods is largest when limited supervision and domain shift coincide, conditions typical of clinical deployment. All pretrained models are publicly available on Hugging Face.",
 "day": "2026-12-07",
 "rank": 9.49,
-"zh_abstract": "基础模型已成为视觉和语言领域的通才，然而脑 MRI 基础模型通常擅长分类或分割之一，而非两者兼长。在这里我们表明，规模可以克服这一权衡。我们推出 BIG-FOMO，这是一族 3D 视觉 Transformer，参数规模高达 1B，在来自 981 个公开来源的 280 万次扫描上以原生分辨率进行预训练。在 30 项任务中，BIG-FOMO 在总体排名上优于 15 种现有方法，并在分类和分割两方面均达到当前最佳性能。受控实验表明，相比卷积编码器，Transformer 从模型规模增加和预训练时长增加中获益显著更多，尤其是在分割方面。即使使用冻结编码器，BIG-FOMO 也能达到当前最佳分类性能，并以一小部分计算量保留微调分割性能的 94–98%。当有限监督和域偏移同时出现时——这是临床部署的典型条件——其相对于现有方法的优势最大。所有预训练模型均已在 Hugging Face 上公开可用。"
+"zh_abstract": "基础模型已成为视觉和语言领域的通才，然而脑 MRI 基础模型通常擅长分类或分割之一，而非两者兼长。在这里我们表明，规模可以克服这一权衡。我们推出 BIG-FOMO，这是一族 3D 视觉 Transformer，参数规模高达 1B，在来自 981 个公开来源的 280 万次扫描上以原生分辨率进行预训练。在 30 项任务中，BIG-FOMO 在总体排名上优于 15 种现有方法，并在分类和分割两方面均达到当前最佳性能。受控实验表明，相比卷积编码器，Transformer 从模型规模增加和预训练时长增加中获益显著更多，尤其是在分割方面。即使使用冻结编码器，BIG-FOMO 也能达到当前最佳分类性能，并以一小部分计算量保留微调分割性能的 94–98%。当有限监督和域偏移同时出现时——这是临床部署的典型条件——其相对于现有方法的优势最大。所有预训练模型均已在 Hugging Face 上公开可用。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.07385"
+}
+]
 },
 {
 "title": "Prediction tools for curve progression in adolescent idiopathic scoliosis: a scoping review.",

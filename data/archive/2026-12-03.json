@@ -788,7 +788,8 @@
 "2026-12-05",
 "2026-12-06",
 "2026-12-07",
-"2026-12-08"
+"2026-12-08",
+"2026-12-09"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2159,7 +2160,13 @@
 "abstract": "Evaluating medical agents through patient simulation requires both clinical realism and experimental controllability. Existing patient simulators capture selected behaviors, but clinical communication research has not been systematically operationalized for medical agent evaluation. We introduce INTERACT-Med, a clinically grounded and controllable patient simulation framework that translates clinical communication knowledge into explicit mechanisms governing patient interactions. Through a review of 339 publications, we develop a taxonomy of 107 patient behaviors. The framework operationalizes these behaviors through case-specific simulation scripts that explicitly connect clinical facts, patient behaviors, and response-dependent correction conditions. By separating these specifications from patient response generation, the framework enables systematic variation of interaction conditions and fine-grained analysis of information acquisition failures. We instantiate the framework as INTERACT-MedQA, a benchmark comprising MedQA derived cases with 1,676 key clinical facts. Evaluation of 27 medical agents reveals substantial limitations in clinical information acquisition and verification. Mean coverage of key facts requiring physician inquiry declines from 78.1% with cooperative patients to 49.3% when information distortion is additionally introduced. Agents exhibit systematic gaps in history-taking, particularly in past medical and social history. Conversational friction can lead agents to prematurely conclude consultations or redirect their attention from information gathering toward reassurance and persuasion. Agents elicit corrections for only 22.8% of facts delivered in distorted form, struggling both to recognize when information requires verification and to adapt their questioning to recover accurate information.",
 "day": "2026-12-03",
 "rank": 7.64,
-"zh_abstract": "通过患者模拟评估医疗智能体既需要临床真实性，也需要实验可控性。现有患者模拟器捕捉选定的行为，但临床沟通研究尚未针对医疗智能体评估被系统性地操作化。我们引入 INTERACT-Med，这是一个有临床基础且可控的患者模拟框架，将临床沟通知识转化为支配患者交互的显式机制。通过回顾 339 篇出版物，我们开发了包含 107 种患者行为的分类体系。该框架通过病例特异性模拟脚本将这些行为操作化，这些脚本明确连接临床事实、患者行为和取决于回答的纠正条件。通过将这些规范与患者回答生成分离，该框架能够系统性地改变交互条件，并对信息获取失败进行细粒度分析。我们将该框架实例化为 INTERACT-MedQA，这是一个包含源自 MedQA 的病例及 1,676 条关键临床事实的基准。对 27 个医疗智能体的评估揭示了其在临床信息获取和核实方面存在显著局限。需要医生询问的关键事实的平均覆盖率从合作患者情况下的 78.1% 下降到额外引入信息失真时的 49.3%。智能体在病史采集方面表现出系统性缺口，尤其是在既往病史和社会史方面。对话摩擦可导致智能体过早结束问诊，或将其注意力从信息收集转向安抚和说服。智能体仅对以失真形式提供的 22.8% 的事实引出纠正，既难以识别信息何时需要核实，也难以调整其提问以恢复准确信息。"
+"zh_abstract": "通过患者模拟评估医疗智能体既需要临床真实性，也需要实验可控性。现有患者模拟器捕捉选定的行为，但临床沟通研究尚未针对医疗智能体评估被系统性地操作化。我们引入 INTERACT-Med，这是一个有临床基础且可控的患者模拟框架，将临床沟通知识转化为支配患者交互的显式机制。通过回顾 339 篇出版物，我们开发了包含 107 种患者行为的分类体系。该框架通过病例特异性模拟脚本将这些行为操作化，这些脚本明确连接临床事实、患者行为和取决于回答的纠正条件。通过将这些规范与患者回答生成分离，该框架能够系统性地改变交互条件，并对信息获取失败进行细粒度分析。我们将该框架实例化为 INTERACT-MedQA，这是一个包含源自 MedQA 的病例及 1,676 条关键临床事实的基准。对 27 个医疗智能体的评估揭示了其在临床信息获取和核实方面存在显著局限。需要医生询问的关键事实的平均覆盖率从合作患者情况下的 78.1% 下降到额外引入信息失真时的 49.3%。智能体在病史采集方面表现出系统性缺口，尤其是在既往病史和社会史方面。对话摩擦可导致智能体过早结束问诊，或将其注意力从信息收集转向安抚和说服。智能体仅对以失真形式提供的 22.8% 的事实引出纠正，既难以识别信息何时需要核实，也难以调整其提问以恢复准确信息。",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2612.12583"
+}
+]
 },
 {
 "title": "Poetics: A Unified Training Framework for Generative Patient Models",
