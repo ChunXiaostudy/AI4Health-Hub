@@ -1,6 +1,167 @@
 {
  "runs": [
   {
+   "time": "2026-12-10T11:23:44.180727+00:00",
+   "sources": {
+    "arXiv": {
+     "fetched": 56,
+     "error": null
+    },
+    "medRxiv": {
+     "fetched": 30,
+     "error": null
+    },
+    "bioRxiv": {
+     "fetched": 8,
+     "error": null
+    },
+    "PubMed": {
+     "fetched": 60,
+     "error": null
+    },
+    "Nature Medicine": {
+     "fetched": 8,
+     "error": null
+    },
+    "npj Digital Medicine": {
+     "fetched": 8,
+     "error": null
+    },
+    "Lancet Digital Health": {
+     "fetched": 14,
+     "error": null
+    },
+    "NEJM AI": {
+     "fetched": 8,
+     "error": null
+    },
+    "Hugging Face": {
+     "fetched": 11,
+     "error": null
+    },
+    "GitHub": {
+     "fetched": 15,
+     "error": null
+    },
+    "STAT News": {
+     "fetched": 5,
+     "error": null
+    },
+    "Fierce Healthcare": {
+     "fetched": 4,
+     "error": null
+    },
+    "Google News · FDA AI": {
+     "fetched": 15,
+     "error": null
+    },
+    "Google News · NMPA AI": {
+     "fetched": 10,
+     "error": null
+    },
+    "PubMed · 重点期刊": {
+     "fetched": 9,
+     "error": null
+    },
+    "Nature Biomedical Engineering": {
+     "fetched": 2,
+     "error": null
+    },
+    "Nature Machine Intelligence": {
+     "fetched": 1,
+     "error": null
+    },
+    "eClinicalMedicine": {
+     "fetched": 6,
+     "error": null
+    },
+    "Cell Reports Medicine": {
+     "fetched": 0,
+     "error": null
+    },
+    "Medical Image Analysis": {
+     "fetched": 40,
+     "error": null
+    },
+    "Hugging Face Daily Papers": {
+     "fetched": 6,
+     "error": null
+    },
+    "Google Research": {
+     "fetched": 6,
+     "error": null
+    },
+    "Google DeepMind": {
+     "fetched": 5,
+     "error": null
+    },
+    "Microsoft Research": {
+     "fetched": 1,
+     "error": null
+    },
+    "OpenAI": {
+     "fetched": 2,
+     "error": null
+    },
+    "NVIDIA Blog": {
+     "fetched": 2,
+     "error": null
+    },
+    "Google News · AI 公司动态": {
+     "fetched": 0,
+     "error": null
+    },
+    "FDA 新闻稿": {
+     "fetched": 0,
+     "error": null
+    },
+    "FDA AI 器械清单": {
+     "fetched": 1,
+     "error": null
+    },
+    "EMA": {
+     "fetched": 0,
+     "error": null
+    },
+    "MHRA": {
+     "fetched": 0,
+     "error": null
+    },
+    "WHO": {
+     "fetched": 0,
+     "error": null
+    },
+    "Google News · 中文医疗AI": {
+     "fetched": 14,
+     "error": null
+    },
+    "Google News · 中文医疗AI融资": {
+     "fetched": 9,
+     "error": null
+    },
+    "Google News · 行业媒体": {
+     "fetched": 20,
+     "error": null
+    },
+    "MedCity News": {
+     "fetched": 8,
+     "error": null
+    },
+    "Hacker News": {
+     "fetched": 5,
+     "error": null
+    },
+    "ClinicalTrials.gov": {
+     "fetched": 41,
+     "error": null
+    },
+    "Hugging Face 数据集": {
+     "fetched": 1,
+     "error": null
+    }
+   }
+  },
+  {
    "time": "2026-12-09T07:47:17.237983+00:00",
    "sources": {
     "arXiv": {
@@ -2092,167 +2253,6 @@
      "error": null
     }
    }
-  },
-  {
-   "time": "2026-11-26T05:15:31.702556+00:00",
-   "sources": {
-    "arXiv": {
-     "fetched": 59,
-     "error": null
-    },
-    "medRxiv": {
-     "fetched": 30,
-     "error": null
-    },
-    "bioRxiv": {
-     "fetched": 9,
-     "error": null
-    },
-    "PubMed": {
-     "fetched": 60,
-     "error": null
-    },
-    "Nature Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "npj Digital Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "Lancet Digital Health": {
-     "fetched": 14,
-     "error": null
-    },
-    "NEJM AI": {
-     "fetched": 20,
-     "error": null
-    },
-    "Hugging Face": {
-     "fetched": 1,
-     "error": null
-    },
-    "GitHub": {
-     "fetched": 15,
-     "error": null
-    },
-    "STAT News": {
-     "fetched": 7,
-     "error": null
-    },
-    "Fierce Healthcare": {
-     "fetched": 4,
-     "error": null
-    },
-    "Google News · FDA AI": {
-     "fetched": 15,
-     "error": null
-    },
-    "Google News · NMPA AI": {
-     "fetched": 8,
-     "error": null
-    },
-    "PubMed · 重点期刊": {
-     "fetched": 5,
-     "error": null
-    },
-    "Nature Biomedical Engineering": {
-     "fetched": 0,
-     "error": null
-    },
-    "Nature Machine Intelligence": {
-     "fetched": 2,
-     "error": null
-    },
-    "eClinicalMedicine": {
-     "fetched": 3,
-     "error": null
-    },
-    "Cell Reports Medicine": {
-     "fetched": 0,
-     "error": null
-    },
-    "Medical Image Analysis": {
-     "fetched": 40,
-     "error": null
-    },
-    "Hugging Face Daily Papers": {
-     "fetched": 9,
-     "error": null
-    },
-    "Google Research": {
-     "fetched": 6,
-     "error": null
-    },
-    "Google DeepMind": {
-     "fetched": 4,
-     "error": null
-    },
-    "Microsoft Research": {
-     "fetched": 1,
-     "error": null
-    },
-    "OpenAI": {
-     "fetched": 4,
-     "error": null
-    },
-    "NVIDIA Blog": {
-     "fetched": 2,
-     "error": null
-    },
-    "Google News · AI 公司动态": {
-     "fetched": 1,
-     "error": null
-    },
-    "FDA 新闻稿": {
-     "fetched": 0,
-     "error": null
-    },
-    "FDA AI 器械清单": {
-     "fetched": 1,
-     "error": null
-    },
-    "EMA": {
-     "fetched": 0,
-     "error": null
-    },
-    "MHRA": {
-     "fetched": 2,
-     "error": null
-    },
-    "WHO": {
-     "fetched": 0,
-     "error": null
-    },
-    "Google News · 中文医疗AI": {
-     "fetched": 15,
-     "error": null
-    },
-    "Google News · 中文医疗AI融资": {
-     "fetched": 8,
-     "error": null
-    },
-    "Google News · 行业媒体": {
-     "fetched": 20,
-     "error": null
-    },
-    "MedCity News": {
-     "fetched": 6,
-     "error": null
-    },
-    "Hacker News": {
-     "fetched": 2,
-     "error": null
-    },
-    "ClinicalTrials.gov": {
-     "fetched": 32,
-     "error": null
-    },
-    "Hugging Face 数据集": {
-     "fetched": 1,
-     "error": null
-    }
-   }
   }
  ],
  "streak": {
@@ -2274,7 +2274,7 @@
   "Nature Biomedical Engineering": 0,
   "Nature Machine Intelligence": 0,
   "eClinicalMedicine": 0,
-  "Cell Reports Medicine": 25,
+  "Cell Reports Medicine": 26,
   "Medical Image Analysis": 0,
   "Hugging Face Daily Papers": 0,
   "Google Research": 0,
@@ -2282,12 +2282,12 @@
   "Microsoft Research": 0,
   "OpenAI": 0,
   "NVIDIA Blog": 0,
-  "Google News · AI 公司动态": 0,
-  "FDA 新闻稿": 60,
+  "Google News · AI 公司动态": 1,
+  "FDA 新闻稿": 61,
   "FDA AI 器械清单": 0,
-  "EMA": 60,
-  "MHRA": 5,
-  "WHO": 60,
+  "EMA": 61,
+  "MHRA": 6,
+  "WHO": 61,
   "Google News · 中文医疗AI": 0,
   "Google News · 中文医疗AI融资": 0,
   "Google News · 行业媒体": 0,

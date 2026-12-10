@@ -1059,7 +1059,13 @@
 "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
 "day": "2026-12-03",
 "rank": 8.64,
-"zh_abstract": "生物医学软件中细微的错误可能在不触发运行时故障的情况下悄然使科学和临床结论失效。现有基准遗漏了这种失败模式：基于 PR 挖掘的编码基准存在预训练泄漏，而生物医学智能体基准在很大程度上遗漏了多语言、仓库级任务、严格测试和强沙箱隔离。我们引入 \\bench{}，它包含跨 33 个开源仓库、8 个转化领域和 8 种语言的 81 个特征级生物医学工程任务。为构建它，我们开发 \\forge{}，一个多智能体框架，用于提取实时仓库任务，在无公式提示下对以契约为依据的科学判定器进行压力测试，并在剥离历史记录的离线容器中评估补丁。在六个前沿推理模型中，顶级系统（GPT-6.2 Sol 和 Claude Fable 5）仅达到 49.4% 和 45.7% 的准确率；开源模型落后于专有模型 3.1×，而每次求解使用的 token 多 27×，并且 33.3% 的任务仍未解决。轨迹审计显示，86.1% 的真实失败源于科学识别与实现，而非定位——其中超过 80% 的失败通过了智能体的本地测试，却违反了临床规范或仓库契约——并且 75.1% 的尝试进行了被阻止的上游查询，这凸显了加固沙箱隔离的必要性。"
+"zh_abstract": "生物医学软件中细微的错误可能在不触发运行时故障的情况下悄然使科学和临床结论失效。现有基准遗漏了这种失败模式：基于 PR 挖掘的编码基准存在预训练泄漏，而生物医学智能体基准在很大程度上遗漏了多语言、仓库级任务、严格测试和强沙箱隔离。我们引入 \\bench{}，它包含跨 33 个开源仓库、8 个转化领域和 8 种语言的 81 个特征级生物医学工程任务。为构建它，我们开发 \\forge{}，一个多智能体框架，用于提取实时仓库任务，在无公式提示下对以契约为依据的科学判定器进行压力测试，并在剥离历史记录的离线容器中评估补丁。在六个前沿推理模型中，顶级系统（GPT-6.2 Sol 和 Claude Fable 5）仅达到 49.4% 和 45.7% 的准确率；开源模型落后于专有模型 3.1×，而每次求解使用的 token 多 27×，并且 33.3% 的任务仍未解决。轨迹审计显示，86.1% 的真实失败源于科学识别与实现，而非定位——其中超过 80% 的失败通过了智能体的本地测试，却违反了临床规范或仓库契约——并且 75.1% 的尝试进行了被阻止的上游查询，这凸显了加固沙箱隔离的必要性。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.01540"
+}
+]
 },
 {
 "title": "Boundary Accuracy Does Not Predict Grading Correctness: A Controlled Error-Injection Study, Metric Audit and Pre-Registered Verdict on Meibomian Gland Segmentation",

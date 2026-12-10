@@ -911,7 +911,8 @@
 "2026-12-06",
 "2026-12-07",
 "2026-12-08",
-"2026-12-09"
+"2026-12-09",
+"2026-12-10"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -2842,9 +2843,10 @@
 "2026-12-06",
 "2026-12-07",
 "2026-12-08",
-"2026-12-09"
+"2026-12-09",
+"2026-12-10"
 ],
-"abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
+"abstract_err": "page: skipped; pubmed: empty; europepmc: The read operation timed out; openalex: empty"
 },
 {
 "title": "The Application of Artificial Intelligence in Preoperative Evaluation for Cochlear Implantation: A Scoping Review.",

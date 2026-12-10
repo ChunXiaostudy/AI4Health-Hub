@@ -331,7 +331,13 @@
 "abstract": "[The journal of hand surgery Asian-Pacific volume] Surgical procedures follow a cycle of perception, decision-making and physical execution. While artificial intelligence (AI) has increasingly helped with sensing and decision-making, physical execution still relies on the surgeon's manual skills. Robotic systems such as the da Vinci, Symani and MUSA use a master-slave model, copying the surgeon's movements in real time but lacking independent perception or decision-making. As a result, they are not considered physical AI. Recently, physical (embodied) AI, which combines perception, prediction and action, has shown early signs of task-level autonomy in other surgical fields, but only in preclinical studies and for specific tasks. This review explains the concept and current state of physical AI in surgery, examines how autonomous surgical robotics developed in other fields might be adapted to hand surgery, and discusses the challenges in developing and bringing these systems into clinical use. Level of Evidence: Level V (Therapeutic).",
 "day": "2026-11-29",
 "rank": 7.99,
-"zh_abstract": "[The journal of hand surgery Asian-Pacific volume] 外科手术遵循感知、决策和物理执行的循环。虽然人工智能（AI）已越来越多地帮助感知和决策，但物理执行仍依赖外科医生的手工技能。da Vinci、Symani和MUSA等机器人系统采用主从模式，实时复制外科医生的动作，但缺乏独立感知或决策能力。因此，它们不被视为物理AI。近期，物理（具身）AI结合感知、预测和行动，已在其他外科领域显示出任务级自主性的早期迹象，但仅限于临床前研究和特定任务。本综述阐述外科中物理AI的概念和现状，考察其他领域开发的自主手术机器人如何可能适配手外科，并讨论开发和将这些系统投入临床应用的挑战。证据等级：V级（治疗性）。"
+"zh_abstract": "[The journal of hand surgery Asian-Pacific volume] 外科手术遵循感知、决策和物理执行的循环。虽然人工智能（AI）已越来越多地帮助感知和决策，但物理执行仍依赖外科医生的手工技能。da Vinci、Symani和MUSA等机器人系统采用主从模式，实时复制外科医生的动作，但缺乏独立感知或决策能力。因此，它们不被视为物理AI。近期，物理（具身）AI结合感知、预测和行动，已在其他外科领域显示出任务级自主性的早期迹象，但仅限于临床前研究和特定任务。本综述阐述外科中物理AI的概念和现状，考察其他领域开发的自主手术机器人如何可能适配手外科，并讨论开发和将这些系统投入临床应用的挑战。证据等级：V级（治疗性）。",
+"also": [
+{
+"source": "PubMed · Spine deformity",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43161552/"
+}
+]
 },
 {
 "title": "OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance",
