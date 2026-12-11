@@ -569,7 +569,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-09",
-"2026-12-10"
+"2026-12-10",
+"2026-12-11"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2003,7 +2004,13 @@
 "score": 5,
 "reason": "监管层面的信息，但仅标题、细节缺失，按title_only上限落在值得一看档",
 "day": "2026-12-09",
-"rank": 7.5
+"rank": 7.5,
+"also": [
+{
+"source": "Law360",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWpMZEwzbHFNQzlYN295MU9INXBvN2lWS1lWRmxkYjdOV0lWUmI4dzJ6REQ2MENQU2pCZUhMYjZ4T0JOZ0o2czNHZlpHUUlVckNaMFZvUzlSa1NDeWhIWlBXMEc1V1Y0M1BIbl9iNlljSTdCcW9tWHVMeXA5MnBueTR1YngwTG5FWDRLV292bmlDQU5vTVBXcHlJVVrSAVZBVV95cUxQb1E5TnN1QkxyeVpzRmI2dWM3dEVkYm5rYVBpd2E2aTJhU3kyNmFmWjNCSGRHZ3VBZExxc3dEVXN0b215NTFwU1dpeUgyVF9idVBDR2F1Zw?oc=5"
+}
+]
 },
 {
 "title": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial",

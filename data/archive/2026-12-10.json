@@ -965,7 +965,13 @@
 "score": 6,
 "reason": "大额融资属重要档，但仅标题信息，按上限计 6 分",
 "day": "2026-12-10",
-"rank": 8.5
+"rank": 8.5,
+"also": [
+{
+"source": "Sohu",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUlkOUFOZ3Nxd09WWXI5UDZPUFMyOXY4SVMxdGQzcmF5Zk1qeWhWelR3S09mQkNzZ1FrRGsyRUpEOV8tUWVWMXRpMDVMejYtaHR4Qy1rZDhLLW94cW9WSWVqQmNpcXZNZ29DS2h1ZC0xMDFiWHVCMzY2eGpPSUNkZkdPZU44QlRE?oc=5"
+}
+]
 },
 {
 "title": "Does Explainable AI-Driven Personalized Health Risk Communication Motivate Healthy Behavior Intention?",
@@ -2058,7 +2064,13 @@
 "abstract": "Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but require hundreds of millions of parameters and costly training. To address these challenges, we propose GroupMedSAM, a lightweight framework that enables class-specific text-driven segmentation while keeping the LiteMedSAM backbone frozen. It introduces a 4.8M-parameter Group Fusion Layer that aggregates encoder features into structure-aware tokens and integrates them with BiomedCLIP text embeddings. Instead of requiring explicit geometric prompts at inference, GroupMedSAM maps text-conditioned structural representations into the prompt-embedding space of the frozen LiteMedSAM decoder, allowing textual queries to guide segmentation analogously to box prompts. To the best of our knowledge, GroupMedSAM is the first MedSAM-based framework to support class-specific text-driven segmentation through prompt-embedding adaptation without backbone fine-tuning. By injecting semantic guidance into the frozen decoder, it provides a lightweight mechanism for effectively alleviating nested anatomical ambiguity caused by purely geometric prompting. With only 4.8M trainable parameters, GroupMedSAM outperforms MedSAM across five benchmarks (ACDC, MSD Liver, MSD Brain Tumor, G1020, and UK Biobank) and achieves performance comparable to large text-guided segmentation models, while using less than 1.1% of their trainable parameters. The code is released at https://github.com/AnghongDu/GroupMedSAM.",
 "day": "2026-12-10",
 "rank": 7.81,
-"zh_abstract": "像 SAM 和 MedSAM 这样的基础模型在医学图像分割中表现出很强的分布外泛化能力；然而，它们对几何提示的依赖限制了其解决嵌套解剖歧义（例如，将左心室与周围心肌区分开）的能力。近期的文本引导模型，包括 BiomedParse 和 SAM3，缓解了这一限制，但需要数亿参数和昂贵的训练。为应对这些挑战，我们提出 GroupMedSAM，一个轻量级框架，可在保持 LiteMedSAM 骨干冻结的同时实现类别特定的文本驱动分割。它引入一个具有 4.8M 参数的 Group Fusion Layer，将编码器特征聚合为结构感知 token，并将其与 BiomedCLIP 文本嵌入整合。GroupMedSAM 在推理时不需要显式几何提示，而是将文本条件下的结构表示映射到冻结的 LiteMedSAM 解码器的提示嵌入空间，使文本查询能够以类似于框提示的方式引导分割。据我们所知，GroupMedSAM 是首个基于 MedSAM 的框架，通过提示嵌入适配支持类别特定文本驱动分割，而无需微调骨干。通过将语义引导注入冻结解码器，它提供了一种轻量级机制，可有效缓解纯粹几何提示所导致的嵌套解剖歧义。GroupMedSAM 仅有 4.8M 可训练参数，在五个基准（ACDC、MSD Liver、MSD Brain Tumor、G1020 和 UK Biobank）上优于 MedSAM，并达到与大型文本引导分割模型相当的性能，同时仅使用其不到 1.1% 的可训练参数。代码发布于 https://github.com/AnghongDu/GroupMedSAM。"
+"zh_abstract": "像 SAM 和 MedSAM 这样的基础模型在医学图像分割中表现出很强的分布外泛化能力；然而，它们对几何提示的依赖限制了其解决嵌套解剖歧义（例如，将左心室与周围心肌区分开）的能力。近期的文本引导模型，包括 BiomedParse 和 SAM3，缓解了这一限制，但需要数亿参数和昂贵的训练。为应对这些挑战，我们提出 GroupMedSAM，一个轻量级框架，可在保持 LiteMedSAM 骨干冻结的同时实现类别特定的文本驱动分割。它引入一个具有 4.8M 参数的 Group Fusion Layer，将编码器特征聚合为结构感知 token，并将其与 BiomedCLIP 文本嵌入整合。GroupMedSAM 在推理时不需要显式几何提示，而是将文本条件下的结构表示映射到冻结的 LiteMedSAM 解码器的提示嵌入空间，使文本查询能够以类似于框提示的方式引导分割。据我们所知，GroupMedSAM 是首个基于 MedSAM 的框架，通过提示嵌入适配支持类别特定文本驱动分割，而无需微调骨干。通过将语义引导注入冻结解码器，它提供了一种轻量级机制，可有效缓解纯粹几何提示所导致的嵌套解剖歧义。GroupMedSAM 仅有 4.8M 可训练参数，在五个基准（ACDC、MSD Liver、MSD Brain Tumor、G1020 和 UK Biobank）上优于 MedSAM，并达到与大型文本引导分割模型相当的性能，同时仅使用其不到 1.1% 的可训练参数。代码发布于 https://github.com/AnghongDu/GroupMedSAM。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.14050"
+}
+]
 },
 {
 "title": "Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation",
