@@ -424,7 +424,8 @@
 "day": "2026-12-11",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-11"
+"2026-12-11",
+"2026-12-12"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1682,7 +1683,8 @@
 "day": "2026-12-11",
 "rank": 8.0,
 "abstract_days": [
-"2026-12-11"
+"2026-12-11",
+"2026-12-12"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -3234,7 +3236,17 @@
 "score": 4,
 "reason": "仅标题的公司业务公告，金额规模有限，属增量档",
 "day": "2026-12-11",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "富途牛牛",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0xybzlNWVJZeFhGa05wdnY0NnhBbVhBLXR4U2RtN05uVEx4eEFHQ0hNRWlZdmNDYTNpM2N0WXVkdld0amljNUpSRWFKQ1IxczlhZFBPSVg3SFljczZYMGxsUFBrSGdWNDVrbWNqdjRhTjQ0aGQ2V1hZdmhoc3VXRHpCNWFqZ0JrZmVLby1OcjJfWTJjSzBhWmRhUUhSVlNDemstNkowVmVlOGZNbGZoejJyQnlxZzJ1eUJHeUt5c04zZw?oc=5"
+},
+{
+"source": "凤凰网",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VeXVZRmVvM09IRTlnSHUxUm5wdlJwQ2ZUZWp3dERiUkZTMnhXNFFaZENoYXcwVGxWYTh3VndpZ1RwcVEwWVNLVUtaS3k?oc=5"
+}
+]
 },
 {
 "title": "The Effect of Artificial Intelligence-assisted Video-based Education on Adenotonsillectomy-related Pain, Anxiety and Fear in Children",
@@ -3672,7 +3684,13 @@
 "score": 3,
 "reason": "仅标题的企业合作与小额签约额，信息量有限，属增量档",
 "day": "2026-12-11",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "https://m.capwhale.com/",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVk5xN1NFTXp5bVRWaWg2ZUdTcDJCWFJ1X2NyNzluNHNsSjBoaXQ3cjQ2RnlHaFlkTHAwU0VkeXVpNUNvRElqVWFvbjRMR1F5RGJJMDFGVlpNdnVUekVFZmstczl6eUdGVV9jMS0xQUppQmloT3lJZWpRdVVidWZXY0dTVERpRGJfOFZkZEozSGFQZw?oc=5"
+}
+]
 },
 {
 "title": "AI制药行业深度报告（二）：从模型竞赛走向临床兑现与商业化共振_行业研究_研报",
@@ -3699,7 +3717,13 @@
 "score": 3,
 "reason": "仅标题的券商研报，无数据与结论细节，属增量档",
 "day": "2026-12-11",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "凤凰网",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5obXY4SVRLYmVhUlEyRnp2SUl4eVlNWjhGRDZsNkNYbEE4RGZzS05OZ2t4VUxpRWxXZF9reGdwRjU4LXlvaVB0dU0xUUo?oc=5"
+}
+]
 },
 {
 "title": "中国AI制药行业专题研究报告2026",
@@ -3751,7 +3775,13 @@
 "score": 3,
 "reason": "仅标题的厂商性能宣称，缺乏对照与验证细节，属增量档",
 "day": "2026-12-11",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "凤凰网",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84cUM5anJrUEU3d21NMTNqUFZobnoxVEpNR1pUcGg1Xy1WaG9QbTRpdTRCLVNwTTV0dFp3dkdtdU83NVRnMUxORw?oc=5"
+}
+]
 },
 {
 "title": "云知声：11月医疗大模型签约超3000万元，接入百度搭子",
@@ -3778,6 +3808,12 @@
 "score": 3,
 "reason": "仅标题的厂商商务动态，无效果或验证信息",
 "day": "2026-12-11",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "新浪财经_金融信息服务商",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92c21MMXctYmZxM2xrRG1ndURWZndZMTR6SWJaRHhmcVV1akNhWTZiRklncFE3OURlLTczeDRZbVNiSko2cWl2ZGIzNERkTFh6NERiZjE3SExiSVl6TGprYzY0cUhZVFoyNG9CbmN3?oc=5"
+}
+]
 }
 ]

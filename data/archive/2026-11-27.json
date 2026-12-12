@@ -853,7 +853,13 @@
 "abstract": "[Dentistry journal] Background/Objectives: Artificial intelligence (AI) research in endodontics has grown quickly, but the strength of the evidence differs between applications. This narrative review with structured evidence mapping examined diagnostic imaging, canal morphology, outcome prediction, large language models (LLMs), robotics and augmented reality, and operational uses such as case-difficulty assessment, triage and scheduling. Methods: Two anchor reviews were combined with a documented PubMed search to 30 September 2026, and studies were classified by design, sample, reference standard, validation, and evidence of clinical utility. Results: Periapical lesion detection has the largest evidence base: one meta-analysis reported pooled sensitivity of 0.925 and specificity of 0.852, although most included studies were at risk of bias and none was prospective. Fracture detection relies mainly on ex vivo data and is sensitive to image resolution. Outcome models showed modest to moderate discrimination in single-centre data. LLM studies reported 40% to 100% correct, appropriate, or concordant responses across different benchmarks and scoring rules, and outputs varied on repeated querying. Difficulty-assessment and scheduling tools have appeared since 2020 but have not been evaluated prospectively in clinical workflow. Conclusions: Technical performance has not yet been shown to translate into clinical benefit, and AI in endodontics should currently be used only as clinician-supervised decision support.",
 "day": "2026-11-27",
 "rank": 7.62,
-"zh_abstract": "[Dentistry journal] 【背景/目的】牙髓病学中的人工智能（AI）研究增长迅速，但证据强度因应用而异。本叙述性综述采用结构化证据映射，考察了诊断影像、根管形态、结局预测、大语言模型（LLMs）、机器人技术与增强现实，以及病例难度评估、分诊和排程等操作性用途。【方法】将两篇锚定综述与截至2026年9月30日的、有记录的PubMed检索相结合，并按设计、样本、参考标准、验证和临床效用证据对研究进行分类。【结果】根尖周病变检测的证据基础最大：一项荟萃分析报告合并敏感性为0.925、特异性为0.852，尽管多数纳入研究存在偏倚风险，且无一为前瞻性研究。骨折检测主要依赖离体数据，并对图像分辨率敏感。结局模型在单中心数据中显示出轻度至中度的判别力。大语言模型研究报告，在不同基准和评分规则下，正确、恰当或一致的应答比例为40%至100%，且重复查询时输出会发生变化。难度评估和排程工具自2020年以来已经出现，但尚未在临床工作流程中进行前瞻性评估。【结论】技术性能尚未被证明可转化为临床获益，目前牙髓病学中的人工智能应仅作为临床医生监督下的决策支持使用。"
+"zh_abstract": "[Dentistry journal] 【背景/目的】牙髓病学中的人工智能（AI）研究增长迅速，但证据强度因应用而异。本叙述性综述采用结构化证据映射，考察了诊断影像、根管形态、结局预测、大语言模型（LLMs）、机器人技术与增强现实，以及病例难度评估、分诊和排程等操作性用途。【方法】将两篇锚定综述与截至2026年9月30日的、有记录的PubMed检索相结合，并按设计、样本、参考标准、验证和临床效用证据对研究进行分类。【结果】根尖周病变检测的证据基础最大：一项荟萃分析报告合并敏感性为0.925、特异性为0.852，尽管多数纳入研究存在偏倚风险，且无一为前瞻性研究。骨折检测主要依赖离体数据，并对图像分辨率敏感。结局模型在单中心数据中显示出轻度至中度的判别力。大语言模型研究报告，在不同基准和评分规则下，正确、恰当或一致的应答比例为40%至100%，且重复查询时输出会发生变化。难度评估和排程工具自2020年以来已经出现，但尚未在临床工作流程中进行前瞻性评估。【结论】技术性能尚未被证明可转化为临床获益，目前牙髓病学中的人工智能应仅作为临床医生监督下的决策支持使用。",
+"also": [
+{
+"source": "PubMed · Cancers",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43173779/"
+}
+]
 },
 {
 "title": "Advances in Multimodal Imaging and Artificial Intelligence for the Diagnosis and Management of Diabetic Retinopathy: From Biomarkers to Personalized Care.",
