@@ -2471,7 +2471,13 @@
 "abstract": "[Academic medicine : journal of the Association of American Medical Colleges] Empathy is central to clinical care, yet its meaning and measurement remain contested. As artificial intelligence shapes communication and decisions, fluent expressions of concern may be mistaken for understanding or accountability. This commentary reframes empathy not as personal virtue or a machine's inner state, but as relational practice: attending to a patient's perspective, communicating understanding, and responding to what matters. Evidence links empathy with patient experience and outcomes, and shows it can be taught and shaped by educational and organizational conditions. Emerging studies suggest chatbots may receive higher empathy ratings than clinicians in text-based comparisons; these ratings do not establish patient benefit or care over time. Algorithmic systems may obscure inequity and displace attention. Here, the author argues that responsible integration requires patient-centered evaluation, transparent and contestable decisions, accountability, and conditions for teaching and practicing empathy. Technology may support care, but humane medicine depends on people and institutions remaining answerable to patients.",
 "day": "2026-12-10",
 "rank": 7.31,
-"zh_abstract": "[Academic medicine : journal of the Association of American Medical Colleges] 共情是临床照护的核心，但其含义与测量仍存在争议。随着人工智能塑造沟通与决策，流畅表达的关切可能被误认为理解或问责。本评论将共情重新界定为关系性实践，而非个人美德或机器的内部状态：关注患者的视角、传达理解，并对患者真正重要之事作出回应。证据将共情与患者体验和结局联系起来，并表明共情可以被教授，并受教育和组织条件塑造。新兴研究提示，在基于文本的比较中，聊天机器人可能获得比临床医生更高的共情评分；这些评分并不能确立患者获益或随时间推移的照护效果。算法系统可能掩盖不公平并转移注意力。在此，作者主张，负责任的整合需要以患者为中心的评估、透明且可质疑的决策、问责制，以及教授和实践共情的条件。技术可以支持照护，但有人情味的医学取决于个人和机构始终对患者负责。"
+"zh_abstract": "[Academic medicine : journal of the Association of American Medical Colleges] 共情是临床照护的核心，但其含义与测量仍存在争议。随着人工智能塑造沟通与决策，流畅表达的关切可能被误认为理解或问责。本评论将共情重新界定为关系性实践，而非个人美德或机器的内部状态：关注患者的视角、传达理解，并对患者真正重要之事作出回应。证据将共情与患者体验和结局联系起来，并表明共情可以被教授，并受教育和组织条件塑造。新兴研究提示，在基于文本的比较中，聊天机器人可能获得比临床医生更高的共情评分；这些评分并不能确立患者获益或随时间推移的照护效果。算法系统可能掩盖不公平并转移注意力。在此，作者主张，负责任的整合需要以患者为中心的评估、透明且可质疑的决策、问责制，以及教授和实践共情的条件。技术可以支持照护，但有人情味的医学取决于个人和机构始终对患者负责。",
+"also": [
+{
+"source": "PubMed · American journal of psychotherapy",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43182011/"
+}
+]
 },
 {
 "title": "Simulation-enhanced learning in pharmacy in the artificial intelligence era.",

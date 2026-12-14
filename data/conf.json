@@ -34,7 +34,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.1381",
-"cites": 134,
+"cites": 135,
 "zh_title": "MedGraphRAG：基于图检索增强的循证医学大模型",
 "summary": "提出图检索增强生成框架MedGraphRAG，通过三元图构建与U-Retrieval提升医学回答的安全性与可靠性。",
 "key_points": [
@@ -6803,7 +6803,7 @@
 "year": 2025,
 "date": "2025-04-13",
 "link": "https://doi.org/10.48550/arXiv.2504.09689",
-"cites": 43,
+"cites": 44,
 "zh_title": "EmoAgent：评估与守护心理健康人机交互安全",
 "summary": "EMNLP 2025 提出多智能体框架 EmoAgent，用于评估与缓解人与 AI 角色交互中的心理健康风险。",
 "key_points": [
@@ -16632,7 +16632,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i39.40604",
-"cites": 0,
+"cites": 1,
 "zh_title": "面向微调模型的高效转码器适配：揭示医学推理机制",
 "summary": "AAAI 2026 提出冻结注意力微调与后验适配转码器框架，用于揭示大语言模型的医学推理机制。",
 "key_points": [
@@ -27904,7 +27904,7 @@
 "year": 2025,
 "date": "2025-08-03",
 "link": "https://doi.org/10.1145/3711896.3737608",
-"cites": 22,
+"cites": 23,
 "zh_title": "MEDS：构建可复现的健康 AI 生态模型与工具",
 "summary": "KDD 2025 提出医学事件数据标准 MEDS 及开源生态，旨在应对健康 AI 的可复现性危机。",
 "key_points": [
@@ -32591,7 +32591,7 @@
 "year": 2025,
 "date": "2025-04-07",
 "link": "https://doi.org/10.48550/arXiv.2504.05186",
-"cites": 53,
+"cites": 54,
 "zh_title": "用更少数据训练先进病理基础模型",
 "summary": "该工作借鉴近期改进，用远少于常规的数据训练先进病理基础模型。",
 "key_points": [
@@ -34225,7 +34225,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04981-0_15",
-"cites": 10,
+"cites": 11,
 "zh_title": "Diff-RRG：以纵向病灶差异引导影像报告生成",
 "summary": "MICCAI 2025 提出 Diff-RRG，以纵向疾病病灶差异为引导，用于基于大模型的放射学报告生成。",
 "key_points": [
@@ -41269,7 +41269,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04927-8_3",
-"cites": 4,
+"cites": 5,
 "zh_title": "面向多模态纵向患者数据的整体时间感知分类模型",
 "summary": "提出面向多模态纵向患者数据的整体时间感知分类模型（来源仅提供标题）。",
 "key_points": [
@@ -52680,7 +52680,7 @@
 "year": 2025,
 "date": "2025-09-15",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515447",
-"cites": 3,
+"cites": 4,
 "zh_title": "SA-UNetv2：视网膜血管分割的空间注意力改进",
 "summary": "在全部跳跃连接中注入跨尺度空间注意力，并采用加权BCE与MCC损失，在DRIVE和STARE公开数据集上取得领先性能，参数量不足SA-UNet一半。",
 "key_points": [

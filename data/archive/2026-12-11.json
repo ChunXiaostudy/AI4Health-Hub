@@ -426,7 +426,8 @@
 "abstract_days": [
 "2026-12-11",
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -562,7 +563,13 @@
 "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
 "day": "2026-12-11",
 "rank": 9.81,
-"zh_abstract": "我们介绍 LingSante-3.1-flash，这是一个开放权重的专家混合（mixture-of-experts）模型，总参数为 560B，每个 token 激活 25B 参数，旨在增强医学推理和专业判断，同时保留通用能力。我们面向这样的医疗工作流程：模型必须解读不断演变的证据、决定查询什么，并在环境中采取行动以交付结果。为支持这一场景，我们采用多阶段流水线，从知识获取逐步推进到临床决策执行：（1）在混合医学和通用语料上预训练，以获得广泛的知识基础，其中包括一个经过整理的 2.4T token 医学语料；（2）中期训练通过诊断路径、病例报告和工具使用轨迹，将临床证据、诊断推理和智能体交互连接起来；（3）后训练将医学推理、行为对齐和长时程交互转化为可验证任务。因此，LingSante-3.1-flash 学到的是有证据依据的判断和依赖状态的动作，而非孤立的能力。随后，我们使用多教师同策略蒸馏（multi-teacher on-policy distillation, MOPD）将专门强化学习的能力整合到单一模型中，解决任务间不平衡和教师监督冲突，并引入探索性 MOPD（exploratory MOPD, E-MOPD）以保留与教师偏好表述不同的有效学生解。在广泛评估中，LingSante-3.1-flash 在医学和通用领域的复杂推理与智能体任务上均表现出强劲性能。模型权重可在 https://huggingface.co/inclusionAI/LingSante-3.1-flash 获取。"
+"zh_abstract": "我们介绍 LingSante-3.1-flash，这是一个开放权重的专家混合（mixture-of-experts）模型，总参数为 560B，每个 token 激活 25B 参数，旨在增强医学推理和专业判断，同时保留通用能力。我们面向这样的医疗工作流程：模型必须解读不断演变的证据、决定查询什么，并在环境中采取行动以交付结果。为支持这一场景，我们采用多阶段流水线，从知识获取逐步推进到临床决策执行：（1）在混合医学和通用语料上预训练，以获得广泛的知识基础，其中包括一个经过整理的 2.4T token 医学语料；（2）中期训练通过诊断路径、病例报告和工具使用轨迹，将临床证据、诊断推理和智能体交互连接起来；（3）后训练将医学推理、行为对齐和长时程交互转化为可验证任务。因此，LingSante-3.1-flash 学到的是有证据依据的判断和依赖状态的动作，而非孤立的能力。随后，我们使用多教师同策略蒸馏（multi-teacher on-policy distillation, MOPD）将专门强化学习的能力整合到单一模型中，解决任务间不平衡和教师监督冲突，并引入探索性 MOPD（exploratory MOPD, E-MOPD）以保留与教师偏好表述不同的有效学生解。在广泛评估中，LingSante-3.1-flash 在医学和通用领域的复杂推理与智能体任务上均表现出强劲性能。模型权重可在 https://huggingface.co/inclusionAI/LingSante-3.1-flash 获取。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.16318"
+}
+]
 },
 {
 "title": "Deep learning reconstruction for accelerated spine MRI: a systematic review and exploratory meta-analysis.",
@@ -1686,7 +1693,8 @@
 "abstract_days": [
 "2026-12-11",
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -3179,7 +3187,13 @@
 "abstract": "Existing fundus image enhancement methods generally produce deterministic outputs and cannot indicate where an enhanced image may be unreliable, especially when image evidence conflicts with clinical-prompt information. We propose EU-Fusion, a clinical-prompt-guided framework that jointly enhances fundus images and estimates pixel-wise predictive uncertainty. A visual branch and a prompt-guided branch each predict Normal--Inverse-Gamma parameters over the mean and variance of pixel intensity, yielding an intensity estimate and a decomposition of predictive uncertainty into epistemic and aleatoric components. A cross-modal affinity module establishes spatial correspondence between visual features and clinical prompts, while an uncertainty-aware bidirectional similarity objective reduces the influence of unreliable cross-modal matches. EU-Fusion then combines the two predictive distributions using precision-weighted fusion and increases the fused uncertainty in regions where the branches disagree. Consequently, cross-modal conflict is retained as an explicit reliability signal rather than being concealed in a deterministic output. Experiments on EyeQ and DeepDRiD show that EU-Fusion outperforms the compared enhancement methods in image quality and downstream diabetic retinopathy grading. Its predicted uncertainty correlates with restoration error and increases under image degradation or prompt-image conflict, providing a spatially resolved indication of enhancement reliability.",
 "day": "2026-12-11",
 "rank": 6.81,
-"zh_abstract": "现有眼底图像增强方法通常产生确定性输出，无法指示增强图像可能在何处不可靠，尤其是当图像证据与临床提示信息冲突时。我们提出EU-Fusion，一种临床提示引导的框架，可联合增强眼底图像并估计像素级预测不确定性。一个视觉分支和一个提示引导分支分别预测像素强度均值和方差上的Normal--Inverse-Gamma参数，产生强度估计，并将预测不确定性分解为认知和偶然成分。跨模态亲和模块建立视觉特征与临床提示之间的空间对应关系，而不确定性感知的双向相似性目标减少不可靠跨模态匹配的影响。EU-Fusion随后使用精度加权融合结合两个预测分布，并在分支不一致的区域增加融合后的不确定性。因此，跨模态冲突作为显式可靠性信号被保留，而不是隐藏在确定性输出中。在EyeQ和DeepDRiD上的实验表明，EU-Fusion在图像质量和下游糖尿病视网膜病变分级方面优于所比较的增强方法。其预测不确定性随图像退化或提示-图像冲突而增加，并与恢复误差相关，提供了增强可靠性的空间分辨指示。"
+"zh_abstract": "现有眼底图像增强方法通常产生确定性输出，无法指示增强图像可能在何处不可靠，尤其是当图像证据与临床提示信息冲突时。我们提出EU-Fusion，一种临床提示引导的框架，可联合增强眼底图像并估计像素级预测不确定性。一个视觉分支和一个提示引导分支分别预测像素强度均值和方差上的Normal--Inverse-Gamma参数，产生强度估计，并将预测不确定性分解为认知和偶然成分。跨模态亲和模块建立视觉特征与临床提示之间的空间对应关系，而不确定性感知的双向相似性目标减少不可靠跨模态匹配的影响。EU-Fusion随后使用精度加权融合结合两个预测分布，并在分支不一致的区域增加融合后的不确定性。因此，跨模态冲突作为显式可靠性信号被保留，而不是隐藏在确定性输出中。在EyeQ和DeepDRiD上的实验表明，EU-Fusion在图像质量和下游糖尿病视网膜病变分级方面优于所比较的增强方法。其预测不确定性随图像退化或提示-图像冲突而增加，并与恢复误差相关，提供了增强可靠性的空间分辨指示。",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2612.17867"
+}
+]
 },
 {
 "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
@@ -3440,7 +3454,13 @@
 "abstract": "Health tech startup Ascertain secured $24 million in new funding to expand its agentic AI platform for automating complex healthcare administrative workflows, including prior authorizations, referr | Ascertain secured $24 million in new funding to expand its agentic AI platform for automating complex healthcare administrative workflows, including prior authorizations, referrals and eligibility verification.",
 "day": "2026-12-11",
 "rank": 6.0,
-"zh_abstract": "健康科技初创公司Ascertain获得了2400万美元新融资，用于扩展其代理式AI平台，以自动化复杂的医疗行政工作流程，包括预授权、referr | Ascertain获得了2400万美元新融资，用于扩展其代理式AI平台，以自动化复杂的医疗行政工作流程，包括预授权、转诊和资格验证。"
+"zh_abstract": "健康科技初创公司Ascertain获得了2400万美元新融资，用于扩展其代理式AI平台，以自动化复杂的医疗行政工作流程，包括预授权、referr | Ascertain获得了2400万美元新融资，用于扩展其代理式AI平台，以自动化复杂的医疗行政工作流程，包括预授权、转诊和资格验证。",
+"also": [
+{
+"source": "MobiHealthNews",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTdsT2tsaDZvNDBpWHc4SGtYWnk5RnlRbDF4U25vN3dlRmpzVjhQUnM1SHcwXzdVZmJFMG9ITUp3bGxRa3p5Yll0XzdNMDNtdGhNZ3BHMkhsZjFWdG9VV01QMkdVN0VzMUtlYzlyTFVfWExrNnFsMlNDbmdCREx5bnhJb3dmMEVuRTZB?oc=5"
+}
+]
 },
 {
 "title": "Artificial intelligence meets nanomedicine: a new era in cancer treatment and diagnosis.",

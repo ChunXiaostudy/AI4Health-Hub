@@ -466,7 +466,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -692,7 +693,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1740,9 +1742,10 @@
 "rank": 7.17,
 "abstract_days": [
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
-"abstract_err": "page: skipped; pubmed: empty; europepmc: The read operation timed out; openalex: empty"
+"abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },
 {
 "title": "Artificial Intelligence in Challenging Colposcopy: Current Evidence and Future Perspectives.",

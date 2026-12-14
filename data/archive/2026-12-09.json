@@ -572,7 +572,8 @@
 "2026-12-10",
 "2026-12-11",
 "2026-12-12",
-"2026-12-13"
+"2026-12-13",
+"2026-12-14"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2161,7 +2162,13 @@
 "score": 5,
 "reason": "中等规模融资与合作，属一般行业动态档",
 "day": "2026-12-09",
-"rank": 7.31
+"rank": 7.31,
+"also": [
+{
+"source": "rceo.cn",
+"link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wSC1tLXJWdXNhZlA3WDBTby1IY3lCOThYc0JsNVRWSmJyZzRFRlFYOTZRN2pkeTRNYUxDVzZSOA?oc=5"
+}
+]
 },
 {
 "title": "华为携手瑞金医院 病理AI规模化落地",
