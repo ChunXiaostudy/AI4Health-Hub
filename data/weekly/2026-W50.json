@@ -1,0 +1,109 @@
+{
+ "week": "2026-W50",
+ "range": "2026-12-07 ~ 2026-12-13",
+ "partial": false,
+ "generated": "2026-12-14T15:19:13.132439+00:00",
+ "summary": "本周临床预测与决策研究强调外部验证与流程嵌入。cN0甲状腺乳头状癌多中心队列纳入2993例患者，构建可解释模型预测隐匿性颈淋巴结转移，外部AUC为0.907[1]；EEG多任务学习在四个异构数据集联合完成癫痫发作检测与分型，检测平均AUROC为0.909[5]。GARY Score II基于20683例TAVI患者开发并验证，已转化为可嵌入工作流的决策支持应用[14]；RL-HFRx以离线深度强化学习为心衰指南指导药物治疗提供个体化建议[19]。\n\n影像与病理继续推进多模态与泛化评估。KU-VL基于四中心10562例配对超声图像与报告，实现先定位后生成报告并外部验证[2]；脑结构MRI无监督异常检测大规模基准分析了偏倚与跨病灶类型泛化[7]；ISLES'24总结评估多模态影像与临床数据的卒中梗死最终预测[10]。HistoSpatial以组织生态图预测结直肠癌分子表型[16]；全切片病例级多实例学习用于肢端黑色素瘤复发风险分层，外部队列AUC约0.72[18]。伞状综述纳入46篇系统综述评估皮肤癌筛查AI[8]；文本先验会改变多模态大模型对不变超声图像的解读并压制其不确定性表达[12]。\n\n数字健康方面，500例门诊患者随机对照试验中，AI手机应用评估粪便照片并提醒准备不佳者，提升肠道准备质量但腺瘤检出无差异[3]；77621人老龄样本比较两种数字化认知测评与MoCA、MMSE，并在临床诊断子集与外部预注册试验中验证[6]；纳入20项RCT、7786例房颤患者的meta分析显示，移动健康自我管理干预改善房颤相关生活质量，证据确定性中等[13]。\n\n大模型与智能体方面，RaDaR经推理蒸馏与偏好优化训练，在多基准及四个外部数据集验证并开展随机医生辅助试验[4]；隐私保护、模型无关框架从真实电子病历自动计算SLEDAI-2K评分并内外验证[9]；BHD-RAG辅助识别BHD，人机协作对基层呼吸科医生提效、对专家反而降效[11]。RepurposeAgent融合知识图谱结构与LLM机制推理进行药物优先排序[17]；Cell研究以真实世界肿瘤基因组数据度量患者相似性并关联共同治疗结局[20]。\n\n监管方面，FDA AI医疗器械清单更新至1709项，近90天94项获终审决定，放射科65项最多[15]。",
+ "items": [
+  {
+   "title": "cN0甲状腺乳头状癌隐匿性颈淋巴结转移的可解释风险分层决策支持",
+   "link": "https://www.nature.com/articles/s41746-026-03517-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "肾脏超声病灶定位与报告生成的视觉语言框架",
+   "link": "https://www.nature.com/articles/s41746-026-03531-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "BPEasy应用AI评估粪便助力结肠镜准备：RCT",
+   "link": "https://www.nature.com/articles/s41746-026-03552-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "开源推理大模型RaDaR用于罕见病诊断",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+   "source": "PubMed · Nature medicine"
+  },
+  {
+   "title": "多中心EEG多任务学习实现癫痫发作检测与分型",
+   "link": "https://www.nature.com/articles/s41746-026-03515-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "数字化与传统认知评估的大规模对比研究",
+   "link": "https://www.nature.com/articles/s41746-026-03518-0",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "脑结构 MRI 深度无监督异常检测大规模基准",
+   "link": "https://www.nature.com/articles/s41746-026-03516-2",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "皮肤癌筛查流程中的人工智能：伞状综述",
+   "link": "https://www.nature.com/articles/s41746-026-03498-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "隐私保护大模型自动评估狼疮疾病活动度",
+   "link": "https://www.nature.com/articles/s41746-026-03486-5",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "ISLES'24：多模态影像与临床数据的卒中梗死预测",
+   "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004317?dgcid=rss_sd_all",
+   "source": "Medical Image Analysis"
+  },
+  {
+   "title": "RAG多模态大模型鉴别BHD与其他弥漫囊性肺病",
+   "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00640-1/fulltext?rss=yes",
+   "source": "eClinicalMedicine"
+  },
+  {
+   "title": "文本先验改变超声解读并压制不确定性",
+   "link": "https://www.nature.com/articles/s41746-026-03609-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "房颤自我管理移动健康干预：系统综述与meta分析",
+   "link": "https://www.nature.com/articles/s41746-026-03540-2",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "GARY Score II：TAVI术后死亡预测与数字化流程转化",
+   "link": "https://www.nature.com/articles/s41746-026-03504-6",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "FDA更新AI医疗器械清单：90天内新增94项终审决定",
+   "link": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices#20260930",
+   "source": "FDA AI 器械清单"
+  },
+  {
+   "title": "HistoSpatial：结直肠癌组织生态图预测分子表型",
+   "link": "https://www.nature.com/articles/s41746-026-03445-0",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "LLM结合生物医学知识图谱做药物优先排序",
+   "link": "https://www.nature.com/articles/s41746-026-03478-5",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "全切片学习用于肢端黑色素瘤复发风险分层",
+   "link": "https://www.nature.com/articles/s41746-026-03605-2",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "RL-HFRx：基于EHR离线强化学习的心衰用药指导",
+   "link": "https://www.nature.com/articles/s41746-026-03490-9",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "基于肿瘤基因组学习患者相似性助力精准肿瘤",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+   "source": "PubMed · Cell"
+  }
+ ]
+}
