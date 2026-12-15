@@ -427,7 +427,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-13",
-"2026-12-14"
+"2026-12-14",
+"2026-12-16"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1694,7 +1695,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-13",
-"2026-12-14"
+"2026-12-14",
+"2026-12-16"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -3526,7 +3528,13 @@
 "abstract": "[Frontiers in psychology] Risk assessment is a fundamental component of forensic psychiatric practice, informing decisions related to treatment planning, security measures, hospitalization, and legal proceedings. Traditional approaches rely on clinical interviews, historical information, and structured professional judgment instruments. However, their application may be affected by inter-rater variability, cognitive biases, and limitations in integrating complex information from multiple sources. Recent advances in artificial intelligence (AI) and machine learning have introduced new possibilities for forensic psychiatric risk assessment. These technologies can integrate multidimensional information, including electronic health records, sociodemographic characteristics, clinical variables, forensic histories, and behavioral indicators, potentially identifying patterns that may be difficult to recognize through conventional approaches. Nevertheless, their application raises substantial methodological, ethical, and legal concerns, particularly regarding algorithmic bias, explainability, data protection, accountability, and human oversight. This narrative review critically examines the potential applications of AI in forensic psychiatric risk assessment, with particular attention to the available evidence, methodological limitations, and ethical and legal implications. Although AI-based approaches show promise as decision-support tools, evidence supporting their clinical effectiveness, generalizability, and implementation in forensic psychiatric settings remains limited. Consequently, their use as autonomous decision-making systems cannot currently be justified. Future developments should prioritize transparent, explainable, auditable, and externally validated systems that support professional judgment while respecting fundamental rights and ethical principles.",
 "day": "2026-12-11",
 "rank": 5.91,
-"zh_abstract": "［Frontiers in psychology］风险评估是法医精神病学实践的基本组成部分，为治疗计划、安全措施、住院和法律程序相关决策提供依据。传统方法依赖临床访谈、历史信息和结构化专业判断工具。然而，其应用可能受到评定者间变异、认知偏差以及整合多来源复杂信息方面局限的影响。人工智能（AI）和机器学习的最新进展为法医精神病学风险评估带来了新的可能性。这些技术能够整合多维信息，包括电子健康记录、社会人口学特征、临床变量、法医史和行为指标，可能识别通过传统方法难以识别的模式。尽管如此，其应用引发了重大的方法学、伦理和法律关切，尤其是在算法偏倚、可解释性、数据保护、问责制和人类监督方面。本叙述性综述批判性地考察 AI 在法医精神病学风险评估中的潜在应用，特别关注现有证据、方法学局限以及伦理和法律影响。尽管基于 AI 的方法作为决策支持工具显示出前景，但支持其临床有效性、泛化性以及在法医精神病学环境中实施的证据仍有限。因此，目前无法证明将其用作自主决策系统是合理的。未来发展应优先考虑透明、可解释、可审计且经外部验证的系统，这些系统支持专业判断，同时尊重基本权利和伦理原则。"
+"zh_abstract": "［Frontiers in psychology］风险评估是法医精神病学实践的基本组成部分，为治疗计划、安全措施、住院和法律程序相关决策提供依据。传统方法依赖临床访谈、历史信息和结构化专业判断工具。然而，其应用可能受到评定者间变异、认知偏差以及整合多来源复杂信息方面局限的影响。人工智能（AI）和机器学习的最新进展为法医精神病学风险评估带来了新的可能性。这些技术能够整合多维信息，包括电子健康记录、社会人口学特征、临床变量、法医史和行为指标，可能识别通过传统方法难以识别的模式。尽管如此，其应用引发了重大的方法学、伦理和法律关切，尤其是在算法偏倚、可解释性、数据保护、问责制和人类监督方面。本叙述性综述批判性地考察 AI 在法医精神病学风险评估中的潜在应用，特别关注现有证据、方法学局限以及伦理和法律影响。尽管基于 AI 的方法作为决策支持工具显示出前景，但支持其临床有效性、泛化性以及在法医精神病学环境中实施的证据仍有限。因此，目前无法证明将其用作自主决策系统是合理的。未来发展应优先考虑透明、可解释、可审计且经外部验证的系统，这些系统支持专业判断，同时尊重基本权利和伦理原则。",
+"also": [
+{
+"source": "PubMed · Toxicology and applied pharmacology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43186830/"
+}
+]
 },
 {
 "title": "Labcorp taps ChatGPT for lab results, testing services with OpenAI team up",

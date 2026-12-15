@@ -2142,7 +2142,13 @@
 "abstract": "[Frontiers in oncology] Colorectal cancer (CRC) is a leading cause of cancer-related death worldwide, and early detection remains the most effective strategy for reducing its incidence and mortality. Traditional screening modalities are limited by suboptimal adherence, invasiveness, and inequitable access. The rapid evolution of artificial intelligence (AI) has opened new avenues for non-invasive CRC screening, encompassing blood-based liquid biopsy, multi-omic stool analysis, breath volatilomics, tongue-image analytics, and radiomic interpretation of medical imaging. A growing number of AI-driven models have shown promising diagnostic performance for CRC and its precursor lesions; selected studies have reported area-under-the-curve values above 0.95, although performance varies substantially according to modality, population, lesion stage, and validation design. Nevertheless, the clinical value of AI-assisted screening remains the subject of considerable debate. Discordant findings on adenoma detection rates, increased detection of non-neoplastic polyps, performance variability across anatomical sites and population subgroups, and concerns regarding model generalizability and equity continue to challenge widespread translation. This mini-review summarizes recent advances in AI-enabled non-invasive CRC screening, critically examines current controversies, identifies key research gaps, and discusses promising future directions, including multi-modal data integration, explainable AI, lifecycle disease management, and equitable global deployment.",
 "day": "2026-12-10",
 "rank": 7.78,
-"zh_abstract": "[Frontiers in oncology] 结直肠癌（CRC）是全球癌症相关死亡的主要原因之一，早期检测仍是降低其发病率和死亡率的最有效策略。传统筛查方式受限于依从性欠佳、侵入性和可及性不公平。人工智能（AI）的快速发展为无创 CRC 筛查开辟了新途径，包括基于血液的液体活检、多组学粪便分析、呼气挥发物组学、舌象图像分析以及医学影像的放射组学解读。越来越多的 AI 驱动模型对 CRC 及其癌前病变显示出有前景的诊断性能；部分研究报告曲线下面积值高于 0.95，尽管性能因模态、人群、病变阶段和验证设计而差异很大。然而，AI 辅助筛查的临床价值仍是相当大争议的主题。腺瘤检出率结果不一致、非肿瘤性息肉检出增加、不同解剖部位和人群亚组间的性能差异，以及对模型可推广性和公平性的担忧，继续挑战其广泛转化。本小型综述总结了 AI 赋能的无创 CRC 筛查的最新进展，批判性审查当前争议，识别关键研究空白，并讨论有前景的未来方向，包括多模态数据整合、可解释 AI、生命周期疾病管理和公平的全球部署。"
+"zh_abstract": "[Frontiers in oncology] 结直肠癌（CRC）是全球癌症相关死亡的主要原因之一，早期检测仍是降低其发病率和死亡率的最有效策略。传统筛查方式受限于依从性欠佳、侵入性和可及性不公平。人工智能（AI）的快速发展为无创 CRC 筛查开辟了新途径，包括基于血液的液体活检、多组学粪便分析、呼气挥发物组学、舌象图像分析以及医学影像的放射组学解读。越来越多的 AI 驱动模型对 CRC 及其癌前病变显示出有前景的诊断性能；部分研究报告曲线下面积值高于 0.95，尽管性能因模态、人群、病变阶段和验证设计而差异很大。然而，AI 辅助筛查的临床价值仍是相当大争议的主题。腺瘤检出率结果不一致、非肿瘤性息肉检出增加、不同解剖部位和人群亚组间的性能差异，以及对模型可推广性和公平性的担忧，继续挑战其广泛转化。本小型综述总结了 AI 赋能的无创 CRC 筛查的最新进展，批判性审查当前争议，识别关键研究空白，并讨论有前景的未来方向，包括多模态数据整合、可解释 AI、生命周期疾病管理和公平的全球部署。",
+"also": [
+{
+"source": "PubMed · Orvosi hetilap",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43184537/"
+}
+]
 },
 {
 "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",

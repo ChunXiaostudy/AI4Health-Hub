@@ -3570,7 +3570,13 @@
 "abstract": "Medical image segmentation remains challenging due to class imbalance and ambiguous boundaries, which hinder region extraction. Dice-based losses address these issues by measuring the overlap between predictions and ground truth. However, Tversky Loss requires manually tuned weights for false positives and false negatives, making its performance dependent on datasets and model architectures. This dependency can reduce generalizability and reproducibility. We propose an adaptive Tversky Loss that dynamically determines these weights from the Dice coefficient, eliminating manual hyperparameter tuning and reducing dataset- and model-dependent bias. We further introduce a multi-scale boundary-adaptive mechanism that incorporates boundary information to encourage progressive learning from coarse regions to fine boundary details. Experiments on medical image datasets and segmentation models show that our method outperforms conventional Dice-based losses and Tversky Loss overall, while maintaining stable performance across datasets and architectures. These results demonstrate its potential as a bias-reduced, generalizable, and trustworthy loss function for medical image segmentation.",
 "day": "2026-12-01",
 "rank": 6.81,
-"zh_abstract": "由于类别不平衡和边界模糊，医学图像分割仍然具有挑战性，这些问题阻碍区域提取。基于 Dice 的损失通过度量预测与真值之间的重叠来应对这些问题。然而，Tversky Loss 需要手动调整假阳性和假阴性的权重，使其性能依赖于数据集和模型架构。这种依赖性可能降低泛化性和可重复性。我们提出一种自适应 Tversky Loss，它从 Dice 系数动态确定这些权重，消除手动超参数调优，并减少对数据集和模型的依赖偏差。我们进一步引入多尺度边界自适应机制，该机制纳入边界信息，以鼓励从粗略区域到精细边界细节的渐进学习。在医学图像数据集和分割模型上的实验表明，我们的方法总体上优于传统基于 Dice 的损失和 Tversky Loss，同时在跨数据集和架构时保持稳定性能。这些结果表明其作为医学图像分割中偏差减少、可泛化且可信的损失函数的潜力。"
+"zh_abstract": "由于类别不平衡和边界模糊，医学图像分割仍然具有挑战性，这些问题阻碍区域提取。基于 Dice 的损失通过度量预测与真值之间的重叠来应对这些问题。然而，Tversky Loss 需要手动调整假阳性和假阴性的权重，使其性能依赖于数据集和模型架构。这种依赖性可能降低泛化性和可重复性。我们提出一种自适应 Tversky Loss，它从 Dice 系数动态确定这些权重，消除手动超参数调优，并减少对数据集和模型的依赖偏差。我们进一步引入多尺度边界自适应机制，该机制纳入边界信息，以鼓励从粗略区域到精细边界细节的渐进学习。在医学图像数据集和分割模型上的实验表明，我们的方法总体上优于传统基于 Dice 的损失和 Tversky Loss，同时在跨数据集和架构时保持稳定性能。这些结果表明其作为医学图像分割中偏差减少、可泛化且可信的损失函数的潜力。",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2612.22310"
+}
+]
 },
 {
 "title": "CMED: Adaptive Fusion of Geometric and Learned Depth for Instrument-Scaled Endoscopy",
