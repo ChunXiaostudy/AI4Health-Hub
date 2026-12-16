@@ -2923,7 +2923,13 @@
 "abstract": "[Facial plastic surgery & aesthetic medicine] Rhinoplasty requires individualized decisions that balance nasal appearance, airway function, structural support, and patient expectations. This narrative review examines artificial intelligence (AI) applications across the data modalities encountered in rhinoplasty care, emphasizing their potential roles in assessment, counseling, surgical planning, and outcome evaluation. Relevant modalities include clinical text, structured clinical data, facial photographs, anatomical imaging and three-dimensional surface geometry, and specialized measurements of surgical technique, nasal function, and visual perception. Clinical applications include patient counseling, organization of clinical records, risk and outcome prediction, quantitative nasal assessment, visualization of proposed changes, and postoperative evaluation. Multimodal and agentic systems may integrate these sources and tasks. Limitations include measurement errors, uncertain prediction of surgical outcomes, and limited evidence of improved clinical decisions or patient outcomes. Matching clinical questions to available data provides a practical framework for AI research and application in rhinoplasty. Standardized acquisition, secure linkage of longitudinal records, and independent validation are needed to support reproducible assessment and outcomes research. Surgeon oversight remains essential, with clinical value judged by functional and aesthetic outcomes and alignment with patient goals.",
 "day": "2026-11-24",
 "rank": 7.31,
-"zh_abstract": "［Facial Plastic Surgery & Aesthetic Medicine］鼻整形术需要个体化决策，以平衡鼻部外观、气道功能、结构支撑和患者期望。本叙述性综述考察人工智能（AI）在鼻整形诊疗中所涉及的各数据模态中的应用，强调其在评估、咨询、手术规划和结局评价中的潜在作用。相关模态包括临床文本、结构化临床数据、面部照片、解剖成像和三维表面几何，以及手术技术、鼻功能和视觉感知的专门测量。临床应用包括患者咨询、临床记录整理、风险和结局预测、定量鼻部评估、拟议变化可视化以及术后评估。多模态和智能体系统可整合这些数据来源和任务。局限性包括测量误差、手术结局预测的不确定性，以及改善临床决策或患者结局的证据有限。将临床问题与可用数据相匹配，为鼻整形中的人工智能研究和应用提供了实用框架。需要标准化采集、纵向记录的安全链接和独立验证，以支持可重复的评估和结局研究。外科医生监督仍然至关重要，临床价值应由功能与美学结局以及与患者目标的一致性来评判。"
+"zh_abstract": "［Facial Plastic Surgery & Aesthetic Medicine］鼻整形术需要个体化决策，以平衡鼻部外观、气道功能、结构支撑和患者期望。本叙述性综述考察人工智能（AI）在鼻整形诊疗中所涉及的各数据模态中的应用，强调其在评估、咨询、手术规划和结局评价中的潜在作用。相关模态包括临床文本、结构化临床数据、面部照片、解剖成像和三维表面几何，以及手术技术、鼻功能和视觉感知的专门测量。临床应用包括患者咨询、临床记录整理、风险和结局预测、定量鼻部评估、拟议变化可视化以及术后评估。多模态和智能体系统可整合这些数据来源和任务。局限性包括测量误差、手术结局预测的不确定性，以及改善临床决策或患者结局的证据有限。将临床问题与可用数据相匹配，为鼻整形中的人工智能研究和应用提供了实用框架。需要标准化采集、纵向记录的安全链接和独立验证，以支持可重复的评估和结局研究。外科医生监督仍然至关重要，临床价值应由功能与美学结局以及与患者目标的一致性来评判。",
+"also": [
+{
+"source": "PubMed · Facial plastic surgery : FPS",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43192823/"
+}
+]
 },
 {
 "title": "From Hallucinations to Uncertainty: The Next Challenge for Clinical AI.",
