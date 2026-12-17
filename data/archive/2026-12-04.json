@@ -478,6 +478,10 @@
 {
 "source": "Hugging Face",
 "link": "https://huggingface.co/google/medgemma-2-E4B-it"
+},
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/geoffsym/google_medgemma-2-26B-A4B-it-basalt"
 }
 ],
 "keep": true,
@@ -1636,7 +1640,13 @@
 "abstract": "Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artificial intelligence (AI)-assisted decision support for patient-level colonoscopy interpretation compared with single-agent and multi-agent configurations in a retrospective two-centre setting. Methods: We retrospectively reviewed patients who underwent colonoscopy with a paired pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dual-RAG decision-support framework combining intra-patient visual retrieval with external knowledge retrieval was compared with single-agent and multi-agent configurations across five multimodal large language models (GPT-5.2, Claude Sonnet 4.6, Gemini 3.1 Pro Preview, Qwen3.5-Plus, and Doubao-Seed-1.8) under identical decoding and evaluation settings. The primary parameters were entity recall and entity F1 against pathology-report reference standards and the expert-rated overall recommendation score (M6); secondary parameters included precision, inter-rater reliability, and token consumption per case. Results were reported as mean+/-SD, with inter-rater reliability assessed using ICC(2,1) and Pearson correlations. Results: Compared with single-agent and multi-agent configurations, Dual-RAG achieved higher objective agreement (entity recall 0.590+/-0.076 vs 0.196+/-0.049 and 0.185+/-0.045; entity F1 0.578+/-0.047 vs 0.179+/-0.034 and 0.264+/-0.050) and higher expert-rated overall recommendation (M6 5.25+/-1.82 vs 3.35+/-1.54 and 4.23+/-1.62; inter-rater ICC(2,1) 0.846; pairwise Pearson r 0.886-0.933), while consuming fewer tokens per case. Trends were consistent across base models and centres. Conclusion: In this retrospective two-centre evaluation, combining multi-agent task decomposition with intra-patient visual retrieval and external knowledge retrieval improved patient-level colonoscopy decision-support quality across five multimodal large language models.",
 "day": "2026-12-04",
 "rank": 8.64,
-"zh_abstract": "【目的】患者层面的结肠镜检查判读需要整合许多内镜图像、病理导向证据和治疗支持考虑，但长图像集具有异质性且难以进行可靠grounding。本研究旨在确定在回顾性两中心设置中，与单智能体和多智能体配置相比，结合患者内视觉检索的多智能体任务分解是否能改善AI辅助的患者层面结肠镜判读决策支持。【方法】我们回顾性审查了2023年1月至2024年12月期间在中国科学技术大学附属第一医院（USTC；安徽省立医院）和一所安徽医科大学附属医院接受结肠镜检查并有配对病理报告的患者。客观队列包括641名患者，一个由200例（每中心100例）组成的盲法子集由三名胃肠病学家独立评分。在相同解码和评估设置下，将一种结合患者内视觉检索与外部知识检索的多智能体Dual-RAG决策支持框架，与单智能体和多智能体配置在五种多模态大语言模型（GPT-5.2、Claude Sonnet 4.6、Gemini 3.1 Pro Preview、Qwen3.5-Plus和Doubao-Seed-1.8）上进行比较。主要参数为相对于病理报告参考标准的实体召回率和实体F1，以及专家评定的总体推荐评分（M6）；次要参数包括精确率、评分者间信度和每例token消耗。结果以均值±标准差报告，评分者间信度采用ICC(2,1)和Pearson相关性评估。【结果】与单智能体和多智能体配置相比，Dual-RAG实现了更高的客观一致性（实体召回率0.590±0.076 vs 0.196±0.049和0.185±0.045；实体F1 0.578±0.047 vs 0.179±0.034和0.264±0.050）和更高的专家评定总体推荐（M6 5.25±1.82 vs 3.35±1.54和4.23±1.62；评分者间ICC(2,1) 0.846；两两Pearson r 0.886-0.933），同时每例消耗更少token。趋势在基础模型和各中心间一致。【结论】在这项回顾性两中心评估中，在多模态大语言模型中将多智能体任务分解与患者内视觉检索和外部知识检索相结合，改善了患者层面结肠镜决策支持质量。"
+"zh_abstract": "【目的】患者层面的结肠镜检查判读需要整合许多内镜图像、病理导向证据和治疗支持考虑，但长图像集具有异质性且难以进行可靠grounding。本研究旨在确定在回顾性两中心设置中，与单智能体和多智能体配置相比，结合患者内视觉检索的多智能体任务分解是否能改善AI辅助的患者层面结肠镜判读决策支持。【方法】我们回顾性审查了2023年1月至2024年12月期间在中国科学技术大学附属第一医院（USTC；安徽省立医院）和一所安徽医科大学附属医院接受结肠镜检查并有配对病理报告的患者。客观队列包括641名患者，一个由200例（每中心100例）组成的盲法子集由三名胃肠病学家独立评分。在相同解码和评估设置下，将一种结合患者内视觉检索与外部知识检索的多智能体Dual-RAG决策支持框架，与单智能体和多智能体配置在五种多模态大语言模型（GPT-5.2、Claude Sonnet 4.6、Gemini 3.1 Pro Preview、Qwen3.5-Plus和Doubao-Seed-1.8）上进行比较。主要参数为相对于病理报告参考标准的实体召回率和实体F1，以及专家评定的总体推荐评分（M6）；次要参数包括精确率、评分者间信度和每例token消耗。结果以均值±标准差报告，评分者间信度采用ICC(2,1)和Pearson相关性评估。【结果】与单智能体和多智能体配置相比，Dual-RAG实现了更高的客观一致性（实体召回率0.590±0.076 vs 0.196±0.049和0.185±0.045；实体F1 0.578±0.047 vs 0.179±0.034和0.264±0.050）和更高的专家评定总体推荐（M6 5.25±1.82 vs 3.35±1.54和4.23±1.62；评分者间ICC(2,1) 0.846；两两Pearson r 0.886-0.933），同时每例消耗更少token。趋势在基础模型和各中心间一致。【结论】在这项回顾性两中心评估中，在多模态大语言模型中将多智能体任务分解与患者内视觉检索和外部知识检索相结合，改善了患者层面结肠镜决策支持质量。",
+"also": [
+{
+"source": "medRxiv",
+"link": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370449v1?rss=1"
+}
+]
 },
 {
 "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
@@ -5515,7 +5525,13 @@
 "abstract": "[Newly registered clinical trial, no results yet; sponsor: Changhai Hospital; conditions: Pancreatic Cancer, Pancreatic Diseases, Pancreatitis, Pancreatic Cystic Neoplasms, Healthy Controls; type: OBSERVATIONAL; enrollment: 1000; status: ACTIVE_NOT_RECRUITING] This is a multicenter, retrospective study. The study aims to develop and validate the performance of an AI-powered early prediction model for pancreatic cancer using retrospective multicenter data. Using prediagnostic (3-36 months before clinical diagnosis) non-contrast and portal-venous phase contrast-enhanced imaging data from patients with pancreatic cancer (case group) and matched controls (individuals with normal pancreas or non-cancerous pancreatic diseases), a deep learning-based early prediction model for pancreatic cancer will be developed and validated across multicenter data, with pathological diagnosis as the gold standard. Sensitivity, specificity, and area under the receiver operating characteristic curve (AUC) will be calculated to evaluate the predictive accuracy and generalizability of the model. The anticipated sample size is at least 1000 cases.",
 "day": "2026-12-04",
 "rank": 7.31,
-"zh_abstract": "[新注册临床试验，尚无结果；申办方：长海医院；疾病：胰腺癌、胰腺疾病、胰腺炎、胰腺囊性肿瘤、健康对照；类型：观察性；入组人数：1000；状态：ACTIVE_NOT_RECRUITING（进行中，未招募）] 这是一项多中心回顾性研究。该研究旨在利用回顾性多中心数据，开发并验证AI驱动的胰腺癌早期预测模型的性能。利用胰腺癌患者（病例组）和匹配对照（胰腺正常或非癌性胰腺疾病个体）的诊断前（临床诊断前3-36个月）平扫及门静脉期增强影像数据，将开发基于深度学习的胰腺癌早期预测模型，并在多中心数据中进行验证，以病理诊断为金标准。将计算灵敏度、特异度和受试者工作特征曲线下面积（AUC），以评估模型的预测准确性和可推广性。预计样本量至少为1000例。"
+"zh_abstract": "[新注册临床试验，尚无结果；申办方：长海医院；疾病：胰腺癌、胰腺疾病、胰腺炎、胰腺囊性肿瘤、健康对照；类型：观察性；入组人数：1000；状态：ACTIVE_NOT_RECRUITING（进行中，未招募）] 这是一项多中心回顾性研究。该研究旨在利用回顾性多中心数据，开发并验证AI驱动的胰腺癌早期预测模型的性能。利用胰腺癌患者（病例组）和匹配对照（胰腺正常或非癌性胰腺疾病个体）的诊断前（临床诊断前3-36个月）平扫及门静脉期增强影像数据，将开发基于深度学习的胰腺癌早期预测模型，并在多中心数据中进行验证，以病理诊断为金标准。将计算灵敏度、特异度和受试者工作特征曲线下面积（AUC），以评估模型的预测准确性和可推广性。预计样本量至少为1000例。",
+"also": [
+{
+"source": "ClinicalTrials.gov",
+"link": "https://clinicaltrials.gov/study/NCT07998484"
+}
+]
 },
 {
 "title": "Early Dysphagia Detection in Parkinson's Disease Via Acoustic Voice Analysis and Deep Learning",
