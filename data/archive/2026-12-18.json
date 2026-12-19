@@ -2697,7 +2697,13 @@
 "score": 3,
 "reason": "标题式机构合作新闻，缺乏部署规模与效果信息，属增量档",
 "day": "2026-12-18",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "DIGITIMES",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRjJKdHdxcnBmMDVXaXQ5TGlJbVNQQmVyTXRFSXlpaHhrdUxERXdkTlBkcmFRWl80N1MxT2JEb2F4OGNERlhQcjhhUnUzV3B4cHEtLTVUa0JNU3E3eEZIVzBkdW5BbUlYR1pDNFBQS200d0FpS21GTnhMc0FKb2tpa1c4LXg2YVpvUW8tMWhCdFY1QS1rWm9NOTRiTQ?oc=5"
+}
+]
 },
 {
 "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
