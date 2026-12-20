@@ -1116,7 +1116,13 @@
 "score": 5,
 "reason": "行业融资动态，金额低于1亿美元未达大额档，属值得一看档",
 "day": "2026-12-18",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "MobiHealthNews",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWlqVURaV0dDdU9sUlVWRmUzcDE4aFRSckJfUF91ZmhZMjhrT0tCbXVTUzRndmY3cEFDWnlsV1Q3Z3RpMTJBRng3c2xEOGNDUnZseFBNV1VkQlhtUEJVS0JCZlpnSnFZMFBybkhJNEhxTXRGMVBPVHUtUFlzVEljMHNaWUF5TkJjX0laWEpB?oc=5"
+}
+]
 },
 {
 "title": "Surgeons' evaluation of artificial intelligence-generated patient education materials for inguinal hernia: a blinded comparative survey.",
