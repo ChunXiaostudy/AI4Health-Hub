@@ -469,7 +469,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -541,7 +542,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1071,7 +1073,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1136,7 +1139,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -3108,7 +3112,13 @@
 "score": 3,
 "reason": "观点评论，无数据支撑，但涉及消费者自用AI影像解读的安全议题",
 "day": "2026-12-19",
-"rank": 6.31
+"rank": 6.31,
+"also": [
+{
+"source": "STAT",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV050UXJ0SGJWMUh0VXg4dTRCem4xZ1JjeG0zRUFucGV3bUtNT2E2MWlPQVJWV2JxWVU1QkN6Rnp6WXY1QktVd3hTb013U2E2SnBvek0xNXZWWGxsYUNQVVdZdE8yV3JlcEVsQmdUbm1LVTlOakZqUDlhb0Q1WFp3M2dmSER0LWlpX3d0VllEeHF6ZGJqV0lyTjFFTUZ5M1EzTUFn?oc=5"
+}
+]
 },
 {
 "title": "破解基层“建不起用不起”难题，四川打造医疗AI“应用超市”",

@@ -6377,7 +6377,13 @@
 "score": 3,
 "reason": "标题式宣传报道，无对照数据或方法细节，属增量信息",
 "day": "2026-12-16",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "36氪",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbDRpc3RRTHN3UVQzTVpYX3U0VVNTNHdWSUUzTFJJR0xxVGxiNTRCeElKSy1LTEdXbjVnYVZaX1RqMnF5Z01FRmlmY3J5Zw?oc=5"
+}
+]
 },
 {
 "title": "微软医疗AI 语音模型交出惊艳成绩单：成本暴降83%、术语准度飙升20% - 产业链",

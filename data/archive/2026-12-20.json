@@ -933,7 +933,13 @@
 "abstract": "[Alzheimer's & dementia : the journal of the Alzheimer's Association] Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by motor and non-motor impairments, for which current therapies fail to halt disease progression. The Parkinson's Progression Markers Initiative (PPMI), a global collaborative effort aimed at generating and sharing resources critical for advance PD research, provides a uniquely comprehensive, multi-scale dataset enabling systematic interrogation of nonlinear molecular and clinical relationships in PD. Integrating multi-omics data with artificial intelligence (AI), systems biology, and graph-based deep learning offers a powerful framework to decode PD pathogenesis and accelerate disease-modifying therapeutic discovery. We developed an AI-driven joint-embedding framework in which GNNs were used to preprocess and structurally refine transcriptomic data, followed by feature extraction with a transcriptomic foundation model and integration with ViT-based autoencoder representations of imaging data. This multimodal latent space revealed previously unrecognized gene-level molecular modifiers and PD networks. Candidate compounds targeting these newly identified nodes were prioritized and validated using engineered cell and mice models. Drug-induced and transgenic paradigms were evaluated for therapeutic efficacy, pharmacokinetics, and toxicity. Our integrative analysis identified PD-associated genetic features and pathogenic signatures, with α-synuclein aggregation selected for mechanistic validation. Drug repurposing analysis identified hydroxychloroquine (HCQ) as a candidate capable of reversing disease-associated molecular features. In live-cell and biochemical assays, HCQ significantly enhanced α-synuclein clearance. HCQ treatment in MPTP-induced and Thy1-SNCA transgenic mice models alleviated motor and cognitive deficits, reduced α-synuclein levels, and improved neuronal viability. Biosafety assessments displayed no significant toxicity or histopathological abnormalities. This study establishes a scalable and rigorously validated AI-driven multi-omics framework for therapeutic discovery in PD. Targeting AI-identified pathogenic networks provides a promising strategy to modulate α-synuclein pathology and achieve functional neuroprotection, highlighting a translational pathway toward disease-modifying treatments.",
 "day": "2026-12-20",
 "rank": 7.31,
-"zh_abstract": "[Alzheimer's & dementia : the journal of the Alzheimer's Association] 帕金森病（PD）是一种进行性神经退行性疾病，以运动和非运动障碍为特征，目前治疗无法阻止疾病进展。帕金森病进展标志物倡议（PPMI）是一项全球合作项目，旨在生成和共享推进PD研究的关键资源，提供独特全面的多尺度数据集，使系统探究PD中非线性分子和临床关系成为可能。将多组学数据与人工智能（AI）、系统生物学和基于图的深度学习整合，为解读PD发病机制和加速疾病修饰治疗发现提供了强大框架。我们开发了一个AI驱动的联合嵌入框架，其中使用GNN对转录组数据进行预处理和结构优化，随后使用转录组基础模型进行特征提取，并与基于ViT的自编码器成像数据表示进行整合。该多模态潜在空间揭示了先前未认识的基因水平分子修饰因子和PD网络。针对这些新识别节点的候选化合物被优先考虑，并使用工程化细胞和小鼠模型进行验证。评估药物诱导和转基因范式的治疗疗效、药代动力学和毒性。我们的整合分析识别了PD相关遗传特征和致病特征，并选择α-突触核蛋白聚集进行机制验证。药物重定位分析确定羟氯喹（HCQ）为能够逆转疾病相关分子特征的候选药物。在活细胞和生化检测中，HCQ显著增强α-突触核蛋白清除。在MPTP诱导和Thy1-SNCA转基因小鼠模型中，HCQ治疗减轻了运动和认知缺陷，降低了α-突触核蛋白水平，并改善了神经元活力。生物安全性评估显示无显著毒性或组织病理学异常。本研究建立了一个可扩展且经过严格验证的AI驱动多组学框架，用于PD治疗发现。靶向AI识别的致病网络提供了一种有前景的策略，可调控α-突触核蛋白病理并实现功能性神经保护，突出了一条通往疾病修饰治疗的转化路径。"
+"zh_abstract": "[Alzheimer's & dementia : the journal of the Alzheimer's Association] 帕金森病（PD）是一种进行性神经退行性疾病，以运动和非运动障碍为特征，目前治疗无法阻止疾病进展。帕金森病进展标志物倡议（PPMI）是一项全球合作项目，旨在生成和共享推进PD研究的关键资源，提供独特全面的多尺度数据集，使系统探究PD中非线性分子和临床关系成为可能。将多组学数据与人工智能（AI）、系统生物学和基于图的深度学习整合，为解读PD发病机制和加速疾病修饰治疗发现提供了强大框架。我们开发了一个AI驱动的联合嵌入框架，其中使用GNN对转录组数据进行预处理和结构优化，随后使用转录组基础模型进行特征提取，并与基于ViT的自编码器成像数据表示进行整合。该多模态潜在空间揭示了先前未认识的基因水平分子修饰因子和PD网络。针对这些新识别节点的候选化合物被优先考虑，并使用工程化细胞和小鼠模型进行验证。评估药物诱导和转基因范式的治疗疗效、药代动力学和毒性。我们的整合分析识别了PD相关遗传特征和致病特征，并选择α-突触核蛋白聚集进行机制验证。药物重定位分析确定羟氯喹（HCQ）为能够逆转疾病相关分子特征的候选药物。在活细胞和生化检测中，HCQ显著增强α-突触核蛋白清除。在MPTP诱导和Thy1-SNCA转基因小鼠模型中，HCQ治疗减轻了运动和认知缺陷，降低了α-突触核蛋白水平，并改善了神经元活力。生物安全性评估显示无显著毒性或组织病理学异常。本研究建立了一个可扩展且经过严格验证的AI驱动多组学框架，用于PD治疗发现。靶向AI识别的致病网络提供了一种有前景的策略，可调控α-突触核蛋白病理并实现功能性神经保护，突出了一条通往疾病修饰治疗的转化路径。",
+"also": [
+{
+"source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43212904/"
+}
+]
 },
 {
 "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
@@ -958,6 +964,10 @@
 {
 "source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43212431/"
+},
+{
+"source": "PubMed · Alzheimer's & dementia : the journal of the Alzheimer's Association",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43216192/"
 }
 ],
 "keep": true,
@@ -1180,6 +1190,12 @@
 "score": 3,
 "reason": "仅标题的行业报告报道，无具体数据，信息量低",
 "day": "2026-12-20",
-"rank": 5.14
+"rank": 5.14,
+"also": [
+{
+"source": "AgeClub",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84akE3VVg4eWJ1WGZ6LVJyM3BweVpieDFvLTFXZElTeWVfT0t4ekRYTW5hYmpnYlFaNjUyRnV3NWFaZ3hTZFFZblgzV2U5S3I4bGVidHU3SQ?oc=5"
+}
+]
 }
 ]
