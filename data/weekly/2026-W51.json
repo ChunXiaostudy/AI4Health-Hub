@@ -1,0 +1,109 @@
+{
+ "week": "2026-W51",
+ "range": "2026-12-14 ~ 2026-12-20",
+ "partial": false,
+ "generated": "2026-12-21T06:56:37.770857+00:00",
+ "summary": "本周监管与落地层面的进展集中在审批、验证方法与代表性三方面。FDA首次批准用于多种癌症筛查的Grail Galleri血液检测[1]。但落地证据仍不均衡：挪威一家医院用5周前瞻评估商用环境AI记录助手，28名医生生成578份草稿，355份评估表中有11.8%报告至少一处重大错误[10]；范围综述梳理25项实证研究与2份国家指南，评估环境AI记录在外科知情同意、记录完整性、公平与隐私等方面的证据并提出治理建议[17]。方法学上，92位国际专家经多阶段德尔菲法梳理手术视频AI验证中的问题[8]；对四个临床领域五款AI分诊与排除工具的跨领域比较，区分了安全减少与假阴性减少，并提出以患病率为锚、配对报告安全性的报告标准[12]。试验代表性方面，107项AI/ML试验与516项常规试验的种族与族裔代表性比较显示，黑人参与者比例比中位数1.41对1.01，白人均被高估，西语裔与亚裔均被低估[20]。\n\n影像与病理方向的论文覆盖从诊断到流程效率的多个环节。npj Digital Medicine发表的AI框架整合CBCT与口扫分割、自动配准与风险计算，随机对照试验中规划时间由45分钟降至23秒[2]。多模态广角影像深度学习系统覆盖正常眼底与15种玻璃体视网膜疾病并给出转诊建议[5]；CXR-Frailty模型用常规胸片评估多维衰弱，并在独立队列与MIMIC-IV中验证[6]。外部验证的系统综述纳入131项研究、89,247例患者与21种癌症，影像AI合并AUC为0.846、敏感度0.769[9]。六家机构以开源自托管PACS-AI平台部署影像AI，单中心9个血管造影模型覆盖2743项检查，93.5%输出完整，但患者结局尚未确立[4]。BRIEF则结合Q学习连接搜索与Transformer融合四种fMRI表征，用于精神分裂症与自闭症分类[13]。\n\n数字健康与临床决策方面，泛疾病行为时钟图谱基于92326名UK Biobank参与者加速度计数据构建模型，映射24小时活动节律与370种疾病风险[3]。美国医保理赔数据30849例的观察研究显示，AI数字交付保守治疗者12个月阿片起始率低于面对面物理治疗[7]。倾向评分匹配评估中，ENTenna组710人3个月复诊低于标准专科护理[11]；腕戴惊厥检测采用日夜双策略降低误报[15]。系统综述与meta分析纳入34项研究，体感游戏与沉浸式VR运动对体重、BMI等有小幅改善，但仅优于不加运动[18]。大语言模型试验匹配的系统综述纳入67项研究[16]；实时语音虚拟病人的195人随机研究显示较非自适应版本提高四周后mini-OSCE成绩[14]；肝硬化合并房颤患者的XGBoost抗凝决策模型则在独立三级医院队列完成外部验证[19]。",
+ "items": [
+  {
+   "title": "FDA首次批准Grail多癌种筛查血液检测",
+   "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+   "source": "STAT News"
+  },
+  {
+   "title": "AI驱动阻生牙拔除手术规划与导板设计框架",
+   "link": "https://www.nature.com/articles/s41746-026-03557-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "泛疾病行为时钟图谱：用于通用风险分层",
+   "link": "https://www.nature.com/articles/s41746-026-03630-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "开放PACS-AI平台六机构影像AI部署经验",
+   "link": "https://www.nature.com/articles/s41746-026-03577-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多模态广角影像深度学习诊断15种玻璃体视网膜疾病",
+   "link": "https://www.nature.com/articles/s41746-026-03699-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "基于深度学习用胸片做衰弱筛查并多队列验证",
+   "link": "https://www.nature.com/articles/s41746-026-03567-5",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "肌肉骨骼护理数字化交付与后续阿片暴露的观察研究",
+   "link": "https://www.nature.com/articles/s41746-026-03606-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "现行验证做法损害手术 AI 发展",
+   "link": "https://www.nature.com/articles/s41551-026-01841-1",
+   "source": "Nature Biomedical Engineering"
+  },
+  {
+   "title": "影像AI检测淋巴结转移的外部验证系统综述与定量合成",
+   "link": "https://www.nature.com/articles/s41746-026-03645-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "挪威门诊部署环境AI记录助手：临床医生报告的重大错误",
+   "link": "https://ai.nejm.org/doi/full/10.1056/AIcs2600962?af=R&rss=currentIssue",
+   "source": "NEJM AI"
+  },
+  {
+   "title": "对话AI管理过敏性鼻炎：匹配对照评估",
+   "link": "https://www.nature.com/articles/s41746-026-03513-5",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "AI 分诊与排除工具的减轻工作量指标与报告标准",
+   "link": "https://www.nature.com/articles/s41746-026-03711-1",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "BRIEF：脑启发网络连接搜索与时序特征融合",
+   "link": "https://www.nature.com/articles/s41746-026-03521-5",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "情感与互动自适应实时语音虚拟病人用于临床沟通训练",
+   "link": "https://www.nature.com/articles/s41746-026-03718-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "日夜双策略降低腕戴式惊厥发作检测误报",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210974/",
+   "source": "PubMed · Epilepsia"
+  },
+  {
+   "title": "大语言模型试验匹配流程的系统综述",
+   "link": "https://www.nature.com/articles/s41746-026-03285-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "偏好敏感型外科问诊中的环境AI记录：范围综述与治理建议",
+   "link": "https://www.nature.com/articles/s41746-026-03568-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "体感游戏与沉浸式VR干预超重肥胖：系统综述",
+   "link": "https://www.nature.com/articles/s41746-026-03601-6",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "肝硬化合并房颤患者的AI个体化抗凝决策模型",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192815/",
+   "source": "PubMed · Thrombosis and haemostasis"
+  },
+  {
+   "title": "AI/ML临床试验与非AI试验的种族与族裔代表性比较",
+   "link": "https://www.nature.com/articles/s41746-026-03679-y",
+   "source": "npj Digital Medicine"
+  }
+ ]
+}
