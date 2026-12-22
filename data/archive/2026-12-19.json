@@ -470,7 +470,8 @@
 "abstract_days": [
 "2026-12-19",
 "2026-12-20",
-"2026-12-21"
+"2026-12-21",
+"2026-12-22"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -543,7 +544,8 @@
 "abstract_days": [
 "2026-12-19",
 "2026-12-20",
-"2026-12-21"
+"2026-12-21",
+"2026-12-22"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1074,7 +1076,8 @@
 "abstract_days": [
 "2026-12-19",
 "2026-12-20",
-"2026-12-21"
+"2026-12-21",
+"2026-12-22"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1140,7 +1143,8 @@
 "abstract_days": [
 "2026-12-19",
 "2026-12-20",
-"2026-12-21"
+"2026-12-21",
+"2026-12-22"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -3048,7 +3052,13 @@
 "score": 4,
 "reason": "监管会议解读但仅标题无细节，按标题上限与信息不足下调",
 "day": "2026-12-19",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "Legal 500",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSEowUy1iY0hUWGJhdHV6RFNsOTgwNG84RzEyalJzZ0VwZWZTellhdnVJRjdJVzg1UUVPM29oUGtjZG1sNUV1VTY0YjY2dV9CbGtuZHN4QTdDYUVpV0hxTlFfTWRPREJKdzZ6aldnMFNGS3pXeHBvb2FiNm1yYTE5MWk4dnpqRFRweEFmMnVCOGgyOUhqYmJzblphaHpDaUdfVElkeGJTSUhDWmtCRmxvdzlqWk5nbEgtM1ZqQjItS2J0d1kxUVFMQXN6dkNrZlMwWVdrZjRNWmxERTFMX2RFQ0UzM3hPVGo0MnNuMFEtd1g2R2s5TnoxUzVwRlc2djJnV1hmOUVuZlZTWVFjcXNBY21GNHRPVlNiUGNUbHdYanFJTkk?oc=5"
+}
+]
 },
 {
 "title": "Impact of Artificial Intelligence-based 3D Modelling of Breast Cancer on the Experience of Surgical Decision Making by Patients and Surgeons",

@@ -771,7 +771,13 @@
 "abstract": "[Clinical infectious diseases : an official publication of the Infectious Diseases Society of America] Artificial intelligence (AI) discourse in infectious disease (ID) has focused on benchmarking large language model chatbots against clinicians, a useful but narrowing inquiry. Agentic AI is a different paradigm: goal-directed systems that pursue clinical objectives over time, integrating data, invoking tools, monitoring results, and adapting without repeated prompting. This Viewpoint defines the anatomy of an agent, situates it within a 3-level framework (predictive, conversational, agentic), and examines how agents could transform 6 domains of ID practice: clinical care, antimicrobial stewardship, clinical microbiology, infection prevention and control, research, and epidemiology and pandemic preparedness. Individual components have proven value; integrated systems remain untested. No validated agentic system has been deployed in clinical ID; error propagation, algorithmic bias, cost, absent validation frameworks, undefined liability, and consequences for the workforce and its training must be addressed first. The ID community has a narrow window to shape these systems before decisions are made without it.",
 "day": "2026-11-25",
 "rank": 9.31,
-"zh_abstract": "[Clinical infectious diseases : an official publication of the Infectious Diseases Society of America] 传染病（ID）中的人工智能（AI）讨论一直集中于将大型语言模型聊天机器人与临床医生进行基准比较，这是一项有用但范围日益狭窄的探究。智能体式 AI（Agentic AI）是一种不同的范式：目标导向系统，随着时间的推移追求临床目标，整合数据、调用工具、监测结果并在无需反复提示的情况下进行适应。本观点文章定义了智能体的解剖结构，将其置于一个 3 级框架（预测型、对话型、智能体型）中，并探讨了智能体如何改变 ID 实践的 6 个领域：临床护理、抗菌药物管理、临床微生物学、感染预防与控制、研究以及流行病学和大流行防范。单个组件已被证明有价值；集成系统仍未经测试。尚无经过验证的智能体系统部署在临床 ID 中；错误传播、算法偏差、成本、缺乏验证框架、未定义的责任以及对该劳动力及其培训的后果必须首先得到解决。ID 社区有一个狭窄的窗口来塑造这些系统，以免在没有它的情况下做出决定。"
+"zh_abstract": "[Clinical infectious diseases : an official publication of the Infectious Diseases Society of America] 传染病（ID）中的人工智能（AI）讨论一直集中于将大型语言模型聊天机器人与临床医生进行基准比较，这是一项有用但范围日益狭窄的探究。智能体式 AI（Agentic AI）是一种不同的范式：目标导向系统，随着时间的推移追求临床目标，整合数据、调用工具、监测结果并在无需反复提示的情况下进行适应。本观点文章定义了智能体的解剖结构，将其置于一个 3 级框架（预测型、对话型、智能体型）中，并探讨了智能体如何改变 ID 实践的 6 个领域：临床护理、抗菌药物管理、临床微生物学、感染预防与控制、研究以及流行病学和大流行防范。单个组件已被证明有价值；集成系统仍未经测试。尚无经过验证的智能体系统部署在临床 ID 中；错误传播、算法偏差、成本、缺乏验证框架、未定义的责任以及对该劳动力及其培训的后果必须首先得到解决。ID 社区有一个狭窄的窗口来塑造这些系统，以免在没有它的情况下做出决定。",
+"also": [
+{
+"source": "PubMed · MedComm",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43208129/"
+}
+]
 },
 {
 "title": "AI-Driven Clinical Decision Support in Reproductive Medicine: Fertility Oriented Expert (FOX) System.",

@@ -1465,7 +1465,13 @@
 "abstract": "[Journal of medical ethics] Informed consent generally requires that physicians share information with a patient that a reasonable individual in the patient's circumstances would wish to know when rendering a decision. The rise of artificial intelligence (AI) tools is likely to reshape the information relevant to such decisions. This paper discusses one particular area in which this issue is likely to arise soon: the prediction of future regret following medical interventions. At present, the lack of reliable accuracy has prevented courts and professional societies from requiring such disclosure. However, if AI eventually enables clinically reliable, individualised predictions of future regret, questions will arise as to whether healthcare providers should, or even must, disclose such predictions. Doing so will depend in part on whether patients are likely to alter their decisions based on such data or whether such data will cause the harm of anticipating future regret without actually changing behaviour.",
 "day": "2026-12-11",
 "rank": 8.31,
-"zh_abstract": "[Journal of medical ethics] 知情同意通常要求医生与患者分享处于患者情境中的理性个体在作出决定时会希望知道的信息。人工智能（AI）工具的兴起可能重塑与此类决定相关的信息。本文讨论该问题可能很快出现的一个特定领域：医疗干预后未来后悔的预测。目前，由于缺乏可靠准确性，法院和专业学会尚未要求披露此类信息。然而，如果AI最终能够实现临床可靠、个体化的未来后悔预测，就会产生医疗提供者是否应当、甚至必须披露此类预测的问题。这样做部分取决于患者是否可能基于此类数据改变决定，或此类数据是否会造成预想未来后悔却未实际改变行为的伤害。"
+"zh_abstract": "[Journal of medical ethics] 知情同意通常要求医生与患者分享处于患者情境中的理性个体在作出决定时会希望知道的信息。人工智能（AI）工具的兴起可能重塑与此类决定相关的信息。本文讨论该问题可能很快出现的一个特定领域：医疗干预后未来后悔的预测。目前，由于缺乏可靠准确性，法院和专业学会尚未要求披露此类信息。然而，如果AI最终能够实现临床可靠、个体化的未来后悔预测，就会产生医疗提供者是否应当、甚至必须披露此类预测的问题。这样做部分取决于患者是否可能基于此类数据改变决定，或此类数据是否会造成预想未来后悔却未实际改变行为的伤害。",
+"also": [
+{
+"source": "PubMed · Irish medical journal",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43220068/"
+}
+]
 },
 {
 "title": "Machine learning for drug-related problem risk stratification: an implementation-oriented evaluation.",

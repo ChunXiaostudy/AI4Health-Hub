@@ -1084,7 +1084,13 @@
 "score": 5,
 "reason": "机构发布的安全治理指引，有实操价值但无监管强制力",
 "day": "2026-12-18",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Healthcare IT News",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmY3RVpGbWhQWWRHTjlpWVBNODRZcURvNDU5SGFkdnJ1Tmppbkxld21rTDAyOF9fTy1KV1MzaF9RVzhPT1QtbjJUcTRaS052OUx6cDMxX05QSXNyamNHcEVOQnJ4T2c1cUZHZk5IQUZ3M3NnY29vSTVJalUtM3ZSbXFVTlZnbF9fZDlYRFlUdEdabzdpQmlnRE8wRzVKWWZYVEFzag?oc=5"
+}
+]
 },
 {
 "title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager",

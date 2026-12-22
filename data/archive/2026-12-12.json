@@ -970,7 +970,13 @@
 "abstract": "[Newly registered clinical trial, no results yet; sponsor: Embryolab Fertility Clinic; conditions: Infertility (IVF Patients); type: INTERVENTIONAL; phase: NA; enrollment: 600; status: NOT_YET_RECRUITING] This study will investigate whether an artificial intelligence (AI)-based clinical decision support system called PREDICTLIFE can help doctors make treatment decisions and improve pregnancy outcomes in women undergoing frozen embryo transfer (FET). The study will include 600 women aged 25-44 years who are planning to undergo FET. Participants will be managed in one of two groups. The control group will receive standard medical care. In the intervention group, doctors will use the PREDICTLIFE AI system to support their clinical decisions. The main goal is to compare the proportion of FET cycles that result in an ongoing pregnancy or miscarriage between the two groups. The study will also assess other outcomes, including clinical pregnancy, live birth. Because participants will not be randomly assigned to the two groups, the researchers will consider important differences between participants, such as age and previous IVF treatment, when comparing the results. The findings may help researchers understand whether AI-assisted clinical decision support can support individualized care and improve outcomes in women undergoing planned frozen embryo transfer.",
 "day": "2026-12-12",
 "rank": 8.31,
-"zh_abstract": "[新注册临床试验，尚无结果；申办方：Embryolab Fertility Clinic；疾病：不孕症（IVF 患者）；类型：干预性；阶段：NA；入组人数：600；状态：尚未招募] 本研究将探究一种名为 PREDICTLIFE 的基于人工智能（AI）的临床决策支持系统是否能帮助医生做出治疗决策，并改善接受冻融胚胎移植（FET）女性的妊娠结局。研究将纳入 600 名年龄 25-44 岁、计划接受 FET 的女性。参与者将分入两组之一接受管理。对照组将接受标准医疗照护。在干预组中，医生将使用 PREDICTLIFE AI 系统支持其临床决策。主要目标是比较两组中导致持续妊娠或流产的 FET 周期比例。研究还将评估其他结局，包括临床妊娠、活产。由于参与者不会被随机分配到两组，研究者在比较结果时将考虑参与者之间的重要差异，如年龄和既往 IVF 治疗。研究结果可能有助于研究者了解 AI 辅助临床决策支持能否支持个体化照护，并改善计划接受冻融胚胎移植女性的结局。"
+"zh_abstract": "[新注册临床试验，尚无结果；申办方：Embryolab Fertility Clinic；疾病：不孕症（IVF 患者）；类型：干预性；阶段：NA；入组人数：600；状态：尚未招募] 本研究将探究一种名为 PREDICTLIFE 的基于人工智能（AI）的临床决策支持系统是否能帮助医生做出治疗决策，并改善接受冻融胚胎移植（FET）女性的妊娠结局。研究将纳入 600 名年龄 25-44 岁、计划接受 FET 的女性。参与者将分入两组之一接受管理。对照组将接受标准医疗照护。在干预组中，医生将使用 PREDICTLIFE AI 系统支持其临床决策。主要目标是比较两组中导致持续妊娠或流产的 FET 周期比例。研究还将评估其他结局，包括临床妊娠、活产。由于参与者不会被随机分配到两组，研究者在比较结果时将考虑参与者之间的重要差异，如年龄和既往 IVF 治疗。研究结果可能有助于研究者了解 AI 辅助临床决策支持能否支持个体化照护，并改善计划接受冻融胚胎移植女性的结局。",
+"also": [
+{
+"source": "ClinicalTrials.gov",
+"link": "https://clinicaltrials.gov/study/NCT08005582"
+}
+]
 },
 {
 "title": "Real-Time Artificial Intelligence for Colorectal Lesion Detection During Screening Colonoscopy",
