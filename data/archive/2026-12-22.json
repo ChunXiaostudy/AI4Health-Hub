@@ -64,7 +64,13 @@
 "abstract": "[NEJM AI] Echocardiography is a cornerstone of pediatric cardiology, yet access to expert interpreters is limited worldwide, particularly in low-resource settings. Although AI could expand access to expert-level precision and standardize measurements, AI for comprehensive automated measurements in pediatric and congenital heart disease (CHD) echocardiography remains underdeveloped. We created EchoFocus-Measure, an AI platform that automatically extracts 18 quantitative parameters and 10 qualitative assessments from full echocardiographic studies. The method extends a multitask, view-agnostic architecture (PanEcho) with a study-level transformer to prioritize diagnostically informative views. Training (80%) and internal testing (20%) were performed on echocardiograms from Boston Children's Hospital, with further evaluation on outside referral studies and the EchoNet-Peds dataset. Left ventricular ejection fraction (LVEF) was the primary end point. The internal cohort included 11.4 million videos from 217,435 echocardiograms (75,337 patients; median age 8.5 years; median LVEF 61%), and the referral cohort encompassed 149,668 videos from 3096 echocardiograms (2506 patients; median age 3.5 years; median LVEF 62%). For LVEF, EchoFocus-Measure exhibited a median absolute error (MAE) of 2.8%, 3.8%, and 6.7% for internal, referral, and EchoNet-Peds cohorts, respectively, maintaining accuracy across infants (MAE=3.2%) and complex CHD lesions (e.g., MAE=3.4% for L-loop transposition of the great arteries). EchoFocus-Measure outperformed a fine-tuned PanEcho benchmark. Discrepant case (>50th percentile absolute error) adjudication of LVEF demonstrated that model errors (MAE=2.4%) were within human variability (MAE=3.7%). For qualitative measures, EchoFocus-Measure performed well internally (area under the receiver operating curve [AUROC] 0.88-0.95) and modestly on referral studies (AUROC 0.77-0.92). Explainability analyses highlighted the model's focus on clinically appropriate echocardiographic views for LVEF estimation (apical four-chamber, parasternal short-axis, parasternal long-axis) and mitral regurgitation assessment (apical four-chamber color Doppler, parasternal short- and long-axis color Doppler). EchoFocus-Measure represents a step toward rapid and reliable automated pediatric and congenital echocardiographic measurements across ages and lesions, which may facilitate scalable, global access to high-quality pediatric cardiovascular care. (Funded by the Kostin Innovat",
 "day": "2026-12-22",
 "rank": 11.31,
-"zh_abstract": "[NEJM AI] 超声心动图是儿科心脏病学的基石，但全球范围内获得专家解读的机会有限，尤其是在资源匮乏的环境中。尽管人工智能（AI）可以扩大获得专家级精准度的机会并使测量标准化，但用于儿科和先天性心脏病（CHD）超声心动图全面自动化测量的人工智能仍不发达。我们创建了 EchoFocus-Measure，一个从完整超声心动图检查中自动提取 18 个定量参数和 10 个定性评估的人工智能平台。该方法扩展了多任务、视角无关的架构（PanEcho），并加入检查级 transformer 以优先处理具有诊断信息价值的视角。训练（80%）和内部测试（20%）在波士顿儿童医院的超声心动图上进行，并进一步在外部转诊研究和 EchoNet-Peds 数据集上进行评估。左心室射血分数（LVEF）是主要终点。内部队列包括来自 217,435 份超声心动图（75,337 名患者；中位年龄 8.5 岁；中位 LVEF 61%）的 1140 万段视频，转诊队列涵盖来自 3096 份超声心动图（2506 名患者；中位年龄 3.5 岁；中位 LVEF 62%）的 149,668 段视频。对于 LVEF，EchoFocus-Measure 在内部、转诊和 EchoNet-Peds 队列中的中位绝对误差（MAE）分别为 2.8%、3.8% 和 6.7%，在婴儿（MAE=3.2%）和复杂 CHD 病变（例如，L 型大动脉转位的 MAE=3.4%）中保持准确性。EchoFocus-Measure 优于微调后的 PanEcho 基准。对 LVEF 差异病例（绝对误差>第 50 百分位数）的裁定显示，模型误差（MAE=2.4%）处于人类变异性（MAE=3.7%）范围内。对于定性指标，EchoFocus-Measure 在内部表现良好（受试者工作特征曲线下面积 [AUROC] 0.88-0.95），在转诊研究中表现中等（AUROC 0.77-0.92）。可解释性分析强调，模型在 LVEF 估计（心尖四腔心、胸骨旁短轴、胸骨旁长轴）和二尖瓣反流评估（心尖四腔心彩色多普勒、胸骨旁短轴和长轴彩色多普勒）中关注临床上合适的超声心动图视角。EchoFocus-Measure 代表了朝着跨年龄和病变的快速、可靠的儿科和先天性超声心动图自动化测量迈出的一步，这可能有助于实现可扩展的、全球可及的高质量儿科心血管护理。（由 Kostin Innovat 资助"
+"zh_abstract": "[NEJM AI] 超声心动图是儿科心脏病学的基石，但全球范围内获得专家解读的机会有限，尤其是在资源匮乏的环境中。尽管人工智能（AI）可以扩大获得专家级精准度的机会并使测量标准化，但用于儿科和先天性心脏病（CHD）超声心动图全面自动化测量的人工智能仍不发达。我们创建了 EchoFocus-Measure，一个从完整超声心动图检查中自动提取 18 个定量参数和 10 个定性评估的人工智能平台。该方法扩展了多任务、视角无关的架构（PanEcho），并加入检查级 transformer 以优先处理具有诊断信息价值的视角。训练（80%）和内部测试（20%）在波士顿儿童医院的超声心动图上进行，并进一步在外部转诊研究和 EchoNet-Peds 数据集上进行评估。左心室射血分数（LVEF）是主要终点。内部队列包括来自 217,435 份超声心动图（75,337 名患者；中位年龄 8.5 岁；中位 LVEF 61%）的 1140 万段视频，转诊队列涵盖来自 3096 份超声心动图（2506 名患者；中位年龄 3.5 岁；中位 LVEF 62%）的 149,668 段视频。对于 LVEF，EchoFocus-Measure 在内部、转诊和 EchoNet-Peds 队列中的中位绝对误差（MAE）分别为 2.8%、3.8% 和 6.7%，在婴儿（MAE=3.2%）和复杂 CHD 病变（例如，L 型大动脉转位的 MAE=3.4%）中保持准确性。EchoFocus-Measure 优于微调后的 PanEcho 基准。对 LVEF 差异病例（绝对误差>第 50 百分位数）的裁定显示，模型误差（MAE=2.4%）处于人类变异性（MAE=3.7%）范围内。对于定性指标，EchoFocus-Measure 在内部表现良好（受试者工作特征曲线下面积 [AUROC] 0.88-0.95），在转诊研究中表现中等（AUROC 0.77-0.92）。可解释性分析强调，模型在 LVEF 估计（心尖四腔心、胸骨旁短轴、胸骨旁长轴）和二尖瓣反流评估（心尖四腔心彩色多普勒、胸骨旁短轴和长轴彩色多普勒）中关注临床上合适的超声心动图视角。EchoFocus-Measure 代表了朝着跨年龄和病变的快速、可靠的儿科和先天性超声心动图自动化测量迈出的一步，这可能有助于实现可扩展的、全球可及的高质量儿科心血管护理。（由 Kostin Innovat 资助",
+"also": [
+{
+"source": "NEJM AI",
+"link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600228?af=R&rss=currentIssue"
+}
+]
 },
 {
 "title": "Neonatal Metabolic Signatures of Small-for-Gestational-Age Birth and Preeclampsia.",
@@ -199,7 +205,8 @@
 "day": "2026-12-22",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1349,7 +1356,8 @@
 "day": "2026-12-22",
 "rank": 8.0,
 "abstract_days": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2013,7 +2021,13 @@
 "abstract": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these problems, we propose HistoDelta, a world model that forecasts the change between sections in frozen pathology features. To make up for the scarce pairs, HistoDelta is first pretrained on 3D prostate volumes and then fine-tuned on the target dataset. For (a), we score each forecast by how much of the error of reusing the current section it removes. For (b), HistoDelta keeps the tokens of the current section and adds a learned change to each, initialized at zero. Trained on only 1% of the skin training patients (four patients per draw), HistoDelta has the lowest average error among the forecasters we trained on the same data. On held-out prostate biopsy volumes, it also beats reusing the current section at deeper intervals of 100-300 micrometers. Our code will be made publicly available.",
 "day": "2026-12-22",
 "rank": 7.49,
-"zh_abstract": "病理学家会切取连续切片以进行额外染色和更深层切片，但每张昂贵的切片在切取和染色之前仍是未知的。一个世界模型能够根据当前切片预测下一张切片如何变化，从而可在切取前预览。然而，配准的连续切片稀缺，这限制了此类模型的训练。直接在这些少量配对数据上训练图像生成器会带来两个问题：(a) 相邻切片共享大部分结构，因此预测无变化的预测在图像相似度上仍得分很高。(b) 我们测试的生成器为真实性而设计，预测的变化过大且偏离真实方向。因此，其未校准的单个样本在特征空间中比当前切片离真实切片更远。为解决这些问题，我们提出 HistoDelta，一种在冻结病理特征中预测切片间变化的世界模型。为弥补配对的稀缺，HistoDelta 先在 3D 前列腺体积上预训练，然后在目标数据集上微调。针对 (a)，我们通过每个预测消除了复用当前切片的多少误差来评分。针对 (b)，HistoDelta 保留当前切片的 token，并为每个 token 添加学到的变化，初始化为零。仅在 1% 的皮肤训练患者（每次抽样四名患者）上训练，HistoDelta 在我们用相同数据训练的预测器中平均误差最低。在留出的前列腺活检体积上，它在 100-300 微米的更深间隔上也优于复用当前切片。我们的代码将公开提供。"
+"zh_abstract": "病理学家会切取连续切片以进行额外染色和更深层切片，但每张昂贵的切片在切取和染色之前仍是未知的。一个世界模型能够根据当前切片预测下一张切片如何变化，从而可在切取前预览。然而，配准的连续切片稀缺，这限制了此类模型的训练。直接在这些少量配对数据上训练图像生成器会带来两个问题：(a) 相邻切片共享大部分结构，因此预测无变化的预测在图像相似度上仍得分很高。(b) 我们测试的生成器为真实性而设计，预测的变化过大且偏离真实方向。因此，其未校准的单个样本在特征空间中比当前切片离真实切片更远。为解决这些问题，我们提出 HistoDelta，一种在冻结病理特征中预测切片间变化的世界模型。为弥补配对的稀缺，HistoDelta 先在 3D 前列腺体积上预训练，然后在目标数据集上微调。针对 (a)，我们通过每个预测消除了复用当前切片的多少误差来评分。针对 (b)，HistoDelta 保留当前切片的 token，并为每个 token 添加学到的变化，初始化为零。仅在 1% 的皮肤训练患者（每次抽样四名患者）上训练，HistoDelta 在我们用相同数据训练的预测器中平均误差最低。在留出的前列腺活检体积上，它在 100-300 微米的更深间隔上也优于复用当前切片。我们的代码将公开提供。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.31846"
+}
+]
 },
 {
 "title": "Spectral-View Multiscale Fusion for Open-Set ECG Classification Using Only Known Classes",
@@ -3510,7 +3524,13 @@
 "score": 3,
 "reason": "仅标题的AI制药区域动态，信息量有限，属增量档",
 "day": "2026-12-22",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "中国科技网",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnNmx6QU9fWlpZQ044bFNhZFRsWk1NOFMteDVzX0VfemgzclNTQk9lR0FqS2taUE9YY3FPaUtaYWFTeVlxcjA3SWtJOG5hSzM5My1mV3JiOXRnZ3pxS0V2a3FpeUx2UmthUVRwWUhXeng?oc=5"
+}
+]
 },
 {
 "title": "韩国医疗AI公司Coreline Soft拟增发13亿韩元",
