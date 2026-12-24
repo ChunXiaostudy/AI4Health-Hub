@@ -300,7 +300,8 @@
 "day": "2026-12-23",
 "rank": 10.57,
 "abstract_days": [
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },
@@ -437,7 +438,8 @@
 "day": "2026-12-23",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1212,7 +1214,13 @@
 "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
 "day": "2026-12-23",
 "rank": 8.64,
-"zh_abstract": "将人类遗传学关联转化为因果疾病基因、功能变异和机制解释，是基因组医学和药物靶点发现的核心。尽管由LLM驱动的自主AI智能体正在迅速改变编程和研究工作流程，我们仍缺乏对其能否在人类遗传学中开展端到端科学发现的严格检验。我们提出LiveGeneBench，一个可持续扩展的基准和标准化研究环境，它将新发表的湿实验和临床发现（2022-2026）转化为前瞻性智能体任务，这些任务在一个锁定在2022年之前的多组学沙箱中完成，并配有盲法GWAS汇总统计、生物信息学工具链和受控的日期门控网络搜索。该基准旨在通过细粒度变异排序、基于轨迹的机制验证和靶点层面的时间划分来检验基于工具的推理，而非文本复述，涵盖Open-Discovery（Hard）——全基因组范围内提名新的临床疾病基因——以及Perturbation-V2F（Medium）——编码和非编码变异到功能的优先级排序，并配有解耦的对比式机制探针。在16个前沿旗舰及紧凑型开放权重智能体系统中，即使最强的智能体（GPT-6.3-Astra）端到端也仅通过53.8%的任务（在阳性变异机制锚定下为52.5%；全基因组发现为0.390，变异优先级排序为0.642），尽管证据可用性审计确认大多数任务存在截止日期前的锚点。诊断审计表明，与闭卷推理和确定性非LLM基线相比，沙箱工具大幅提高了机制保真度和变异优先级排序，但从原始数据证明机制、非编码检测推理、歧义下的弃答以及计算效率仍是决定性瓶颈。"
+"zh_abstract": "将人类遗传学关联转化为因果疾病基因、功能变异和机制解释，是基因组医学和药物靶点发现的核心。尽管由LLM驱动的自主AI智能体正在迅速改变编程和研究工作流程，我们仍缺乏对其能否在人类遗传学中开展端到端科学发现的严格检验。我们提出LiveGeneBench，一个可持续扩展的基准和标准化研究环境，它将新发表的湿实验和临床发现（2022-2026）转化为前瞻性智能体任务，这些任务在一个锁定在2022年之前的多组学沙箱中完成，并配有盲法GWAS汇总统计、生物信息学工具链和受控的日期门控网络搜索。该基准旨在通过细粒度变异排序、基于轨迹的机制验证和靶点层面的时间划分来检验基于工具的推理，而非文本复述，涵盖Open-Discovery（Hard）——全基因组范围内提名新的临床疾病基因——以及Perturbation-V2F（Medium）——编码和非编码变异到功能的优先级排序，并配有解耦的对比式机制探针。在16个前沿旗舰及紧凑型开放权重智能体系统中，即使最强的智能体（GPT-6.3-Astra）端到端也仅通过53.8%的任务（在阳性变异机制锚定下为52.5%；全基因组发现为0.390，变异优先级排序为0.642），尽管证据可用性审计确认大多数任务存在截止日期前的锚点。诊断审计表明，与闭卷推理和确定性非LLM基线相比，沙箱工具大幅提高了机制保真度和变异优先级排序，但从原始数据证明机制、非编码检测推理、歧义下的弃答以及计算效率仍是决定性瓶颈。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.34691"
+}
+]
 },
 {
 "title": "Talked Out of What They See? Peer Conformity in Vision-Language Models Interpreting Medical Images",
@@ -1749,7 +1757,8 @@
 "day": "2026-12-23",
 "rank": 8.0,
 "abstract_days": [
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2051,7 +2060,13 @@
 "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
 "day": "2026-12-23",
 "rank": 7.81,
-"zh_abstract": "处理临床任务通常需要医学智能体查阅参考资料，并判断其建议是否适用于当前患者。来源、获取这些来源的工具以及指导其使用的临床技能，构成了智能体的行动基础设施。然而，随着智能体覆盖更多专科和任务，手工构建和维护此类基础设施变得不切实际。为解决这一问题，我们提出 med-e1，这是一个插件库，将分步临床技能与用于查询 75 个参考来源的 15 个工具配对，并提出通过插件级递归自我改进构建该插件库的进化引擎。具体而言，步骤提议器读取任务智能体的会话并编辑插件，按请求使用人类提供的来源，验证任务则定期决定编辑后的库是保留还是回滚。外层提议器进一步修订指导后续步骤提议器的策略，从而使进化机制能够自我进化。该引擎还防止插件过拟合单个任务，并隔离角色与服务。使用 Qwen3.8-27B 进化后，med-e1 在 MedXpertQA、HealthBench Professional 和 MentalHealthBench 上持续优于同一无插件智能体。进化后的插件还可迁移到其他若干模型系列的基础模型。这些结果表明，整合可泛化的医学插件是提升医学智能体性能的有效方式。我们发布该引擎和插件库，并希望与社区共同构建医学智能体行动基础设施的开放生态。"
+"zh_abstract": "处理临床任务通常需要医学智能体查阅参考资料，并判断其建议是否适用于当前患者。来源、获取这些来源的工具以及指导其使用的临床技能，构成了智能体的行动基础设施。然而，随着智能体覆盖更多专科和任务，手工构建和维护此类基础设施变得不切实际。为解决这一问题，我们提出 med-e1，这是一个插件库，将分步临床技能与用于查询 75 个参考来源的 15 个工具配对，并提出通过插件级递归自我改进构建该插件库的进化引擎。具体而言，步骤提议器读取任务智能体的会话并编辑插件，按请求使用人类提供的来源，验证任务则定期决定编辑后的库是保留还是回滚。外层提议器进一步修订指导后续步骤提议器的策略，从而使进化机制能够自我进化。该引擎还防止插件过拟合单个任务，并隔离角色与服务。使用 Qwen3.8-27B 进化后，med-e1 在 MedXpertQA、HealthBench Professional 和 MentalHealthBench 上持续优于同一无插件智能体。进化后的插件还可迁移到其他若干模型系列的基础模型。这些结果表明，整合可泛化的医学插件是提升医学智能体性能的有效方式。我们发布该引擎和插件库，并希望与社区共同构建医学智能体行动基础设施的开放生态。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.35112"
+}
+]
 },
 {
 "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
@@ -2085,7 +2100,13 @@
 "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: \\textbf{MedTrace-9B} reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
 "day": "2026-12-23",
 "rank": 7.81,
-"zh_abstract": "可验证奖励的强化学习（RLVR）已推动医学视觉-语言模型（Med-VLMs）发展，但仅基于结果的监督使中间视觉推理未得到验证。可靠的诊断要求在得出结论前具有严格的临床轨迹；将这一多步骤过程压缩为单一标量奖励，会使正确答案掩盖严重的视觉幻觉，同时使错误无法追踪。在本工作中，我们提出 MedTrace，一系列基于 Qwen3.5 构建并通过步骤接地强化学习训练的 Med-VLMs。具体而言，我们将每个回答分解为阅读步骤，从检查到每幅图像中的发现再到结论，依据现有图像注释验证每个步骤，并将所得奖励仅记给赢得该奖励的步骤，从而将普通注释转化为过程监督，而无需参考推理轨迹。然而，现有注释分散在异构格式中，且很少覆盖多图像问题。因此，我们构建 MedTrace-Data，将其统一为步骤级参考，并组合了多图像、多切片和知识密集型查询，这些查询的参考按构建方式已知。扩展到 4B 和 9B，并通过 MedTrace-Next（面向推理的整理和第二阶段 RL）扩展，我们的模型在单图像和多图像模式下均表现优异：MedTrace-9B 在 MedFrameQA 上达到 62.6%，而 MedTrace-9B-Next 在六个基准上取得最高平均值。在相同的 Stage 1 数据和训练预算下，MedTrace 在六基准平均值上以 1.00 至 3.14 个百分点领先五个答案级和两个步骤级 RL 基线。"
+"zh_abstract": "可验证奖励的强化学习（RLVR）已推动医学视觉-语言模型（Med-VLMs）发展，但仅基于结果的监督使中间视觉推理未得到验证。可靠的诊断要求在得出结论前具有严格的临床轨迹；将这一多步骤过程压缩为单一标量奖励，会使正确答案掩盖严重的视觉幻觉，同时使错误无法追踪。在本工作中，我们提出 MedTrace，一系列基于 Qwen3.5 构建并通过步骤接地强化学习训练的 Med-VLMs。具体而言，我们将每个回答分解为阅读步骤，从检查到每幅图像中的发现再到结论，依据现有图像注释验证每个步骤，并将所得奖励仅记给赢得该奖励的步骤，从而将普通注释转化为过程监督，而无需参考推理轨迹。然而，现有注释分散在异构格式中，且很少覆盖多图像问题。因此，我们构建 MedTrace-Data，将其统一为步骤级参考，并组合了多图像、多切片和知识密集型查询，这些查询的参考按构建方式已知。扩展到 4B 和 9B，并通过 MedTrace-Next（面向推理的整理和第二阶段 RL）扩展，我们的模型在单图像和多图像模式下均表现优异：MedTrace-9B 在 MedFrameQA 上达到 62.6%，而 MedTrace-9B-Next 在六个基准上取得最高平均值。在相同的 Stage 1 数据和训练预算下，MedTrace 在六基准平均值上以 1.00 至 3.14 个百分点领先五个答案级和两个步骤级 RL 基线。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.36561"
+}
+]
 },
 {
 "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",

@@ -472,7 +472,8 @@
 "2026-12-20",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -547,7 +548,8 @@
 "2026-12-20",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1080,7 +1082,8 @@
 "2026-12-20",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1148,7 +1151,8 @@
 "2026-12-20",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1659,7 +1663,13 @@
 "abstract": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses.",
 "day": "2026-12-19",
 "rank": 8.64,
-"zh_abstract": "安全的运动指导要求大语言模型（LLM）将运动科学推理、医学风险分诊和可执行的训练计划设计结合起来。静态多项选择考试允许猜测捷径，而加性评分标准可能掩盖不安全的建议。我们推出 PACE-Bench，以评估运动科学推理（Track 1）和临床运动处方（Track 2）。Track 1 从 953 道专家策划的、关于相同概念的多项选择题中衍生出 1,111 个无捷径变体，测试开放术语回忆、剂量计算、相近选项辨别、缺失前提检测和多步推理。Track 2 涵盖四个临床风险层级的 100 次咨询，从常规和调整后的计划，到医学许可延期和立即拒绝。二元安全与合规门控会将存在硬性安全违规或缺少所需单轮动作的回答归零。一个经过验证的、跨模型家族的三个模型小组应用 100 分、五模块的评分标准。在来自三个家族、两个代际的六个模型（Gemini-4-Carbon、GPT-6.2-sol、DeepSeek-V4.1-Flash、Gemini-3.7-Flash、GPT-5.5 和 DeepSeek-V4-Pro）中，去掉答案选项使匹配概念准确率最多下降 30.1 个百分点。Gemini-4-Carbon 在 Track 1 上领先 GPT-6.2-sol 11.24 个百分点，在 Track 2 上落后 4.03 分。DeepSeek-V4.1-Flash（89.22）和 GPT-5.5（88.56）获得最高的原始处方得分，并在高风险场景中附加未经授权的运动计划。经过门控后，GPT-6.2-sol 以 87.85 排名第一。可执行的剂量和随访监测仍然是所有六个模型的瓶颈。要求逐字引用可将 100 个合规对照上的错误阻断降至 0.0%。盲法专家验证在 ±1 分内达成 98.0% 的一致性（49/50，平均绝对误差 0.270），总体安全一致性为 79.2%（19/24），严重遗漏为 0/15。"
+"zh_abstract": "安全的运动指导要求大语言模型（LLM）将运动科学推理、医学风险分诊和可执行的训练计划设计结合起来。静态多项选择考试允许猜测捷径，而加性评分标准可能掩盖不安全的建议。我们推出 PACE-Bench，以评估运动科学推理（Track 1）和临床运动处方（Track 2）。Track 1 从 953 道专家策划的、关于相同概念的多项选择题中衍生出 1,111 个无捷径变体，测试开放术语回忆、剂量计算、相近选项辨别、缺失前提检测和多步推理。Track 2 涵盖四个临床风险层级的 100 次咨询，从常规和调整后的计划，到医学许可延期和立即拒绝。二元安全与合规门控会将存在硬性安全违规或缺少所需单轮动作的回答归零。一个经过验证的、跨模型家族的三个模型小组应用 100 分、五模块的评分标准。在来自三个家族、两个代际的六个模型（Gemini-4-Carbon、GPT-6.2-sol、DeepSeek-V4.1-Flash、Gemini-3.7-Flash、GPT-5.5 和 DeepSeek-V4-Pro）中，去掉答案选项使匹配概念准确率最多下降 30.1 个百分点。Gemini-4-Carbon 在 Track 1 上领先 GPT-6.2-sol 11.24 个百分点，在 Track 2 上落后 4.03 分。DeepSeek-V4.1-Flash（89.22）和 GPT-5.5（88.56）获得最高的原始处方得分，并在高风险场景中附加未经授权的运动计划。经过门控后，GPT-6.2-sol 以 87.85 排名第一。可执行的剂量和随访监测仍然是所有六个模型的瓶颈。要求逐字引用可将 100 个合规对照上的错误阻断降至 0.0%。盲法专家验证在 ±1 分内达成 98.0% 的一致性（49/50，平均绝对误差 0.270），总体安全一致性为 79.2%（19/24），严重遗漏为 0/15。",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2612.38250"
+}
+]
 },
 {
 "title": "[Correspondence] The SMARTi reporting framework: call for collaboration",
