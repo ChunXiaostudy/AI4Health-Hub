@@ -333,7 +333,8 @@
 "day": "2026-12-24",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-24"
+"2026-12-24",
+"2026-12-25"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1460,7 +1461,13 @@
 "score": 5,
 "reason": "监管标准发布属实质进展，但仅有标题、信息量有限，属值得一看档",
 "day": "2026-12-24",
-"rank": 7.5
+"rank": 7.5,
+"also": [
+{
+"source": "证券之星",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWHo3cHp1WlRDdDNMWXdXZFczakNMOHBzWnJhaTBYTVZvdjV1cTlRbC1jbXM1NGNFOGhLbjdIclQtOUc0YlMzSEM3WmNmblNpbFllMFZHRmR1Ql9CZWc?oc=5"
+}
+]
 },
 {
 "title": "两部门发文：数据赋能医疗健康行业锁定七大方向……一起来听健康早闻！2026年12月24日",
@@ -1959,7 +1966,13 @@
 "score": 4,
 "reason": "AI制药带动的行业市场动态，仅标题无细节，属增量档",
 "day": "2026-12-24",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "凤凰网",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EWWN4dE9vbjJtVjR2bk1uLUpzWjh5X1Q4T0YxSEl1NjY4aU0tVFVqck9jdDhzZnpxaDRYbk1NeHh4ckVQM0tuUVNSQkI?oc=5"
+}
+]
 },
 {
 "title": "医疗人工智能临床落地可持续生态构建框架：7Ps框架与五阶段生命周期证据图谱",
@@ -2218,6 +2231,12 @@
 "score": 3,
 "reason": "仅标题的产品发布消息，无技术细节或效果数据，属增量档",
 "day": "2026-12-24",
-"rank": 5.14
+"rank": 5.14,
+"also": [
+{
+"source": "36Kr",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NUtvZ0VZbzVTZUxwbHZKdlFjaFZ3eWVoVDN5ZS1KYW5NRC1peVdPSWZDR0RZZUJURUk0T0FJNW9OSnZCVjhaVDVhWQ?oc=5"
+}
+]
 }
 ]

@@ -201,7 +201,13 @@
 "abstract": "[The protein journal] Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.",
 "day": "2026-11-30",
 "rank": 9.14,
-"zh_abstract": "[The Protein Journal] 蛋白质是支配几乎所有生物过程的基本生物分子，包括催化、信号传导、运输和免疫反应。传统的蛋白质研究方法虽然强大，但往往劳动密集、耗时且昂贵。人工智能（AI）和机器学习（ML）的出现，通过实现蛋白质结构和功能的快速预测、分析和工程化，大幅扩展了可用于蛋白质研究的计算方法。先进计算模型如今以空前准确性促进蛋白质折叠预测、功能注释、相互作用图谱绘制、生物标志物发现和治疗性蛋白质设计。AlphaFold 等里程碑式发展已证明深度学习在结构生物学中的变革性潜力。AI 驱动的方法正日益整合到药物发现流程、精准医学、合成生物学和蛋白质组学中。本叙述性综述探讨 AI 和 ML 在蛋白质研究中的原理、方法、应用、优势、挑战和未来展望，强调其在加速生物医学创新和下一代治疗开发中的作用。"
+"zh_abstract": "[The Protein Journal] 蛋白质是支配几乎所有生物过程的基本生物分子，包括催化、信号传导、运输和免疫反应。传统的蛋白质研究方法虽然强大，但往往劳动密集、耗时且昂贵。人工智能（AI）和机器学习（ML）的出现，通过实现蛋白质结构和功能的快速预测、分析和工程化，大幅扩展了可用于蛋白质研究的计算方法。先进计算模型如今以空前准确性促进蛋白质折叠预测、功能注释、相互作用图谱绘制、生物标志物发现和治疗性蛋白质设计。AlphaFold 等里程碑式发展已证明深度学习在结构生物学中的变革性潜力。AI 驱动的方法正日益整合到药物发现流程、精准医学、合成生物学和蛋白质组学中。本叙述性综述探讨 AI 和 ML 在蛋白质研究中的原理、方法、应用、优势、挑战和未来展望，强调其在加速生物医学创新和下一代治疗开发中的作用。",
+"also": [
+{
+"source": "PubMed · Biotech (Basel (Switzerland))",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43238235/"
+}
+]
 },
 {
 "title": "Interleaved hybrid spatiotemporal modeling with linear temporal complexity for surgical workflow recognition",

@@ -207,7 +207,8 @@
 "abstract_days": [
 "2026-12-22",
 "2026-12-23",
-"2026-12-24"
+"2026-12-24",
+"2026-12-25"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1359,7 +1360,8 @@
 "abstract_days": [
 "2026-12-22",
 "2026-12-23",
-"2026-12-24"
+"2026-12-24",
+"2026-12-25"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
