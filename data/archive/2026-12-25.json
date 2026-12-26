@@ -100,7 +100,8 @@
 "day": "2026-12-25",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2204,7 +2205,13 @@
 "score": 3,
 "reason": "仅标题的产品发布宣传，缺效果与证据信息",
 "day": "2026-12-25",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "搜狐网",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXkyZmJwZnZ2UHN0Y3RJVU00WWU4WGJiMmxBQkxVbGpiVU1UMHVLRWQ0bVozWl9oUy1NaW8wcFBySkh2eUNIQmV4dUhBNy0zdmtod0tWTl8xMTdaRUZqWWVyNzlrYjl0cDN4UGlRaElObUpxU2daalJhS3pJemtDR29WcndLZzE3?oc=5"
+}
+]
 },
 {
 "title": "2026年浙江省人工智能应用服务商名单出炉，9家医疗健康企业入选",
