@@ -101,7 +101,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-25",
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -981,7 +982,13 @@
 "score": 4,
 "reason": "监管许可实质变更但仅标题无细节，标题上限6分内取较低",
 "day": "2026-12-25",
-"rank": 7.81
+"rank": 7.81,
+"also": [
+{
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEUwbDFxVWlQdHg3czQ4bEQ0elBKSU5TamN3elhRSFIxcndXS3EwZlZvOXZtRWJJN2hoU3RuNHZjNGVoR1JrcVlzcVRzNzRtZ2FJckhTTFRJQ3NVTGR5NXd3OVhxLUdtZGl4LWFOaHRSRm5rS2pxckRkZmhOcVdwM2s0b1N0Zw?oc=5"
+}
+]
 },
 {
 "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",

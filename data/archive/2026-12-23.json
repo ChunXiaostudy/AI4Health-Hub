@@ -32,7 +32,13 @@
 "abstract": "Intelligent Sono-Robotic Multi-Agent Nexus (IS-MAN) is an embodied multi-agent robotic ultrasound system enabling automated ultrasound from patient triage to diagnostics and management recommendation. Ultrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architecture, IS-MAN unifies patient triage, scan planning, robotic probe control, image interpretation, report generation and management recommendation. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849. Participant acceptance was high, with 98.7% perceiving the examination as safe. These findings provide prospective evidence that large language model-driven embodied intelligence can extend medical artificial intelligence from passive image interpretation to supervised autonomous examination, supporting more standardized and accessible ultrasound services.",
 "day": "2026-12-23",
 "rank": 12.31,
-"zh_abstract": "智能超声机器人多智能体联结系统（Intelligent Sono-Robotic Multi-Agent Nexus，IS-MAN）是一种具身多智能体机器人超声系统，可实现从患者分诊到诊断和管理建议的自动化超声。超声筛查受限于操作者依赖性的采集和判读，限制了可扩展性和一致性。在此，我们提出IS-MAN，一种具身多智能体机器人超声系统，整合自适应控制、视觉伺服和大语言模型驱动的推理，以实现监督下的工作流级自主性。IS-MAN的运动模块将自适应力控制与视觉伺服相结合以保持稳定的探头接触，而其认知模块使用大语言模型智能体进行编排、扫描策略生成、诊断推理和临床报告。通过这种认知-运动架构，IS-MAN统一了患者分诊、扫描规划、机器人探头控制、图像判读、报告生成和管理建议。在一项涉及301名参与者的双中心前瞻性随机交叉诊断研究中，IS-MAN实现了91.7%的扫描成功率，与初级放射科医生相比改善了扫描完整性和图像质量，并生成了可解释的图像集，支持甲状腺结节风险分层，其采集依赖性曲线下面积为0.849。参与者接受度高，98.7%认为该检查安全。这些发现提供了前瞻性证据，表明大语言模型驱动的具身智能可将医学人工智能从被动的图像判读扩展到监督下的自主检查，支持更标准化和可及的超声服务。"
+"zh_abstract": "智能超声机器人多智能体联结系统（Intelligent Sono-Robotic Multi-Agent Nexus，IS-MAN）是一种具身多智能体机器人超声系统，可实现从患者分诊到诊断和管理建议的自动化超声。超声筛查受限于操作者依赖性的采集和判读，限制了可扩展性和一致性。在此，我们提出IS-MAN，一种具身多智能体机器人超声系统，整合自适应控制、视觉伺服和大语言模型驱动的推理，以实现监督下的工作流级自主性。IS-MAN的运动模块将自适应力控制与视觉伺服相结合以保持稳定的探头接触，而其认知模块使用大语言模型智能体进行编排、扫描策略生成、诊断推理和临床报告。通过这种认知-运动架构，IS-MAN统一了患者分诊、扫描规划、机器人探头控制、图像判读、报告生成和管理建议。在一项涉及301名参与者的双中心前瞻性随机交叉诊断研究中，IS-MAN实现了91.7%的扫描成功率，与初级放射科医生相比改善了扫描完整性和图像质量，并生成了可解释的图像集，支持甲状腺结节风险分层，其采集依赖性曲线下面积为0.849。参与者接受度高，98.7%认为该检查安全。这些发现提供了前瞻性证据，表明大语言模型驱动的具身智能可将医学人工智能从被动的图像判读扩展到监督下的自主检查，支持更标准化和可及的超声服务。",
+"also": [
+{
+"source": "PubMed · Nature biomedical engineering",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43228893/"
+}
+]
 },
 {
 "title": "Artificial intelligence-based clinical decision support systems in pediatric care: a systematic review",
@@ -303,7 +309,8 @@
 "2026-12-23",
 "2026-12-24",
 "2026-12-25",
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },
@@ -443,7 +450,8 @@
 "2026-12-23",
 "2026-12-24",
 "2026-12-25",
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1764,7 +1772,8 @@
 "2026-12-23",
 "2026-12-24",
 "2026-12-25",
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
