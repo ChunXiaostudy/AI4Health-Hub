@@ -1,0 +1,109 @@
+{
+ "week": "2026-W52",
+ "range": "2026-12-21 ~ 2026-12-27",
+ "partial": false,
+ "generated": "2026-12-28T07:47:37.732931+00:00",
+ "summary": "影像与病理方向本周以真实世界效果和多中心泛化为主线。一项纳入8901例胃镜检查的前瞻性实用对照研究显示，CADe组病理确诊胃肿瘤检出率与对照组无显著差异[1]；睾丸扭转与恶性肿瘤的超声鉴别研究采用双模态深度学习，并包含外部验证与医师读片研究[2]。autoPET3挑战赛评估全身PET/CT病灶分割在多示踪剂、多中心数据上的泛化[9]，DeSURVAE对增强MRI脑膜瘤分割开展多中心验证并考察稳健性、域偏移与性能混杂因素[10]。EchoFocus-Measure可自动提取儿童与先心病超声的18项定量和10项定性参数，并在外部转诊及EchoNet-Peds数据评估[13]；容积OCT预测视野缺损图形偏差图并在外部测试集验证[7]；IS-MAN由大模型驱动分诊、扫描规划、诊断推理与报告，并完成大规模临床验证[5]。\n\n大模型与智能体方向，LiR-MAgent以五智能体流程从自由文本CT报告重分类LI-RADS，在1个内部集与3个外部集共1236份报告上验证[3]；GlobalDentBench涵盖8978道专家校验题、14个口腔专科和88个国家地区，评测12个前沿LLM，病例题得分明显下降[4]。眼科临床推理交互研究中，医生先给出诊断与管理方案，再阅读AMIE回答并决定是否修改，同时评估诊断排名变化[18]；多智能体LLM的AI标准化病人平台包含病人、导师与逐轮评估智能体，并在一项100名医学生的随机对照研究中评估[19]。\n\n临床预测与决策方向，儿科AI-CDSS系统综述纳入61项研究，评估其临床有效性、开发方法与实施障碍[6]；基于日本520万成人健康筛查数据的研究用逻辑回归与贝叶斯网络对六种可改变行为与MASLD的关联排序[12]；STEP-Risk基于多中心回顾性队列，在术前与术后两个节点预测八类术后结局[15]；梅奥诊所基于19,548例有创主动脉压力波形训练CNN检测≥中度主动脉瓣狭窄，测试集AUC为0.946，并报告优于既往AI-ECG模型[16]；长程心电分类框架在62,814人、15种疾病队列上验证[20]。\n\n生命科学与药物方向，开源模型Boltz-1预测生物分子复合物三维结构，精度接近并在多情境下匹配AlphaFold3[8]；NetworkVI将共调控网络与基因本体知识嵌入变分自编码器架构，用于可解释的单细胞多组学整合与细胞表型发现[14]；DynaHelix利用结构预测模型潜在特征引导采样多样化结合模式，提升复合物结构精度并降低采样计算量[17]。教育方面，一项纳入121名病理住院医师的前瞻性准随机对照研究比较了AI引导学习系统与无辅助练习在乳腺与前列腺活检判读学习中的效果[11]。",
+ "items": [
+  {
+   "title": "常规胃镜检查中计算机辅助检测的真实世界效果",
+   "link": "https://www.nature.com/articles/s41746-026-03549-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "AI超声鉴别睾丸扭转与恶性肿瘤的多中心研究",
+   "link": "https://www.nature.com/articles/s41746-026-03604-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多步智能体LLM流程从CT报告重分类LI-RADS：多中心研究",
+   "link": "https://www.nature.com/articles/s41746-026-03607-0",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "GlobalDentBench：多洲口腔临床推理评测基准",
+   "link": "https://www.nature.com/articles/s41746-026-03572-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "大语言模型驱动的具身智能系统自主机器人超声大规模临床验证",
+   "link": "https://www.nature.com/articles/s41551-026-01856-8",
+   "source": "Nature Biomedical Engineering"
+  },
+  {
+   "title": "儿科AI临床决策支持系统：系统综述",
+   "link": "https://www.nature.com/articles/s41746-026-03621-2",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "由容积 OCT 预测视野缺损图形偏差图",
+   "link": "https://www.nature.com/articles/s41746-026-03528-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "Boltz-1：开源生物分子相互作用建模",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224072/",
+   "source": "PubMed · Nature methods"
+  },
+  {
+   "title": "autoPET3 挑战赛：全身 PET/CT 病灶自动分割的多示踪剂多中心泛化",
+   "link": "https://www.sciencedirect.com/science/article/pii/S136184152600469X?dgcid=rss_sd_all",
+   "source": "Medical Image Analysis"
+  },
+  {
+   "title": "DeSURVAE 脑膜瘤 MRI 分割多中心验证",
+   "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004779?dgcid=rss_sd_all",
+   "source": "Medical Image Analysis"
+  },
+  {
+   "title": "视觉AI模型指导医学图像判读学习：前瞻性对照研究",
+   "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600421?af=R&rss=currentIssue",
+   "source": "NEJM AI"
+  },
+  {
+   "title": "520万成人MASLD相关生活行为贝叶斯网络排序",
+   "link": "https://www.nature.com/articles/s41746-026-03719-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "深度学习自动测量儿童与先心病超声",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43221958/",
+   "source": "PubMed · NEJM AI"
+  },
+  {
+   "title": "NetworkVI：生物知识驱动的可解释单细胞变分推断",
+   "link": "https://www.nature.com/articles/s42256-026-01346-1",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "STEP-Risk：心脏手术患者多中心风险预测框架",
+   "link": "https://www.nature.com/articles/s41746-026-03592-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "利用有创血流动力学波形诊断与风险分层主动脉瓣狭窄的 AI 模型",
+   "link": "https://www.nature.com/articles/s41746-026-03561-x",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "利用潜在特征采样解锁多样化分子结合模式",
+   "link": "https://www.nature.com/articles/s42256-026-01352-3",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "眼科临床推理中的人机互补：AMIE 交互研究",
+   "link": "https://www.nature.com/articles/s41746-026-03530-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多智能体大模型AI标准化病人用于临床问诊训练",
+   "link": "https://www.nature.com/articles/s41746-026-03083-6",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "多准则剪枝与证据图重构用于长程心电心血管病分类",
+   "link": "https://www.nature.com/articles/s41746-026-03608-z",
+   "source": "npj Digital Medicine"
+  }
+ ]
+}
