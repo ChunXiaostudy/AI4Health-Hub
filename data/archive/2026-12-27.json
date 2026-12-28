@@ -101,9 +101,16 @@
 "day": "2026-12-27",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43241646/"
+}
+]
 },
 {
 "title": "Integrating prior knowledge into Mamba-guided diffusion model for diagnosis of benign and malignant thyroid nodules and lymph node metastasis",
@@ -138,7 +145,8 @@
 "day": "2026-12-27",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -170,7 +178,8 @@
 "day": "2026-12-27",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

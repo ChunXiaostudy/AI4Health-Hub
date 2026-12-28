@@ -508,7 +508,13 @@
 "abstract": "[Breathe (Sheffield, England)] Artificial intelligence (AI) offers considerable promise for enabling earlier and more accurate diagnosis, prognostication and personalised disease management in interstitial lung diseases (ILDs). Although several AI applications in ILD have demonstrated accurate diagnostic and prognostic performance, evidence supporting their real-world clinical utility remains limited. A specific challenge in ILD is the relative rarity and heterogeneity of individual diseases. Development of robust machine-learning models typically requires large, high-quality datasets. Thus, international collaboration, multicentre registries and data-sharing initiatives will be essential to advance AI research in ILD. Multimodal AI applications, which integrate biological, radiological, physiological and patient-generated data, represent one of the most promising future directions in ILD care. Combining data from different sources may enable a more comprehensive understanding of disease behaviour than any single modality alone. In this narrative review, we provide an overview of current and emerging AI applications in the diagnosis and monitoring of ILD, with a particular focus on fibrotic ILDs. We discuss selected studies employing AI-based approaches and explore potential future clinical and research applications, including imaging analysis, novel \"omics\" technologies, physiological monitoring, remote patient assessment, and considerations for translation into clinical practice.",
 "day": "2026-12-17",
 "rank": 9.14,
-"zh_abstract": "[Breathe (Sheffield, England)] 人工智能（AI）为在间质性肺疾病（ILD）中实现更早、更准确的诊断、预后判断和个体化疾病管理提供了巨大前景。尽管若干AI应用在ILD中已展现出准确的诊断和预后性能，但支持其真实世界临床效用的证据仍然有限。ILD的一个特殊挑战在于各单一疾病的相对罕见性和异质性。稳健机器学习模型的开发通常需要大规模、高质量的数据集。因此，国际合作、多中心登记和数据共享倡议对于推进ILD的AI研究至关重要。整合生物学、放射学、生理学和患者生成数据的多模态AI应用，是ILD照护中最有前景的未来方向之一。与任何单一模态相比，合并不同来源的数据可能有助于更全面地理解疾病行为。在这篇叙述性综述中，我们概述了当前及新兴的AI在ILD诊断和监测中的应用，特别聚焦于纤维化性ILD。我们讨论了采用基于AI方法的若干选定研究，并探讨潜在的未来临床和研究应用，包括影像分析、新型“组学”技术、生理监测、远程患者评估，以及向临床实践转化的考量。"
+"zh_abstract": "[Breathe (Sheffield, England)] 人工智能（AI）为在间质性肺疾病（ILD）中实现更早、更准确的诊断、预后判断和个体化疾病管理提供了巨大前景。尽管若干AI应用在ILD中已展现出准确的诊断和预后性能，但支持其真实世界临床效用的证据仍然有限。ILD的一个特殊挑战在于各单一疾病的相对罕见性和异质性。稳健机器学习模型的开发通常需要大规模、高质量的数据集。因此，国际合作、多中心登记和数据共享倡议对于推进ILD的AI研究至关重要。整合生物学、放射学、生理学和患者生成数据的多模态AI应用，是ILD照护中最有前景的未来方向之一。与任何单一模态相比，合并不同来源的数据可能有助于更全面地理解疾病行为。在这篇叙述性综述中，我们概述了当前及新兴的AI在ILD诊断和监测中的应用，特别聚焦于纤维化性ILD。我们讨论了采用基于AI方法的若干选定研究，并探讨潜在的未来临床和研究应用，包括影像分析、新型“组学”技术、生理监测、远程患者评估，以及向临床实践转化的考量。",
+"also": [
+{
+"source": "PubMed · Archivos de la Sociedad Espanola de Oftalmologia",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43243204/"
+}
+]
 },
 {
 "title": "Large Language Model-Based Information Extraction From Medical Documents: Benchmark Study.",

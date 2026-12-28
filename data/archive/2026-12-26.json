@@ -101,9 +101,16 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43240383/"
+}
+]
 },
 {
 "title": "An integrated framework for prosthetically driven implant planning via occlusion-aware crown reconstruction and spatial energy minimization",
@@ -138,7 +145,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -242,7 +250,8 @@
 "rank": 9.0,
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

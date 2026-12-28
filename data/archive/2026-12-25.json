@@ -102,7 +102,8 @@
 "abstract_days": [
 "2026-12-25",
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -382,7 +383,13 @@
 "abstract": "[Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography] Real-world adoption of artificial intelligence (AI) devices in echocardiography remains limited by challenges associated with implementation. This Laboratory Operations Strategies document synthesizes the practical and operational considerations required for the reliable implementation of AI in echocardiography laboratories. Key implementation requirements include selection of deployment architectures, integration with imaging workflows and the electronic medical record, privacy and governance, reporting and clinical oversight, automated billing, and development of patient education resources. These considerations are illustrated through an implementation case describing deployment of cloud-based AI-enabled screening tools for heart failure with preserved ejection fraction and cardiac amyloidosis across a multisite academic health system. In contrast to the existing literature that primarily emphasizes algorithm development and diagnostic performance, this document describes the technical and clinical infrastructure necessary to support the responsible integration of commercially available, regulatory-cleared AI-enabled tools into routine transthoracic echocardiography practice.",
 "day": "2026-12-25",
 "rank": 9.14,
-"zh_abstract": "[《美国超声心动图学会杂志》：美国超声心动图学会官方出版物] 超声心动图中人工智能（AI）设备的真实世界应用仍因实施相关挑战而受限。本《实验室运营策略》文件综合了在超声心动图实验室可靠实施 AI 所需的实践与运营考虑。关键实施要求包括部署架构的选择、与成像工作流程及电子病历的整合、隐私与治理、报告与临床监督、自动计费，以及患者教育资源的开发。这些考虑通过一个实施案例加以说明，该案例描述了在一个多站点学术卫生系统中部署基于云的 AI 筛查工具，用于射血分数保留的心力衰竭和心脏淀粉样变性。与主要强调算法开发和诊断性能的现有文献不同，本文件描述了支持将市售、经监管批准的 AI 工具负责任地整合到常规经胸超声心动图实践中所必需的技术和临床基础设施。"
+"zh_abstract": "[《美国超声心动图学会杂志》：美国超声心动图学会官方出版物] 超声心动图中人工智能（AI）设备的真实世界应用仍因实施相关挑战而受限。本《实验室运营策略》文件综合了在超声心动图实验室可靠实施 AI 所需的实践与运营考虑。关键实施要求包括部署架构的选择、与成像工作流程及电子病历的整合、隐私与治理、报告与临床监督、自动计费，以及患者教育资源的开发。这些考虑通过一个实施案例加以说明，该案例描述了在一个多站点学术卫生系统中部署基于云的 AI 筛查工具，用于射血分数保留的心力衰竭和心脏淀粉样变性。与主要强调算法开发和诊断性能的现有文献不同，本文件描述了支持将市售、经监管批准的 AI 工具负责任地整合到常规经胸超声心动图实践中所必需的技术和临床基础设施。",
+"also": [
+{
+"source": "PubMed · Current opinion in organ transplantation",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43242701/"
+}
+]
 },
 {
 "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",

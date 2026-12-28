@@ -6725,7 +6725,7 @@
 "year": 2025,
 "date": "2025-02-21",
 "link": "https://doi.org/10.48550/arXiv.2502.17504",
-"cites": 57,
+"cites": 58,
 "zh_title": "蛋白质大语言模型：综合综述",
 "summary": "系统综述蛋白质专用大语言模型，涵盖架构、训练数据集、评测指标与应用。",
 "key_points": [
@@ -7120,7 +7120,7 @@
 "year": 2025,
 "date": "2025-03-26",
 "link": "https://doi.org/10.18653/v1/2025.emnlp-main.1353",
-"cites": 27,
+"cites": 28,
 "zh_title": "3MDBench：医学多模态多智能体对话基准",
 "summary": "开源框架，通过患者与评估智能体模拟并评测大视觉语言模型驱动的远程医疗问诊。",
 "key_points": [
@@ -7501,7 +7501,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.emnlp-industry.22",
-"cites": 15,
+"cites": 17,
 "zh_title": "LLM生成医学摘要中的遗漏检测",
 "summary": "EMNLP 2025收录工作，聚焦检测大语言模型生成医学摘要时的信息遗漏问题。",
 "key_points": [
@@ -9028,7 +9028,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.emnlp-industry.181",
-"cites": 3,
+"cites": 4,
 "zh_title": "高质量医疗对话合成以改进电子病历生成",
 "summary": "研究合成高质量医疗对话数据，用于提升电子病历自动生成效果。",
 "key_points": [
@@ -12178,7 +12178,7 @@
 "year": 2025,
 "date": "2025-09-11",
 "link": "https://doi.org/10.48550/arXiv.2509.09232",
-"cites": 9,
+"cites": 10,
 "zh_title": "Medverse：全分辨率三维医学图像通用模型",
 "summary": "提出面向全分辨率三维医学图像分割、转换与增强的通用模型，支持免重训的上下文学习。",
 "key_points": [
@@ -14311,7 +14311,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i33.39981",
-"cites": 3,
+"cites": 4,
 "skip": true
 },
 "f39b6a47938105cb3f271eb9561c4d1a9e5f2002": {
@@ -14658,7 +14658,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i1.32105",
-"cites": 3,
+"cites": 4,
 "skip": true
 },
 "abaa5a730ce15e5636a1a2b1366ed73112b58298": {
@@ -15027,7 +15027,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i19.38665",
-"cites": 3,
+"cites": 4,
 "skip": true
 },
 "7fff21e5e4379ba930d5442e2257fefe8c0283be": {
@@ -16453,7 +16453,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i2.37128",
-"cites": 0,
+"cites": 1,
 "zh_title": "域感知多视图对比学习预测蛋白亚细胞定位",
 "summary": "提出域感知多视图对比表示学习方法，用于蛋白质亚细胞定位预测。",
 "key_points": [
@@ -22973,7 +22973,7 @@
 "year": 2025,
 "date": "2025-02-14",
 "link": "https://doi.org/10.48550/arXiv.2502.09838",
-"cites": 172,
+"cites": 173,
 "zh_title": "HealthGPT：统一医学视觉理解与生成的LVLM",
 "summary": "提出医学大视觉语言模型HealthGPT，以异构低秩适配H-LoRA在统一自回归范式中整合医学视觉理解与生成。",
 "key_points": [
@@ -24523,7 +24523,7 @@
 "year": 2025,
 "date": "2025-03-02",
 "link": "https://doi.org/10.48550/arXiv.2503.00710",
-"cites": 128,
+"cites": 129,
 "zh_title": "Proteina：规模化流式蛋白质结构生成模型",
 "summary": "ICLR 2025提出Proteina，基于流的大规模蛋白质骨架生成器，用层级折叠类标签条件化。",
 "key_points": [
@@ -24549,7 +24549,7 @@
 "year": 2025,
 "date": "2025-01-24",
 "link": "https://doi.org/10.48550/arXiv.2501.14548",
-"cites": 102,
+"cites": 103,
 "zh_title": "大规模细粒度视觉-语言预训练提升CT图像理解",
 "summary": "提出利用放射报告监督的大规模细粒度视觉-语言预训练方法，增强CT图像理解。",
 "key_points": [
@@ -24992,7 +24992,7 @@
 "year": 2025,
 "date": "2025-02-22",
 "link": "https://doi.org/10.48550/arXiv.2502.16223",
-"cites": 5,
+"cites": 6,
 "zh_title": "提示即知识库：结构化表征提升零样本医学检测",
 "summary": "提出以提示作为知识库的结构化表征方法，提升视觉语言模型在零样本医学检测中的表现。",
 "key_points": [
@@ -26151,7 +26151,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02758",
-"cites": 18,
+"cites": 19,
 "zh_title": "医学VQA的表示对齐、难负样本挖掘与知识融合",
 "summary": "面向医学视觉问答，提出表示对齐、难负样本挖掘与选择性知识融合的统一方法。",
 "key_points": [
@@ -29956,7 +29956,7 @@
 "year": 2025,
 "date": "2025-05-08",
 "link": "https://doi.org/10.1145/3701716.3717742",
-"cites": 3,
+"cites": 4,
 "zh_title": "基于Reddit帖子检测关系问题相关心理疾病",
 "summary": "构建Reddit帖子二元分类数据集，用于检测因关系压力引发的心理健康困扰，如抑郁和自杀念头。",
 "key_points": [
@@ -31024,7 +31024,7 @@
 "year": 2025,
 "date": "2025-07-17",
 "link": "https://doi.org/10.1145/3746027.3755148",
-"cites": 7,
+"cites": 8,
 "zh_title": "基于状态空间建模蛇形框架的统一医学图像分割",
 "summary": "提出Mamba Snake，将状态空间建模融入深度蛇形框架，以多轮廓进化方式应对统一医学图像分割中的多尺度结构异质性。",
 "key_points": [
@@ -31239,7 +31239,7 @@
 "year": 2025,
 "date": "2025-10-27",
 "link": "https://doi.org/10.1145/3746027.3754991",
-"cites": 7,
+"cites": 8,
 "zh_title": "医学视觉语言对比预训练的语义感知难负样本挖掘",
 "summary": "针对医学图像类间差异细微产生的难负样本问题，提出语义感知难负样本挖掘以改进对比预训练。",
 "key_points": [
@@ -32565,7 +32565,7 @@
 "year": 2025,
 "date": "2025-03-28",
 "link": "https://doi.org/10.48550/arXiv.2503.22678",
-"cites": 73,
+"cites": 74,
 "zh_title": "自我演化多智能体模拟实现真实临床交互",
 "summary": "开源构建含医生、患者与检查智能体的模拟临床环境MedAgentSim，用于评估和提升LLM在多轮动态诊断中的表现。",
 "key_points": [
@@ -32643,7 +32643,7 @@
 "year": 2025,
 "date": "2025-03-20",
 "link": "https://doi.org/10.1007/978-3-031-72384-1_8",
-"cites": 39,
+"cites": 40,
 "zh_title": "CausalCLIPSeg：因果干预的医学图像分割",
 "summary": "提出CausalCLIPSeg端到端框架，利用CLIP语义空间与因果干预实现指代性医学图像分割。",
 "key_points": [
@@ -35348,7 +35348,7 @@
 "year": 2025,
 "date": "2025-07-16",
 "link": "https://doi.org/10.48550/arXiv.2507.12382",
-"cites": 9,
+"cites": 10,
 "zh_title": "文本驱动多平面视觉交互的半监督医学图像分割",
 "summary": "提出文本驱动多平面视觉交互框架，用文本信息增强3D医学图像半监督分割的语义理解。",
 "key_points": [
@@ -35929,7 +35929,7 @@
 "year": 2025,
 "date": "2025-09-20",
 "link": "https://doi.org/10.1007/978-3-032-04981-0_42",
-"cites": 13,
+"cites": 14,
 "zh_title": "面向自动生成胸片报告的短语级事实核查",
 "summary": "提出短语级事实核查模型，检测自动生成胸片报告中发现及其位置的错误。",
 "key_points": [
@@ -46698,7 +46698,7 @@
 "year": 2025,
 "date": "2025-06-22",
 "link": "https://doi.org/10.48550/arXiv.2506.18134",
-"cites": 2,
+"cites": 3,
 "zh_title": "检测器引导的对抗扩散攻击用于鲁棒息肉检测",
 "summary": "MICCAI 2025 提出对抗扩散框架，合成高价值假阳性样本，以缓解息肉检测模型受数据规模与多样性限制的问题。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 18,
+"cites": 17,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -48098,7 +48098,7 @@
 "year": 2025,
 "date": "2025-01-20",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980684",
-"cites": 11,
+"cites": 12,
 "zh_title": "基于蒙特卡洛频率Dropout的分割不确定性估计",
 "summary": "ISBI 2025提出将Dropout扩展到频域，在前列腺MRI、肝脏CT和胸部X线分割任务中估计不确定性。",
 "key_points": [
@@ -84869,7 +84869,7 @@
 "year": 2026,
 "date": "2026-04-24",
 "link": "https://doi.org/10.48550/arXiv.2604.22177",
-"cites": 8,
+"cites": 9,
 "zh_title": "UniME：缺失模态脑肿瘤分割的两阶段框架",
 "summary": "提出两阶段异构方法，先以掩码图像建模预训练统一ViT编码器，再融合模态专属CNN多编码器做缺失模态脑肿瘤分割。",
 "key_points": [
@@ -85794,7 +85794,7 @@
 "year": 2026,
 "date": "2026-03-27",
 "link": "https://doi.org/10.1145/3770855.3818931",
-"cites": 12,
+"cites": 13,
 "zh_title": "ClinicalAgents：双记忆多智能体临床决策",
 "summary": "用蒙特卡洛树搜索动态编排多智能体，模拟临床医生假设生成、证据验证与回溯的诊断推理。",
 "key_points": [
@@ -102867,7 +102867,7 @@
 "year": 2025,
 "date": "2025-03-21",
 "link": "https://arxiv.org/abs/2503.18968",
-"cites": 116,
+"cites": 117,
 "zh_title": "MedAgent-Pro：循证多模态诊断的智能体工作流",
 "summary": "提出分层诊断结构的智能体推理范式，将多模态诊断拆解为分步、可量化分析的循证流程。",
 "key_points": [
@@ -103198,7 +103198,7 @@
 "year": 2026,
 "date": "2026-02-21",
 "link": "https://doi.org/10.48550/arXiv.2602.18888",
-"cites": 14,
+"cites": 15,
 "zh_title": "低数据医学影像下的适配器微调再研究",
 "summary": "系统研究发现数据极少时常规适配器反而不如线性探测，并提出双核适配器扩大有效感受野。",
 "key_points": [
@@ -104564,7 +104564,7 @@
 "year": 2026,
 "date": "2026-02-24",
 "link": "https://doi.org/10.48550/arXiv.2602.21395",
-"cites": 7,
+"cites": 8,
 "zh_title": "面向计算病理的动量记忆知识蒸馏",
 "summary": "提出 MoMKD 跨模态蒸馏框架，用动量更新的记忆聚合跨批次基因组与病理信息，缓解批内对齐不稳定问题。",
 "key_points": [
@@ -111235,7 +111235,7 @@
 "year": 2026,
 "date": "2026-05-27",
 "link": "https://doi.org/10.48550/arXiv.2605.28422",
-"cites": 0,
+"cites": 1,
 "zh_title": "VITAL：医学多模态大模型可解释隐式推理",
 "summary": "提出视觉-语义双重监督的隐式推理框架，推理时零额外开销，并可事后提供文本与视觉解释。",
 "key_points": [

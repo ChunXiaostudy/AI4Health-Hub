@@ -1766,7 +1766,13 @@
 "abstract": "[European journal of neurology] Neuroimaging is the cornerstone of diagnosis, treatment planning, and response assessment in patients with brain cancer. Contrast-enhanced magnetic resonance imaging (MRI) remains the reference standard and is complemented by advanced neuroimaging techniques, such as diffusion- and perfusion-weighted imaging, proton magnetic resonance spectroscopy, and positron emission tomography with radiolabeled amino acids. On the other hand, data derived from these modalities have become so extensive and complex that no single clinician can consistently and promptly harness them. To bridge this gap and fully leverage the potential of modern imaging, advanced computational methods have emerged to transform how these data are analyzed. In particular, recognizing that images are data rather than just pictures, radiomics extracts high-dimensional quantitative features from routine images. Furthermore, machine learning generates predictive models, and deep learning directly identifies predictive representations, thereby recovering information inaccessible to human perception. This review outlines the current status of artificial intelligence (AI) in neuroimaging of brain cancer across the most important clinical indications and presents recent developments and future directions.",
 "day": "2026-12-19",
 "rank": 8.31,
-"zh_abstract": "[European Journal of Neurology] 神经影像学是脑癌患者诊断、治疗计划和疗效评估的基石。对比增强磁共振成像（MRI）仍是参考标准，并辅以先进的神经影像技术，如弥散加权和灌注加权成像、质子磁共振波谱，以及使用放射性标记氨基酸的正电子发射断层扫描。另一方面，这些模态产生的数据已变得如此广泛和复杂，以至于没有任何单一临床医生能够持续且及时地充分利用它们。为弥合这一差距并充分发挥现代影像的潜力，先进的计算方法已经出现，以改变这些数据的分析方式。特别是，认识到图像是数据而不仅仅是图片，影像组学从常规图像中提取高维定量特征。此外，机器学习生成预测模型，而深度学习直接识别预测性表征，从而恢复人类感知无法获取的信息。本综述概述了人工智能（AI）在脑癌神经影像学中跨最重要临床适应证的应用现状，并介绍了近期发展和未来方向。"
+"zh_abstract": "[European Journal of Neurology] 神经影像学是脑癌患者诊断、治疗计划和疗效评估的基石。对比增强磁共振成像（MRI）仍是参考标准，并辅以先进的神经影像技术，如弥散加权和灌注加权成像、质子磁共振波谱，以及使用放射性标记氨基酸的正电子发射断层扫描。另一方面，这些模态产生的数据已变得如此广泛和复杂，以至于没有任何单一临床医生能够持续且及时地充分利用它们。为弥合这一差距并充分发挥现代影像的潜力，先进的计算方法已经出现，以改变这些数据的分析方式。特别是，认识到图像是数据而不仅仅是图片，影像组学从常规图像中提取高维定量特征。此外，机器学习生成预测模型，而深度学习直接识别预测性表征，从而恢复人类感知无法获取的信息。本综述概述了人工智能（AI）在脑癌神经影像学中跨最重要临床适应证的应用现状，并介绍了近期发展和未来方向。",
+"also": [
+{
+"source": "PubMed · Multiple sclerosis (Houndmills, Basingstoke, England)",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43242194/"
+}
+]
 },
 {
 "title": "AI-Assisted Emergency Triage by Nurses in a High-Income and a Low-Middle-Income Country",
