@@ -102,7 +102,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -146,7 +147,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -179,7 +181,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -870,7 +873,13 @@
 "score": 4,
 "reason": "仅标题的产业发布消息，无技术细节或验证信息，属增量档",
 "day": "2026-12-27",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "东方财富",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmRUtUS1ZCc3d6ZE9TTUVrQWZZLWdFa0tPWmMyOVB3MVFjZmdJVDV3aDd3ME5MenMtdTJSSXdLWVoxa3F1Y2gxb2F3S1BIYVRPckhmY3Zpa0xSV2NGQVIwYUhOLTM2UQ?oc=5"
+}
+]
 },
 {
 "title": "Artificial Intelligence and Patient-Specific Mandibular Autorotation: A Three-Dimensional Evaluation of Anatomical and Functional Rotation Axes.",
@@ -930,7 +939,13 @@
 "score": 3,
 "reason": "仅标题的平台启动消息，无技术或验证细节，属一般行业动态档",
 "day": "2026-12-27",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjNWalhOekhjX09ISWhBUllPS1FwQ3hzRTg5ZlBrYnZPMmdWQ2tkUFNYWnpsTmpTZUNqWEFrdFA4eldKRzJxamhMX1pya3dYLTlHSFhnbzNkLUpFa2dJSE5jSFdUMm54cUs2VWp0THdkWENNR0otaDJ5dWxQeV9JX1RuYw?oc=5"
+}
+]
 },
 {
 "title": "医疗AI再落一子！百洋携手华为云共建医疗垂直大模型",
@@ -957,7 +972,13 @@
 "score": 3,
 "reason": "仅标题的一般性企业合作动态，信息量有限，属增量档",
 "day": "2026-12-27",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "东方财富",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOXd6akRTZ2NIX1oyYW9hYW55T1plazg4TlFsVmhIUGxoQUhWZUV4ekx2ZzREaWZ0dmN5Y2lSYkNhek1pbThMbDBDMmVXclpEeG5OY0d1M3RleklaeDJlc0VxTVNkQQ?oc=5"
+}
+]
 },
 {
 "title": "konidaladevasri/Healthcare-Claims-Anomaly-Detection",

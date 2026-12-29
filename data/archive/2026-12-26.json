@@ -102,7 +102,8 @@
 "abstract_days": [
 "2026-12-26",
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -146,7 +147,8 @@
 "abstract_days": [
 "2026-12-26",
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -182,7 +184,13 @@
 "abstract": "[Zhongguo fei ai za zhi = Chinese journal of lung cancer] Artificial intelligence (AI) and digital technologies are being increasingly integrated into lung cancer screening, diagnosis, treatment decision-making, and follow-up. This review summarizes representative recent studies across clinical scenarios including pulmonary nodule risk stratification, radiomics and non-invasive molecular prediction, prediction of response to neoadjuvant and perioperative therapy, and dynamic monitoring of circulating tumor DNA-based minimal residual disease, with selected earlier studies of methodological significance also included. It focuses on the target populations, input data, predictive endpoints, validation approaches, and clinical utilities of relevant models, clarifying what current evidence supports, what it does not support, and what further validation is required before clinical implementation. Existing multimodal studies provide supplementary information for nodule stratification, pathological invasiveness assessment, prediction of response to neoadjuvant immunotherapy, and survival risk estimation. However, most evidence remains retrospective, with insufficient independent external and prospective validation, together with limited evaluation of model calibration, clinical net benefit, and cross-center generalizability. Minimal residual disease has prognostic and early warning value, but current evidence does not support routine treatment modification based solely on single or repeated assay results. AI should be positioned as an adjunct to multidisciplinary decision-making rather than a substitute for pathological, imaging, or clinical judgment. Its clinical translation should proceed through sequential phases of technical validation, clinical validation, regulatory authorization, workflow integration, and post-market surveillance, with emphasis shifting from predictive accuracy to the safe and appropriate modification of patient management and the improvement of survival and functional outcomes. .",
 "day": "2026-12-26",
 "rank": 9.14,
-"zh_abstract": "[Zhongguo fei ai za zhi = Chinese journal of lung cancer] 人工智能（AI）和数字技术正越来越多地整合到肺癌筛查、诊断、治疗决策和随访中。本综述总结了代表性近期研究，涵盖肺结节风险分层、放射组学与非侵入性分子预测、新辅助及围手术期治疗反应预测、基于循环肿瘤DNA的微小残留病动态监测等临床场景，并纳入了一些具有方法学意义的早期研究。其重点在于相关模型的靶人群、输入数据、预测终点、验证方法和临床效用，阐明当前证据支持什么、不支持什么，以及在临床实施前还需要哪些进一步验证。现有多模态研究为结节分层、病理侵袭性评估、新辅助免疫治疗反应预测和生存风险评估提供了补充信息。然而，大多数证据仍为回顾性，缺乏充分的独立外部验证和前瞻性验证，同时对模型校准、临床净获益和跨中心泛化性的评估有限。微小残留病具有预后和早期预警价值，但当前证据不支持仅依据单次或重复检测结果常规改变治疗。AI应定位为多学科决策的辅助工具，而非病理、影像或临床判断的替代品。其临床转化应依次经过技术验证、临床验证、监管授权、工作流程整合和上市后监测等阶段，重点应从预测准确性转向安全、适当地改变患者管理并改善生存和功能结局。"
+"zh_abstract": "[Zhongguo fei ai za zhi = Chinese journal of lung cancer] 人工智能（AI）和数字技术正越来越多地整合到肺癌筛查、诊断、治疗决策和随访中。本综述总结了代表性近期研究，涵盖肺结节风险分层、放射组学与非侵入性分子预测、新辅助及围手术期治疗反应预测、基于循环肿瘤DNA的微小残留病动态监测等临床场景，并纳入了一些具有方法学意义的早期研究。其重点在于相关模型的靶人群、输入数据、预测终点、验证方法和临床效用，阐明当前证据支持什么、不支持什么，以及在临床实施前还需要哪些进一步验证。现有多模态研究为结节分层、病理侵袭性评估、新辅助免疫治疗反应预测和生存风险评估提供了补充信息。然而，大多数证据仍为回顾性，缺乏充分的独立外部验证和前瞻性验证，同时对模型校准、临床净获益和跨中心泛化性的评估有限。微小残留病具有预后和早期预警价值，但当前证据不支持仅依据单次或重复检测结果常规改变治疗。AI应定位为多学科决策的辅助工具，而非病理、影像或临床判断的替代品。其临床转化应依次经过技术验证、临床验证、监管授权、工作流程整合和上市后监测等阶段，重点应从预测准确性转向安全、适当地改变患者管理并改善生存和功能结局。",
+"also": [
+{
+"source": "PubMed · Practical laboratory medicine",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43249016/"
+}
+]
 },
 {
 "title": "Drug discovery in the age of interactomics: innovative molecular docking and scoring strategies.",
@@ -251,7 +259,8 @@
 "abstract_days": [
 "2026-12-26",
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

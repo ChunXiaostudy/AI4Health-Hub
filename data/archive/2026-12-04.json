@@ -5599,7 +5599,13 @@
 "abstract": "[Newly registered clinical trial, no results yet; sponsor: University of Jazan; conditions: Periodontal Diseases, Health Literacy, Oral Hygiene; type: INTERVENTIONAL; phase: NA; enrollment: 300; status: COMPLETED] This cluster-randomized trial compared an AI-assisted educational video with conventional verbal education by dental students for teaching adult dental patients about the links between oral health (especially gum disease) and general health, such as diabetes and heart disease. Sixty clinic sessions at the College of Dentistry, Jazan University, Saudi Arabia, were randomly assigned to either the video or verbal education, and 300 adult patients took part. Both approaches delivered the same eight key messages in about 7-8 minutes. Knowledge was measured before education, immediately after education, and at 8 weeks, together with self-reported oral hygiene behaviors, dental check-ups, and sharing of the information. Selected participants were also interviewed about their experience",
 "day": "2026-12-04",
 "rank": 7.31,
-"zh_abstract": "[新注册临床试验，尚无结果；申办者：University of Jazan；疾病：牙周疾病、健康素养、口腔卫生；类型：INTERVENTIONAL；阶段：NA；入组人数：300；状态：COMPLETED] 本整群随机试验比较了由牙科学生实施的AI辅助教育视频与常规口头教育，用于向成年牙科患者讲授口腔健康（尤其是牙龈疾病）与一般健康（如糖尿病和心脏病）之间的联系。沙特阿拉伯Jazan大学牙科学院（College of Dentistry, Jazan University）的六十次门诊场次被随机分配到视频教育或口头教育，300名成年患者参与。两种方法均在约7-8分钟内传递相同的八条关键信息。在健康教育前、教育后立即以及第8周测量知识，同时测量自我报告的口腔卫生行为、牙科检查和信息分享情况。部分入选参与者还就其体验接受了访谈"
+"zh_abstract": "[新注册临床试验，尚无结果；申办者：University of Jazan；疾病：牙周疾病、健康素养、口腔卫生；类型：INTERVENTIONAL；阶段：NA；入组人数：300；状态：COMPLETED] 本整群随机试验比较了由牙科学生实施的AI辅助教育视频与常规口头教育，用于向成年牙科患者讲授口腔健康（尤其是牙龈疾病）与一般健康（如糖尿病和心脏病）之间的联系。沙特阿拉伯Jazan大学牙科学院（College of Dentistry, Jazan University）的六十次门诊场次被随机分配到视频教育或口头教育，300名成年患者参与。两种方法均在约7-8分钟内传递相同的八条关键信息。在健康教育前、教育后立即以及第8周测量知识，同时测量自我报告的口腔卫生行为、牙科检查和信息分享情况。部分入选参与者还就其体验接受了访谈",
+"also": [
+{
+"source": "ClinicalTrials.gov",
+"link": "https://clinicaltrials.gov/study/NCT08015943"
+}
+]
 },
 {
 "title": "Personalized Forecasting to Time a Smartphone Intervention for Rumination",

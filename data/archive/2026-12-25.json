@@ -103,7 +103,8 @@
 "2026-12-25",
 "2026-12-26",
 "2026-12-27",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -926,7 +927,13 @@
 "abstract": "[Current neurovascular research] Cardiovascular diseases (CVDs) remain a leading cause of mortality worldwide. Early diagnosis and accurate risk assessment are essential for improving clinical outcomes. Artificial Intelligence (AI), particularly Machine Learning (ML) and Deep Learning (DL), offers opportunities to analyse complex cardiovascular data and support clinical decisionmaking. This study aims to map and critically synthesise the available evidence on AI applications in cardiovascular disease diagnosis and risk prediction, focusing on methodological characteristics, validation strategies, clinical applicability and barriers to implementation. The evidence selection for this review was based on the existing 62-reference bibliography. Publication identity, relevance to cardiovascular AI, and publication type were assessed using the Population, Concept, and Context (PCC) framework. Publications from January 2013 to May 2026 were considered. The selected evidence was organised by clinical application, data modality, modelling approach, and reported findings. Twenty-nine publications were included in the final evidence synthesis, comprising 25 original research articles and four secondary evidence reviews. The original research addressed arrhythmia (n = 5), heart failure (n = 5), coronary artery disease (n = 7), valvular heart disease (n = 1), and cardiovascular or stroke risk assessment and detection (n = 7). Variation in clinical tasks, data sources, and validation methods limited direct comparison. The evidence indicates potential for AI to support diagnosis, risk stratification, and clinical decision-making. Limited external validation, inconsistent reporting, inadequate interpretability, and difficulties integrating models into clinical workflows remain important barriers. Prospective multicentre validation, representative datasets, transparent reporting and explainable AI are priorities for reliable and equitable integration into cardiovascular practice.",
 "day": "2026-12-25",
 "rank": 8.14,
-"zh_abstract": "【当前神经血管研究】心血管疾病（CVDs）仍是全球死亡的主要原因。早期诊断与准确的风险评估对于改善临床结局至关重要。人工智能（AI），尤其是机器学习（ML）与深度学习（DL），为分析复杂心血管数据并支持临床决策提供了机遇。本研究旨在梳理并批判性综合关于 AI 在心血管疾病诊断与风险预测中应用的现有证据，重点关注方法学特征、验证策略、临床适用性及实施障碍。本综述的证据筛选基于现有含 62 篇参考文献的文献目录。采用人群、概念与情境（PCC）框架评估文献标识、与心血管 AI 的相关性及文献类型。纳入 2013 年 1 月至 2026 年 5 月发表的文献。所选证据按临床应用、数据模态、建模方法及报告结果进行组织。最终纳入证据综合的文献共 29 篇，包括 25 篇原始研究论文和 4 篇二次证据综述。原始研究涉及心律失常（n = 5）、心力衰竭（n = 5）、冠状动脉疾病（n = 7）、瓣膜性心脏病（n = 1）以及心血管或卒中风险评估与检测（n = 7）。临床任务、数据来源及验证方法的差异限制了直接比较。证据表明 AI 在支持诊断、风险分层和临床决策方面具有潜力。外部验证有限、报告不一致、可解释性不足以及模型整合入临床工作流程存在困难，仍是重要障碍。前瞻性多中心验证、具有代表性的数据集、透明报告与可解释 AI，是将其可靠且公平地整合入心血管实践中的优先事项。"
+"zh_abstract": "【当前神经血管研究】心血管疾病（CVDs）仍是全球死亡的主要原因。早期诊断与准确的风险评估对于改善临床结局至关重要。人工智能（AI），尤其是机器学习（ML）与深度学习（DL），为分析复杂心血管数据并支持临床决策提供了机遇。本研究旨在梳理并批判性综合关于 AI 在心血管疾病诊断与风险预测中应用的现有证据，重点关注方法学特征、验证策略、临床适用性及实施障碍。本综述的证据筛选基于现有含 62 篇参考文献的文献目录。采用人群、概念与情境（PCC）框架评估文献标识、与心血管 AI 的相关性及文献类型。纳入 2013 年 1 月至 2026 年 5 月发表的文献。所选证据按临床应用、数据模态、建模方法及报告结果进行组织。最终纳入证据综合的文献共 29 篇，包括 25 篇原始研究论文和 4 篇二次证据综述。原始研究涉及心律失常（n = 5）、心力衰竭（n = 5）、冠状动脉疾病（n = 7）、瓣膜性心脏病（n = 1）以及心血管或卒中风险评估与检测（n = 7）。临床任务、数据来源及验证方法的差异限制了直接比较。证据表明 AI 在支持诊断、风险分层和临床决策方面具有潜力。外部验证有限、报告不一致、可解释性不足以及模型整合入临床工作流程存在困难，仍是重要障碍。前瞻性多中心验证、具有代表性的数据集、透明报告与可解释 AI，是将其可靠且公平地整合入心血管实践中的优先事项。",
+"also": [
+{
+"source": "PubMed · Frontiers in digital health",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43247123/"
+}
+]
 },
 {
 "title": "Deep learning model development and workflow integration for automated contouring in cervical high-dose-rate brachytherapy.",

@@ -86,7 +86,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-acl.751",
-"cites": 99,
+"cites": 100,
 "zh_title": "用可验证医学问题提升大模型复杂推理",
 "summary": "该研究提出以可验证的医学问题训练与评估大模型，提升其医学复杂推理能力。",
 "key_points": [
@@ -110,7 +110,7 @@
 "year": 2025,
 "date": "2025-01-02",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.636",
-"cites": 89,
+"cites": 91,
 "zh_title": "异常感知反馈改进医学大型视觉语言模型",
 "summary": "研究提出UMed-LVLM，并构建MAU数据集与两阶段方法，以提升医学图像异常定位与解读。",
 "key_points": [
@@ -136,7 +136,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-acl.350",
-"cites": 71,
+"cites": 72,
 "zh_title": "我们能否信任AI医生？医疗幻觉综述",
 "summary": "综述大型语言与大型视觉语言模型中的医疗幻觉问题，讨论AI医生可信性。",
 "key_points": [
@@ -945,7 +945,7 @@
 "year": 2025,
 "date": "2025-09-18",
 "link": "https://doi.org/10.48550/arXiv.2509.14977",
-"cites": 14,
+"cites": 15,
 "zh_title": "EchoVLM：超声通用视觉语言专家混合模型",
 "summary": "提出首个开源百亿参数超声专用视觉语言模型EchoVLM，采用专家混合架构，提升多器官泛化能力。",
 "key_points": [
@@ -1685,7 +1685,7 @@
 "year": 2025,
 "date": "2025-02-19",
 "link": "https://doi.org/10.48550/arXiv.2502.13996",
-"cites": 5,
+"cites": 6,
 "skip": true
 },
 "a21945fed0f1a5d29d4a30b2e6519a70b78ffeec": {
@@ -2899,7 +2899,7 @@
 "year": 2026,
 "date": "2026-04-10",
 "link": "https://doi.org/10.48550/arXiv.2604.08927",
-"cites": 5,
+"cites": 6,
 "zh_title": "Aegle：多智能体协作虚拟MDT辅助门诊接诊",
 "summary": "提出Aegle，基于图的多智能体框架，将多学科会诊级推理引入门诊初诊流程。",
 "key_points": [
@@ -4355,7 +4355,7 @@
 "year": 2026,
 "date": "2026-01-07",
 "link": "https://doi.org/10.48550/arXiv.2601.03604",
-"cites": 3,
+"cites": 4,
 "zh_title": "面向蛋白质功能理解的交错工具调用推理",
 "summary": "研究发现直接迁移文本思维链推理对蛋白质功能理解无效，强化学习仅放大表面关键词模式，主张需引入工具调用式推理。",
 "key_points": [
@@ -9541,7 +9541,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-naacl.47",
-"cites": 20,
+"cites": 21,
 "zh_title": "OpenBioNER：轻量级开放域生物医学命名实体识别",
 "summary": "提出 OpenBioNER，通过实体类型描述实现轻量级开放域生物医学命名实体识别。",
 "key_points": [
@@ -25847,7 +25847,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02420",
-"cites": 26,
+"cites": 27,
 "zh_title": "可学习排序状态空间模型用于不完整多模态脑肿瘤分割",
 "summary": "提出LS3M框架，基于Mamba高效建模长程依赖并引入可微置换矩阵重排，以最大化利用可用MRI模态。",
 "key_points": [
@@ -27800,7 +27800,7 @@
 "year": 2025,
 "date": "2025-03-13",
 "link": "https://doi.org/10.1145/3711896.3737393",
-"cites": 77,
+"cites": 78,
 "zh_title": "MentalChat16K：心理健康对话基准数据集",
 "summary": "发布英文心理健康对话基准数据集MentalChat16K，用于大模型心理健康辅助的开发与评估。",
 "key_points": [
@@ -30593,7 +30593,7 @@
 "year": 2025,
 "date": "2025-10-27",
 "link": "https://doi.org/10.1145/3746027.3754562",
-"cites": 44,
+"cites": 43,
 "zh_title": "病理感知原型演化：LLM语义消歧用于多中心糖网诊断",
 "summary": "提出病理感知原型演化方法，借助大模型语义消歧提升多中心糖尿病视网膜病变分级诊断。",
 "key_points": [
@@ -34721,7 +34721,7 @@
 "year": 2025,
 "date": "2025-06-30",
 "link": "https://doi.org/10.48550/arXiv.2506.23673",
-"cites": 14,
+"cites": 15,
 "zh_title": "HASD：病理全切片级别域偏移的分层适应",
 "summary": "提出HASD，分层适应病理全切片级别的域偏移问题。",
 "key_points": [
@@ -35979,7 +35979,7 @@
 "year": 2025,
 "date": "2025-08-11",
 "link": "https://doi.org/10.1007/978-3-032-04965-0_42",
-"cites": 9,
+"cites": 10,
 "zh_title": "RedDino：红细胞分析基础模型",
 "summary": "提出RedDino，基于DINOv2自监督框架并针对红细胞图像适配，在125万张图像数据集上训练。",
 "key_points": [
@@ -42090,7 +42090,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.48550/arXiv.2506.17320",
-"cites": 2,
+"cites": 3,
 "zh_title": "MAARTA：多智能体自适应放射学教学助手",
 "summary": "提出多智能体自适应放射学教学助手MAARTA。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 17,
+"cites": 18,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -47989,7 +47989,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10981035",
-"cites": 15,
+"cites": 16,
 "zh_title": "阿尔茨海默病脑状态转换异常：EEG状态动力学",
 "summary": "用拉普拉斯特征图框架分析静息态EEG，发现AD患者脑状态转换一致性更高、灵活性降低。",
 "key_points": [
@@ -49405,7 +49405,7 @@
 "year": 2025,
 "date": "2025-11-18",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515518",
-"cites": 5,
+"cites": 6,
 "zh_title": "SAM-FED：SAM引导的联邦半监督医学图像分割",
 "summary": "提出SAM-Fed联邦半监督分割框架，用分割基础模型引导轻量客户端训练，结合双知识蒸馏与自适应一致性机制精炼像素级监督。",
 "key_points": [
@@ -58295,7 +58295,7 @@
 "year": 2026,
 "date": "2026-01-07",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515420",
-"cites": 0,
+"cites": 1,
 "zh_title": "MorphFed：跨机构血液形态学联邦学习",
 "summary": "ISBI 2026提出跨机构联邦学习框架，在不交换数据的前提下训练白细胞形态分析模型，跨站点表现与对未见机构的泛化优于集中式训练。",
 "key_points": [
@@ -86016,7 +86016,7 @@
 "year": 2025,
 "date": "2025-10-14",
 "link": "https://doi.org/10.48550/arXiv.2510.12953",
-"cites": 2,
+"cites": 3,
 "zh_title": "FetalMind：胎儿超声视觉语言模型",
 "summary": "面向胎儿超声报告生成与诊断的系统，用显著认知解耦与强化学习对齐产科临床工作流。",
 "key_points": [
@@ -86221,7 +86221,7 @@
 "year": 2026,
 "date": "2026-02-20",
 "link": "https://doi.org/10.1145/3770855.3818963 10.1145/3770855.3818963 10.1145/3770855.3818963 10.1145/3770855.3818963 10.1",
-"cites": 3,
+"cites": 4,
 "zh_title": "条件门控推理：面向上下文依赖的生物医学问答",
 "summary": "构建条件生物医学问答基准CondMedQA，并提出条件门控推理框架，按患者条件选择性激活或剪枝知识图谱推理路径。",
 "key_points": [
@@ -104619,7 +104619,7 @@
 "year": 2026,
 "date": "2026-04-02",
 "link": "https://doi.org/10.48550/arXiv.2604.01749",
-"cites": 6,
+"cites": 7,
 "zh_title": "Ultrasound-CLIP：超声图文语义对比预训练",
 "summary": "构建 36.5 万对样本的超声图文数据集 US-365K 与诊断分类体系，并提出超声适配的对比预训练模型。",
 "key_points": [
@@ -111632,5 +111632,32 @@
 "section": "大模型与智能体",
 "score": 6,
 "zh_abstract": "从连续超声检查预测胎儿生长对于个性化产前护理至关重要。现有医学视觉-语言模型（MLLMs）仅限于单阶段/单器官评估和定性推理，忽略了纵向病史和精确的连续生物测量值。为弥补这一空白，我们引入了新任务，即整合妊娠早期的多模态超声检查结果以预测随后的胎儿健康状况。为支持该任务，我们首先提出了 GrowthFetus，这是迄今有趣的多阶段、多器官胎儿超声数据集，包含来自2,000名胎儿的9,280次检查。基于该数据集，我们提出了 F2-Assist，一个统一的 MLLM 框架，包含三个关键组件：(i) 用于跨阶段异质多器官特征融合的跨阶段器官对齐模块，(ii) 历史感知时间编码模"
+},
+"a2d78c080d42a30fc2d7b3d584b5e47f074093ba": {
+"pid": "a2d78c080d42a30fc2d7b3d584b5e47f074093ba",
+"title": "HOPE: Hybrid Optimized Parallel Encoding with Supervised and Unsupervised Semantic Fusion for Depression Symptom Detection",
+"abstract": "Timely detection of depression symptoms is essential for early intervention, and the continuous stream of user-generated content on social media provides an ideal source for this purpose. To address this challenge, we propose H OPE , a H ybrid O ptimized P arallel E ncoding framework that combines supervised symptom relevance signals with unsupervised intrinsic semantic clustering. This parallel de-sign enables robust symptom detection under limited labeled data and introduces a distinctive semantic-similarity perspective with automatic class-anchor adjustment. We also propose an optimized hybrid semantic fusion mechanism to combine supervised and unsupervised scores through a learnable module. We evaluate our system on multiple benchmark datasets and surpass previous approaches, demonstrating its effectiveness in detecting fine-grained symptoms and early warning of mental health risk. S",
+"conf": "ACL",
+"rank": "CCF-A",
+"conf_label": "ACL 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.18653/v1/2026.acl-long.132",
+"cites": 0,
+"zh_title": "HOPE：监督与无监督语义融合的抑郁症状检测框架",
+"summary": "提出并行编码框架HOPE，融合监督式症状相关信号与无监督语义聚类，在多个基准数据集上优于既有方法。",
+"key_points": [
+"并行编码融合监督症状相关与无监督语义聚类",
+"自动类别锚点调整，低标注数据下提升稳健性",
+"可学习模块融合两类得分，多基准超越既有方法"
+],
+"tags": [
+"心理健康",
+"临床NLP"
+],
+"reason": "方法有新意的同行评审工作，但仅社交媒体基准对比、无临床或外部验证，属增量档",
+"section": "数字健康",
+"score": 4,
+"zh_abstract": "及时检测抑郁症状对于早期干预至关重要，而社交媒体上持续产生的用户生成内容为此提供了理想的来源。为应对这一挑战，我们提出了 HOPE，一种混合优化并行编码（Hybrid Optimized Parallel Encoding）框架，它将有监督的症状相关性信号与无监督的内在语义聚类相结合。这种并行设计使得在标注数据有限的情况下仍能实现稳健的症状检测，并引入了带有自动类别锚点调整的独特语义相似性视角。我们还提出了一种优化的混合语义融合机制，通过一个可学习模块将有监督得分与无监督得分相结合。我们在多个基准数据集上对我们的系统进行了评估，并超越了此前的方法，证明了其在细粒度症状检测和心理健康风险早期预警方面的有效性。S"
 }
 }
