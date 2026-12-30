@@ -338,7 +338,8 @@
 "2026-12-26",
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -740,7 +741,13 @@
 "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, SlideTwin, records every view an agent receives. Across nineteen systems, correct negative answers rested on a median 1.6% of the tissue. Our agent-agnostic harness, Countersign, controls the survey order, examines flagged fields at high magnification, and returns disagreements to the agent for review. The agent signs and the laboratory countersigns. Under exchangeability, the 95% upper confidence bound on false certification for slides with macrometastases is 3.8% for any agent policy. On CAMELYON17, Countersign raised mean balanced accuracy across twelve agents from 49.3% to 63.7%. More broadly, across eight standard slide benchmarks, Countersign improved accuracy in 49 of 56 paired comparisons.",
 "day": "2026-12-24",
 "rank": 8.81,
-"zh_abstract": "当病理智能体在千兆像素切片上发现转移灶时，它可以指出病灶所在。但当它报告无转移时，证据在于它搜索得有多彻底。我们如何独立于智能体自身的陈述来核实这次搜索？在搜索记录固定的情况下，15 名可评估的 LLM 评判者中有 12 名在我们加入一项无依据的“全面筛查”声称后，平均给错误答案打出了更高的分数。为解决这一问题，我们借鉴病理实验室中的分工：读片者签署报告，实验室监督检查过程。我们的环境 SlideTwin 记录智能体所接收的每一个视野。在十九个系统中，正确的阴性答案仅依靠中位 1.6% 的组织。我们与智能体无关的评测框架 Countersign 控制浏览顺序，在高倍镜下检查被标记的视野，并将分歧返回给智能体复核。智能体签署，实验室会签。在可交换性条件下，对含大转移灶切片的错误认证，任何智能体策略的 95% 置信上界为 3.8%。在 CAMELYON17 上，Countersign 将十二个智能体的平均平衡准确率从 49.3% 提升至 63.7%。更广泛地，在八个标准切片基准上，Countersign 在 56 组配对比较中的 49 组提高了准确率。"
+"zh_abstract": "当病理智能体在千兆像素切片上发现转移灶时，它可以指出病灶所在。但当它报告无转移时，证据在于它搜索得有多彻底。我们如何独立于智能体自身的陈述来核实这次搜索？在搜索记录固定的情况下，15 名可评估的 LLM 评判者中有 12 名在我们加入一项无依据的“全面筛查”声称后，平均给错误答案打出了更高的分数。为解决这一问题，我们借鉴病理实验室中的分工：读片者签署报告，实验室监督检查过程。我们的环境 SlideTwin 记录智能体所接收的每一个视野。在十九个系统中，正确的阴性答案仅依靠中位 1.6% 的组织。我们与智能体无关的评测框架 Countersign 控制浏览顺序，在高倍镜下检查被标记的视野，并将分歧返回给智能体复核。智能体签署，实验室会签。在可交换性条件下，对含大转移灶切片的错误认证，任何智能体策略的 95% 置信上界为 3.8%。在 CAMELYON17 上，Countersign 将十二个智能体的平均平衡准确率从 49.3% 提升至 63.7%。更广泛地，在八个标准切片基准上，Countersign 在 56 组配对比较中的 49 组提高了准确率。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.37636"
+}
+]
 },
 {
 "title": "BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering",

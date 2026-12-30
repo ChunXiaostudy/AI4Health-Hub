@@ -2515,6 +2515,12 @@
 "abstract": "Hugging Face model; tags: gguf, medical, clinical, reasoning, preview, experimental, qwen3.8, openmed, llama-cpp, text-generation, en, base_model:OpenMed/OpenMed-Medical-27B-Preview-03, base_model:quantized:OpenMed/OpenMed-Medical-27B-Preview-03, license:apache-2.0, endpoints_compatible",
 "day": "2026-12-12",
 "rank": 5.18,
-"zh_abstract": "Hugging Face 模型；标签：gguf、medical、clinical、reasoning、preview、experimental、qwen3.8、openmed、llama-cpp、text-generation、en，base_model:OpenMed/OpenMed-Medical-27B-Preview-03，base_model:quantized:OpenMed/OpenMed-Medical-27B-Preview-03，license:apache-2.0，endpoints_compatible"
+"zh_abstract": "Hugging Face 模型；标签：gguf、medical、clinical、reasoning、preview、experimental、qwen3.8、openmed、llama-cpp、text-generation、en，base_model:OpenMed/OpenMed-Medical-27B-Preview-03，base_model:quantized:OpenMed/OpenMed-Medical-27B-Preview-03，license:apache-2.0，endpoints_compatible",
+"also": [
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/OpenMed/OpenMed-Medical-27B-Preview-03-MLX-4bit"
+}
+]
 }
 ]

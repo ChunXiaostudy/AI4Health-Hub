@@ -103,7 +103,8 @@
 "abstract_days": [
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -148,7 +149,8 @@
 "abstract_days": [
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -182,7 +184,8 @@
 "abstract_days": [
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -977,6 +980,10 @@
 {
 "source": "东方财富",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOXd6akRTZ2NIX1oyYW9hYW55T1plazg4TlFsVmhIUGxoQUhWZUV4ekx2ZzREaWZ0dmN5Y2lSYkNhek1pbThMbDBDMmVXclpEeG5OY0d1M3RleklaeDJlc0VxTVNkQQ?oc=5"
+},
+{
+"source": "东方财富",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRzNkLTdEMlczX1NMTUhkNjRtWnhaN2dlc0Y1WU9Nc2dGQUpoeDBqQ2NoUHh4NXBGZjNpTzlrd1p4VEt2QlRadjhHT2xLcDRaQ0ZNU0xYN1Z0TjFhVzFVZw?oc=5"
 }
 ]
 },
