@@ -104,7 +104,8 @@
 "2026-12-27",
 "2026-12-28",
 "2026-12-29",
-"2026-12-30"
+"2026-12-30",
+"2026-12-31"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -150,7 +151,8 @@
 "2026-12-27",
 "2026-12-28",
 "2026-12-29",
-"2026-12-30"
+"2026-12-30",
+"2026-12-31"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -185,7 +187,8 @@
 "2026-12-27",
 "2026-12-28",
 "2026-12-29",
-"2026-12-30"
+"2026-12-30",
+"2026-12-31"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -320,7 +323,13 @@
 "abstract": "[Progress in retinal and eye research] Deep learning models in ophthalmology rarely fail where they are built; they fail where they are deployed. Perfor-mance often does not transfer to new clinics, imaging devices, and patient populations. Yet only 25 of 62 studies (40.3%) in a recent ophthalmic AI systematic review documented external validation, leaving the generalizabil-ity of most reported performance estimates untested. In this narrative review, we trace generalization failure to three sources: (1) how input data are acquired, including cross-vendor differences in optical coherence tomogra-phy, variable image quality and shortcut learning (2) differences in population characteristics, including demographic under-representation; and (3) inconsistency in outcome labels, arising from inter-grader disagreement, the absence of consensus definitions for diseases such as glaucoma, and reliance on imperfect proxies such as billing codes. We consider how generalizability should be measured. Aggregate AUROC must be supplemented by subgroup-stratified and fairness metrics, calibration, an explicit distinction between frozen (transportability) and locally adapted (adapt-ability) evaluation, and post-deployment monitoring for dataset shift. Finally, we survey solutions: fairness-aware and domain-adversarial training, foundation models, federated learning, synthetic data, and standardization of data inputs and outcomes. Each can reduce the labelled data needed to adapt a model to a new site, but none removes the need for labelled data to verify that it works there. We argue that generalizability is not a property a model can demonstrate once and for all, but a claim requiring continuous, site-specific, subgroup-stratified monitoring. The question for any ophthalmic AI system is therefore not only whether it generalizes, but who will confirm that it still works, and how often.",
 "day": "2026-12-27",
 "rank": 8.99,
-"zh_abstract": "【视网膜与眼科学研究进展】深度学习模型在眼科领域很少在开发地失败；它们是在部署地失败。其性能往往无法迁移到新的诊所、成像设备和患者人群。然而，近期一项眼科人工智能系统综述中，62项研究里仅有25项（40.3%）记录了外部验证，使得大多数已报告性能估计的通用性未经检验。在本叙述性综述中，我们将泛化失败追溯至三个来源：（1）输入数据的获取方式，包括光学相干断层扫描（OCT）的跨厂商差异、图像质量参差不齐以及捷径学习（shortcut learning）；（2）人群特征的差异，包括人口统计学上的代表性不足；以及（3）结局标签的不一致，其源于评估者间分歧、青光眼等疾病缺乏共识定义，以及对账单代码等不完善替代指标的依赖。我们探讨了通用性应如何测量。总体 AUROC 必须辅以亚组分层与公平性指标、校准、对冻结式（可迁移性，transportability）与本地适配式（可适应性，adaptability）评估的明确区分，以及针对数据集漂移的部署后监测。最后，我们梳理了各类解决方案：公平性感知训练与领域对抗训练、基础模型、联邦学习、合成数据，以及数据输入与结局的标准化。每种方法都能减少将模型适配到新场所所需的标注数据，但没有任何一种方法能免除用标注数据来验证其在该场所确实有效。我们认为，通用性并非模型可以一劳永逸地证明的属性，而是一种需要持续、针对具体场所、亚组分层监测的主张。因此，对任何眼科人工智能系统而言，问题不仅在于它是否具有通用性，还在于由谁来确认它仍然有效，以及多久确认一次。"
+"zh_abstract": "【视网膜与眼科学研究进展】深度学习模型在眼科领域很少在开发地失败；它们是在部署地失败。其性能往往无法迁移到新的诊所、成像设备和患者人群。然而，近期一项眼科人工智能系统综述中，62项研究里仅有25项（40.3%）记录了外部验证，使得大多数已报告性能估计的通用性未经检验。在本叙述性综述中，我们将泛化失败追溯至三个来源：（1）输入数据的获取方式，包括光学相干断层扫描（OCT）的跨厂商差异、图像质量参差不齐以及捷径学习（shortcut learning）；（2）人群特征的差异，包括人口统计学上的代表性不足；以及（3）结局标签的不一致，其源于评估者间分歧、青光眼等疾病缺乏共识定义，以及对账单代码等不完善替代指标的依赖。我们探讨了通用性应如何测量。总体 AUROC 必须辅以亚组分层与公平性指标、校准、对冻结式（可迁移性，transportability）与本地适配式（可适应性，adaptability）评估的明确区分，以及针对数据集漂移的部署后监测。最后，我们梳理了各类解决方案：公平性感知训练与领域对抗训练、基础模型、联邦学习、合成数据，以及数据输入与结局的标准化。每种方法都能减少将模型适配到新场所所需的标注数据，但没有任何一种方法能免除用标注数据来验证其在该场所确实有效。我们认为，通用性并非模型可以一劳永逸地证明的属性，而是一种需要持续、针对具体场所、亚组分层监测的主张。因此，对任何眼科人工智能系统而言，问题不仅在于它是否具有通用性，还在于由谁来确认它仍然有效，以及多久确认一次。",
+"also": [
+{
+"source": "PubMed · Current opinion in ophthalmology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43255118/"
+}
+]
 },
 {
 "title": "Deep Learning Model for Detection of ARDS on Chest Radiographs in the Pediatric ICU.",

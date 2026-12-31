@@ -5007,6 +5007,14 @@
 {
 "source": "Hugging Face",
 "link": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF"
+},
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/Xylolabs/medgemma-2-26B-A4B-it-GGUF"
+},
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/AtomicChat/medgemma-2-26B-A4B-it-GGUF"
 }
 ],
 "keep": true,
