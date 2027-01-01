@@ -2427,7 +2427,13 @@
 "score": 4,
 "reason": "仅有标题的行业报告，缺具体内容，属增量档",
 "day": "2026-12-18",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "搜狐网",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemNGbTNPOUZBWTF1ZmEzTE5hQy01Z0FaYzVKX1YtS0ZZWnlVa05fOEJZYUFJU25rWDZ1ZUcteV9wVEZlTmFLT19mcXdNODNNVEt3U2tOeGNhLXZZV21sY0djQ0ZhU0hzYVFraTNkLVVWcGVMandqUEozbjU4S0l3dGdJMUhPUzZMQ3J3aA?oc=5"
+}
+]
 },
 {
 "title": "《2026人工智能+卫生健康上海实践》全文来了！",

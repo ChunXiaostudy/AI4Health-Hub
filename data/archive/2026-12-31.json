@@ -99,7 +99,13 @@
 "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
 "day": "2026-12-31",
 "rank": 9.81,
-"zh_abstract": "现代医疗保健产生大量异构临床数据，然而将这些数据整合为可跨临床任务泛化的统一患者表征仍是一项根本性挑战。在住院期间，多种临床观察和治疗干预的高时间密度和不规则时间安排使这一挑战更加复杂。在此，我们提出LYNIC，一种学习住院临床轨迹动态的医学世界模型。我们构建了一个包含5.064亿个临床事件的语料库，并在来自149万名患者的209万次住院记录上对LYNIC进行预训练。LYNIC学习一个统一的表征空间，涵盖超过53,000个标准化临床概念，涉及诊断、药物、实验室检查、检查和操作，以及自由文本临床叙述。通过自监督学习，LYNIC预测下一个临床事件的时间及其在该共享空间中的表征。在推理时，LYNIC结合已观察和预测的事件嵌入，形成统一的患者表征。为评估这些患者表征的泛化性，我们在涵盖10个临床任务家族的606项预测和检索任务上评估LYNIC，涉及来自两个医院队列的37,074名患者。冻结的LYNIC表征支持广泛的临床应用，涵盖患者表型分析、临床风险评估以及住院期间和住院后的结局预测。除临床预测外，我们展示了LYNIC作为临床搜索引擎的潜力，可用于识别具有相似临床轨迹的患者，并根据自由文本纳入标准检索候选队列。通过从纵向临床记录中学习可迁移的患者表征，LYNIC为推动临床预测和数据驱动的医学研究提供了基础。"
+"zh_abstract": "现代医疗保健产生大量异构临床数据，然而将这些数据整合为可跨临床任务泛化的统一患者表征仍是一项根本性挑战。在住院期间，多种临床观察和治疗干预的高时间密度和不规则时间安排使这一挑战更加复杂。在此，我们提出LYNIC，一种学习住院临床轨迹动态的医学世界模型。我们构建了一个包含5.064亿个临床事件的语料库，并在来自149万名患者的209万次住院记录上对LYNIC进行预训练。LYNIC学习一个统一的表征空间，涵盖超过53,000个标准化临床概念，涉及诊断、药物、实验室检查、检查和操作，以及自由文本临床叙述。通过自监督学习，LYNIC预测下一个临床事件的时间及其在该共享空间中的表征。在推理时，LYNIC结合已观察和预测的事件嵌入，形成统一的患者表征。为评估这些患者表征的泛化性，我们在涵盖10个临床任务家族的606项预测和检索任务上评估LYNIC，涉及来自两个医院队列的37,074名患者。冻结的LYNIC表征支持广泛的临床应用，涵盖患者表型分析、临床风险评估以及住院期间和住院后的结局预测。除临床预测外，我们展示了LYNIC作为临床搜索引擎的潜力，可用于识别具有相似临床轨迹的患者，并根据自由文本纳入标准检索候选队列。通过从纵向临床记录中学习可迁移的患者表征，LYNIC为推动临床预测和数据驱动的医学研究提供了基础。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.47620"
+}
+]
 },
 {
 "title": "Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers",
@@ -260,7 +266,8 @@
 "day": "2026-12-31",
 "rank": 9.0,
 "abstract_days": [
-"2026-12-31"
+"2026-12-31",
+"2027-01-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
