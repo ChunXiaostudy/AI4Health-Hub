@@ -134,7 +134,8 @@
 "day": "2027-01-01",
 "rank": 10.0,
 "abstract_days": [
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -873,7 +874,13 @@
 "abstract": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at $768 \\times 768$. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE",
 "day": "2027-01-01",
 "rank": 7.81,
-"zh_abstract": "DINOv3 的多裁剪（multi-crop）策略使其在高分辨率医学图像上的持续自监督学习（SSL）代价高昂。我们提出 PAVE（Paired Asymmetric Views for Efficient continued SSL，配对非对称视图用于高效持续自监督学习），它取消了局部裁剪，并将一个掩码全局视图与一个重叠的全上下文视图配对，两者复用同一网格的教师块（patch）目标。在掩码视图中，学生模型仅编码可见块，轻量级预测器估计掩码块的原型分布。在全上下文视图中，学生模型将块预测与在对应网格位置插值得到的教师目标进行匹配。在冻结探测（frozen probing）下，PAVE 在涵盖 MRI、CT、超声和胸部 X 线的全部四个单模态基准上显著优于 DINOv3 策略，在 $768 \\times 768$ 下将峰值 GPU 内存降低 60%，单步时间减少 22%。对于联合多模态适配，PAVE-MoE 通过逐步将专家路由从模态身份转向 token 内容来缓解跨模态干扰。跨模态解剖对应关系仅从模态内 SSL 损失中涌现。对于 11 个 AMOS22 腹部结构中的 8 个，深层 CT 路由轮廓与其 MRI 对应轮廓最为接近。在 65 个数据集上联合训练后，一个 PAVE-MoE 编码器以总计少 47.5% 的参数超越了四个模态特定的 PAVE 编码器，并在八个基准中的七个（包括全部六个分割任务）上显著优于 DINOv3 策略。我们的代码见 https://github.com/Yiming-M/PAVE"
+"zh_abstract": "DINOv3 的多裁剪（multi-crop）策略使其在高分辨率医学图像上的持续自监督学习（SSL）代价高昂。我们提出 PAVE（Paired Asymmetric Views for Efficient continued SSL，配对非对称视图用于高效持续自监督学习），它取消了局部裁剪，并将一个掩码全局视图与一个重叠的全上下文视图配对，两者复用同一网格的教师块（patch）目标。在掩码视图中，学生模型仅编码可见块，轻量级预测器估计掩码块的原型分布。在全上下文视图中，学生模型将块预测与在对应网格位置插值得到的教师目标进行匹配。在冻结探测（frozen probing）下，PAVE 在涵盖 MRI、CT、超声和胸部 X 线的全部四个单模态基准上显著优于 DINOv3 策略，在 $768 \\times 768$ 下将峰值 GPU 内存降低 60%，单步时间减少 22%。对于联合多模态适配，PAVE-MoE 通过逐步将专家路由从模态身份转向 token 内容来缓解跨模态干扰。跨模态解剖对应关系仅从模态内 SSL 损失中涌现。对于 11 个 AMOS22 腹部结构中的 8 个，深层 CT 路由轮廓与其 MRI 对应轮廓最为接近。在 65 个数据集上联合训练后，一个 PAVE-MoE 编码器以总计少 47.5% 的参数超越了四个模态特定的 PAVE 编码器，并在八个基准中的七个（包括全部六个分割任务）上显著优于 DINOv3 策略。我们的代码见 https://github.com/Yiming-M/PAVE",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.49350"
+}
+]
 },
 {
 "title": "What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?",
@@ -1040,7 +1047,13 @@
 "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
 "day": "2027-01-01",
 "rank": 7.81,
-"zh_abstract": "十年来，深度神经网络一直主导医学图像分割，但其分割知识隐含在数百万个参数中，使每个决策都难以追溯和纠正。经典算子以公式形式明确表达这种知识，但被搁置，因为每个公式都必须手工设计。我们认为，它们不仅受限于表达能力，还受限于缓慢的人工探索，而大语言模型（LLM）如今可以缓解这一瓶颈。为此，我们提出 ReClassic，一种由 LLM 引导的分割框架，可从经典算子中发现算法。我们的贡献有三方面。（1）将分割作为算法搜索：我们将分割表述为算法搜索，其中每个算法用经典算子提取证据、形成区域并调整边界。（2）LLM 引导的细化：我们设计了一个迭代过程，定位这三个阶段中哪个失败，并引导 LLM 修正其算子和公式，同时通过数值优化拟合系数。（3）复杂度正则化选择：我们引入一个目标函数，以系数幅度衡量的算法复杂度来平衡准确率，并抑制那些准确率增益无法抵偿其所增加复杂度的公式项。在推理时，所得算法既不需要神经网络，也不需要调用 LLM。值得注意的是，ReClassic 在超声、显微镜和腹腔镜图像上的 Dice 指标达到或超过七个深度网络，同时在单个 CPU 线程上每张图像运行耗时15至32毫秒。在仅有一至五张标注图像时，它在每个数据集上都超过全部七个网络，并在所有方法中取得最高平均 Dice。这些结果表明，在 LLM 时代，经典算子可以重新成为一种准确、透明且轻量的医学图像分割解决方案。"
+"zh_abstract": "十年来，深度神经网络一直主导医学图像分割，但其分割知识隐含在数百万个参数中，使每个决策都难以追溯和纠正。经典算子以公式形式明确表达这种知识，但被搁置，因为每个公式都必须手工设计。我们认为，它们不仅受限于表达能力，还受限于缓慢的人工探索，而大语言模型（LLM）如今可以缓解这一瓶颈。为此，我们提出 ReClassic，一种由 LLM 引导的分割框架，可从经典算子中发现算法。我们的贡献有三方面。（1）将分割作为算法搜索：我们将分割表述为算法搜索，其中每个算法用经典算子提取证据、形成区域并调整边界。（2）LLM 引导的细化：我们设计了一个迭代过程，定位这三个阶段中哪个失败，并引导 LLM 修正其算子和公式，同时通过数值优化拟合系数。（3）复杂度正则化选择：我们引入一个目标函数，以系数幅度衡量的算法复杂度来平衡准确率，并抑制那些准确率增益无法抵偿其所增加复杂度的公式项。在推理时，所得算法既不需要神经网络，也不需要调用 LLM。值得注意的是，ReClassic 在超声、显微镜和腹腔镜图像上的 Dice 指标达到或超过七个深度网络，同时在单个 CPU 线程上每张图像运行耗时15至32毫秒。在仅有一至五张标注图像时，它在每个数据集上都超过全部七个网络，并在所有方法中取得最高平均 Dice。这些结果表明，在 LLM 时代，经典算子可以重新成为一种准确、透明且轻量的医学图像分割解决方案。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2612.50249"
+}
+]
 },
 {
 "title": "ReportCLIP: Learning 3D Brain MRI Representations from Full and Partial Radiology Reports",
